@@ -1,0 +1,4 @@
+embedding:
+  device: cpu
+generation:
+  device: cpu

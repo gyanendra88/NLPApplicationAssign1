@@ -1,0 +1,191 @@
+{
+  "$defs": {
+    "Evidence": {
+      "additionalProperties": false,
+      "properties": {
+        "document_id": {
+          "minLength": 1,
+          "title": "Document Id",
+          "type": "string"
+        },
+        "publication_revision": {
+          "minLength": 1,
+          "title": "Publication Revision",
+          "type": "string"
+        },
+        "section_id": {
+          "minLength": 1,
+          "title": "Section Id",
+          "type": "string"
+        },
+        "section_title": {
+          "minLength": 1,
+          "title": "Section Title",
+          "type": "string"
+        },
+        "page_start": {
+          "title": "Page Start",
+          "type": "integer"
+        },
+        "page_end": {
+          "title": "Page End",
+          "type": "integer"
+        },
+        "chunk_ids": {
+          "items": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "minItems": 1,
+          "title": "Chunk Ids",
+          "type": "array"
+        },
+        "supporting_excerpt": {
+          "minLength": 1,
+          "title": "Supporting Excerpt",
+          "type": "string"
+        },
+        "source_url": {
+          "minLength": 1,
+          "title": "Source Url",
+          "type": "string"
+        }
+      },
+      "required": [
+        "document_id",
+        "publication_revision",
+        "section_id",
+        "section_title",
+        "page_start",
+        "page_end",
+        "chunk_ids",
+        "supporting_excerpt",
+        "source_url"
+      ],
+      "title": "Evidence",
+      "type": "object"
+    },
+    "Question": {
+      "additionalProperties": false,
+      "properties": {
+        "question_id": {
+          "minLength": 1,
+          "title": "Question Id",
+          "type": "string"
+        },
+        "category": {
+          "enum": [
+            "factual",
+            "multi_hop",
+            "ambiguity",
+            "conflict",
+            "unanswerable"
+          ],
+          "title": "Category",
+          "type": "string"
+        },
+        "question": {
+          "minLength": 1,
+          "title": "Question",
+          "type": "string"
+        },
+        "expected_behavior": {
+          "enum": [
+            "answer",
+            "clarify",
+            "abstain"
+          ],
+          "title": "Expected Behavior",
+          "type": "string"
+        },
+        "gold_answer": {
+          "minLength": 1,
+          "title": "Gold Answer",
+          "type": "string"
+        },
+        "required_answer_elements": {
+          "items": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "minItems": 1,
+          "title": "Required Answer Elements",
+          "type": "array"
+        },
+        "acceptable_alternatives": {
+          "items": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "title": "Acceptable Alternatives",
+          "type": "array"
+        },
+        "prohibited_claims": {
+          "items": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "title": "Prohibited Claims",
+          "type": "array"
+        },
+        "supporting_document_ids": {
+          "items": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "title": "Supporting Document Ids",
+          "type": "array"
+        },
+        "supporting_evidence": {
+          "items": {
+            "$ref": "#/$defs/Evidence"
+          },
+          "title": "Supporting Evidence",
+          "type": "array"
+        },
+        "reasoning_hops": {
+          "items": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "title": "Reasoning Hops",
+          "type": "array"
+        },
+        "rationale": {
+          "minLength": 1,
+          "title": "Rationale",
+          "type": "string"
+        },
+        "review_status": {
+          "enum": [
+            "pending_human_review",
+            "validated"
+          ],
+          "title": "Review Status",
+          "type": "string"
+        }
+      },
+      "required": [
+        "question_id",
+        "category",
+        "question",
+        "expected_behavior",
+        "gold_answer",
+        "required_answer_elements",
+        "acceptable_alternatives",
+        "prohibited_claims",
+        "supporting_document_ids",
+        "supporting_evidence",
+        "reasoning_hops",
+        "rationale",
+        "review_status"
+      ],
+      "title": "Question",
+      "type": "object"
+    }
+  },
+  "items": {
+    "$ref": "#/$defs/Question"
+  },
+  "type": "array"
+}

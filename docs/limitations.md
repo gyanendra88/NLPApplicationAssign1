@@ -1,0 +1,1 @@
+Review PDF reading order, controls, fallback headings, partial evidence, missing claims, model cache revisions and CPU feasibility before interpreting results. No claims of agent improvement or attack immunity.

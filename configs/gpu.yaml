@@ -1,0 +1,4 @@
+embedding:
+  device: cuda
+generation:
+  device: cuda

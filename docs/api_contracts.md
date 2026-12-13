@@ -1,0 +1,3 @@
+# Integration contracts
+See retrieval/base.py for four protocols. Search(strategy).search(query, top_k, filters) returns ordered RetrievalResult objects with one-based ranks. Filters match exact document_id, revision and status. ControlLookup.lookup(control_id) resolves reviewed rows to chunks. LocalLLM.load() returns a shared generator. generate(messages) returns GenerationTrace. Bind answer_direct or answer_rag with functools.partial using keyword llm and retriever and pass question_id by keyword. Both return QAResponse even for individual failures.
+Only evaluation may read gold. AgenticQA.answer and ClaimVerifier.verify are pending contracts. Append ToolCallTrace per real call and keep before/after records. Review schema changes with all owners.

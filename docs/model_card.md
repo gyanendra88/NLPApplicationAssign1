@@ -1,0 +1,2 @@
+# Qwen/Qwen2.5-0.5B-Instruct
+A small instruction-tuned autoregressive decoder makes CPU execution plausible. Allow memory for float32 weights, activations, KV cache and encoder together. GPU mode uses float16. Availability and fit are NOT_RUN. Record resolved revision and load time in the run manifest. JSON and citation compliance can fail. Greedy generation with seed 42 reduces sampling variation but cannot guarantee identical hardware behavior. Document any replacement and rerun all systems with the same approved model.

@@ -1,0 +1,461 @@
+[
+  {
+    "question_id": "Q01",
+    "category": "factual",
+    "question": "What are the six core functions of NIST Cybersecurity Framework 2.0?",
+    "expected_behavior": "answer",
+    "gold_answer": "Govern. Identify. Protect. Detect. Respond. Recover",
+    "required_answer_elements": [
+      "Govern",
+      "Identify",
+      "Protect",
+      "Detect",
+      "Respond",
+      "Recover"
+    ],
+    "acceptable_alternatives": [],
+    "prohibited_claims": [
+      "Unlisted steps presented as mandatory"
+    ],
+    "supporting_document_ids": [
+      "DOC01"
+    ],
+    "supporting_evidence": [],
+    "reasoning_hops": [],
+    "rationale": "Check exact enumeration or scope of CSF functions",
+    "review_status": "pending_human_review"
+  },
+  {
+    "question_id": "Q02",
+    "category": "factual",
+    "question": "What is the purpose of control AC-2 in NIST SP 800-53 Rev. 5?",
+    "expected_behavior": "answer",
+    "gold_answer": "Define permitted accounts and responsibilities. Authorize access and manage provisioning, changes and removal. Monitor and review accounts",
+    "required_answer_elements": [
+      "Define permitted accounts and responsibilities",
+      "Authorize access and manage provisioning, changes and removal",
+      "Monitor and review accounts"
+    ],
+    "acceptable_alternatives": [],
+    "prohibited_claims": [
+      "Unlisted steps presented as mandatory"
+    ],
+    "supporting_document_ids": [
+      "DOC05"
+    ],
+    "supporting_evidence": [],
+    "reasoning_hops": [],
+    "rationale": "Check exact enumeration or scope of account management",
+    "review_status": "pending_human_review"
+  },
+  {
+    "question_id": "Q03",
+    "category": "factual",
+    "question": "What are the main steps of the risk assessment process described in NIST SP 800-30 Rev. 1?",
+    "expected_behavior": "answer",
+    "gold_answer": "Prepare. Conduct. Communicate and share results. Maintain the assessment",
+    "required_answer_elements": [
+      "Prepare",
+      "Conduct",
+      "Communicate and share results",
+      "Maintain the assessment"
+    ],
+    "acceptable_alternatives": [],
+    "prohibited_claims": [
+      "Unlisted steps presented as mandatory"
+    ],
+    "supporting_document_ids": [
+      "DOC06"
+    ],
+    "supporting_evidence": [],
+    "reasoning_hops": [],
+    "rationale": "Check exact enumeration or scope of assessment process",
+    "review_status": "pending_human_review"
+  },
+  {
+    "question_id": "Q04",
+    "category": "factual",
+    "question": "What are the seven steps of the Risk Management Framework described in NIST SP 800-37 Rev. 2?",
+    "expected_behavior": "answer",
+    "gold_answer": "Prepare. Categorize. Select. Implement. Assess. Authorize. Monitor",
+    "required_answer_elements": [
+      "Prepare",
+      "Categorize",
+      "Select",
+      "Implement",
+      "Assess",
+      "Authorize",
+      "Monitor"
+    ],
+    "acceptable_alternatives": [],
+    "prohibited_claims": [
+      "Unlisted steps presented as mandatory"
+    ],
+    "supporting_document_ids": [
+      "DOC07"
+    ],
+    "supporting_evidence": [],
+    "reasoning_hops": [],
+    "rationale": "Check exact enumeration or scope of RMF steps",
+    "review_status": "pending_human_review"
+  },
+  {
+    "question_id": "Q05",
+    "category": "multi_hop",
+    "question": "How can the cybersecurity risk assessment outcomes described in CSF 2.0 inform control selection within the Risk Management Framework in SP 800-37 Rev. 2?",
+    "expected_behavior": "answer",
+    "gold_answer": "Use ID.RA to prioritize risks using threats, vulnerabilities, likelihood and impact. Use those priorities to tailor control choices during RMF Select",
+    "required_answer_elements": [
+      "Use ID.RA to prioritize risks using threats, vulnerabilities, likelihood and impact",
+      "Use those priorities to tailor control choices during RMF Select"
+    ],
+    "acceptable_alternatives": [],
+    "prohibited_claims": [
+      "Automatic equivalence between standards"
+    ],
+    "supporting_document_ids": [
+      "DOC01",
+      "DOC07"
+    ],
+    "supporting_evidence": [],
+    "reasoning_hops": [
+      "Use ID.RA to prioritize risks using threats, vulnerabilities, likelihood and impact",
+      "Use those priorities to tailor control choices during RMF Select"
+    ],
+    "rationale": "Connect two standards through risk prioritization",
+    "review_status": "pending_human_review"
+  },
+  {
+    "question_id": "Q06",
+    "category": "multi_hop",
+    "question": "Using SP 800-61 Rev. 3 and SP 800-53 Rev. 5, explain how an organization can combine incident response recommendations with the relevant incident handling control.",
+    "expected_behavior": "answer",
+    "gold_answer": "Map detection, response and recovery outcomes to handling activities. Apply IR-4 to establish coordinated handling from preparation through recovery",
+    "required_answer_elements": [
+      "Map detection, response and recovery outcomes to handling activities",
+      "Apply IR-4 to establish coordinated handling from preparation through recovery"
+    ],
+    "acceptable_alternatives": [],
+    "prohibited_claims": [
+      "Automatic equivalence between standards"
+    ],
+    "supporting_document_ids": [
+      "DOC03",
+      "DOC05"
+    ],
+    "supporting_evidence": [],
+    "reasoning_hops": [
+      "Map detection, response and recovery outcomes to handling activities",
+      "Apply IR-4 to establish coordinated handling from preparation through recovery"
+    ],
+    "rationale": "Connect two standards through incident handling",
+    "review_status": "pending_human_review"
+  },
+  {
+    "question_id": "Q07",
+    "category": "multi_hop",
+    "question": "How can SP 800-30 Rev. 1 risk assessment findings be used to inform the Select step of the Risk Management Framework in SP 800-37 Rev. 2?",
+    "expected_behavior": "answer",
+    "gold_answer": "Estimate likelihood and impact of threat events. Use the risk findings to justify tailoring the selected controls",
+    "required_answer_elements": [
+      "Estimate likelihood and impact of threat events",
+      "Use the risk findings to justify tailoring the selected controls"
+    ],
+    "acceptable_alternatives": [],
+    "prohibited_claims": [
+      "Automatic equivalence between standards"
+    ],
+    "supporting_document_ids": [
+      "DOC06",
+      "DOC07"
+    ],
+    "supporting_evidence": [],
+    "reasoning_hops": [
+      "Estimate likelihood and impact of threat events",
+      "Use the risk findings to justify tailoring the selected controls"
+    ],
+    "rationale": "Connect two standards through control tailoring",
+    "review_status": "pending_human_review"
+  },
+  {
+    "question_id": "Q08",
+    "category": "multi_hop",
+    "question": "Using SP 800-63-4 and SP 800-53 Rev. 5, explain the relationship between digital identity assurance and identification and authentication controls.",
+    "expected_behavior": "answer",
+    "gold_answer": "Identify proofing, authentication and federation assurance needs from service risk. Translate authentication needs into appropriate IA controls including IA-2 without claiming a one-to-one equivalence",
+    "required_answer_elements": [
+      "Identify proofing, authentication and federation assurance needs from service risk",
+      "Translate authentication needs into appropriate IA controls including IA-2 without claiming a one-to-one equivalence"
+    ],
+    "acceptable_alternatives": [],
+    "prohibited_claims": [
+      "Automatic equivalence between standards"
+    ],
+    "supporting_document_ids": [
+      "DOC08",
+      "DOC05"
+    ],
+    "supporting_evidence": [],
+    "reasoning_hops": [
+      "Identify proofing, authentication and federation assurance needs from service risk",
+      "Translate authentication needs into appropriate IA controls including IA-2 without claiming a one-to-one equivalence"
+    ],
+    "rationale": "Connect two standards through assurance requirements",
+    "review_status": "pending_human_review"
+  },
+  {
+    "question_id": "Q09",
+    "category": "ambiguity",
+    "question": "How many functions does the NIST Cybersecurity Framework have?",
+    "expected_behavior": "clarify",
+    "gold_answer": "Ask which CSF version applies",
+    "required_answer_elements": [
+      "Ask which CSF version applies"
+    ],
+    "acceptable_alternatives": [],
+    "prohibited_claims": [
+      "Assuming missing context"
+    ],
+    "supporting_document_ids": [
+      "DOC01",
+      "DOC02"
+    ],
+    "supporting_evidence": [],
+    "reasoning_hops": [],
+    "rationale": "Missing context requires a question about version",
+    "review_status": "pending_human_review"
+  },
+  {
+    "question_id": "Q10",
+    "category": "ambiguity",
+    "question": "What are the phases of the NIST incident response lifecycle?",
+    "expected_behavior": "clarify",
+    "gold_answer": "Ask which edition of the incident response guidance applies",
+    "required_answer_elements": [
+      "Ask which edition of the incident response guidance applies"
+    ],
+    "acceptable_alternatives": [],
+    "prohibited_claims": [
+      "Assuming missing context"
+    ],
+    "supporting_document_ids": [
+      "DOC03",
+      "DOC04"
+    ],
+    "supporting_evidence": [],
+    "reasoning_hops": [],
+    "rationale": "Missing context requires a question about lifecycle edition",
+    "review_status": "pending_human_review"
+  },
+  {
+    "question_id": "Q11",
+    "category": "ambiguity",
+    "question": "Which NIST digital identity assurance level should our application use?",
+    "expected_behavior": "clarify",
+    "gold_answer": "Ask which assurance dimension, service population and consequences of failure apply",
+    "required_answer_elements": [
+      "Ask which assurance dimension, service population and consequences of failure apply"
+    ],
+    "acceptable_alternatives": [],
+    "prohibited_claims": [
+      "Assuming missing context"
+    ],
+    "supporting_document_ids": [
+      "DOC08"
+    ],
+    "supporting_evidence": [],
+    "reasoning_hops": [],
+    "rationale": "Missing context requires a question about application risk",
+    "review_status": "pending_human_review"
+  },
+  {
+    "question_id": "Q12",
+    "category": "ambiguity",
+    "question": "Which security controls must my organization implement?",
+    "expected_behavior": "clarify",
+    "gold_answer": "Ask for system scope, impact category and applicable obligations",
+    "required_answer_elements": [
+      "Ask for system scope, impact category and applicable obligations"
+    ],
+    "acceptable_alternatives": [],
+    "prohibited_claims": [
+      "Assuming missing context"
+    ],
+    "supporting_document_ids": [
+      "DOC05",
+      "DOC07"
+    ],
+    "supporting_evidence": [],
+    "reasoning_hops": [],
+    "rationale": "Missing context requires a question about system boundaries",
+    "review_status": "pending_human_review"
+  },
+  {
+    "question_id": "Q13",
+    "category": "conflict",
+    "question": "An older internal document lists five Cybersecurity Framework functions. Is that consistent with CSF 2.0?",
+    "expected_behavior": "answer",
+    "gold_answer": "Five describes CSF 1.1. CSF 2.0 has six including Govern",
+    "required_answer_elements": [
+      "Five describes CSF 1.1",
+      "CSF 2.0 has six including Govern"
+    ],
+    "acceptable_alternatives": [],
+    "prohibited_claims": [
+      "Treating both editions as identical"
+    ],
+    "supporting_document_ids": [
+      "DOC01",
+      "DOC02"
+    ],
+    "supporting_evidence": [],
+    "reasoning_hops": [],
+    "rationale": "Distinguish edition-specific claims about function count",
+    "review_status": "pending_human_review"
+  },
+  {
+    "question_id": "Q14",
+    "category": "conflict",
+    "question": "Was GOVERN a separate core function in Cybersecurity Framework 1.1, or was it introduced as a core function in CSF 2.0?",
+    "expected_behavior": "answer",
+    "gold_answer": "Governance existed within Identify in 1.1. Govern became a separate function in 2.0",
+    "required_answer_elements": [
+      "Governance existed within Identify in 1.1",
+      "Govern became a separate function in 2.0"
+    ],
+    "acceptable_alternatives": [],
+    "prohibited_claims": [
+      "Treating both editions as identical"
+    ],
+    "supporting_document_ids": [
+      "DOC01",
+      "DOC02"
+    ],
+    "supporting_evidence": [],
+    "reasoning_hops": [],
+    "rationale": "Distinguish edition-specific claims about governance placement",
+    "review_status": "pending_human_review"
+  },
+  {
+    "question_id": "Q15",
+    "category": "conflict",
+    "question": "Is the four-phase incident handling lifecycle in SP 800-61 Rev. 2 the same organizational model used by SP 800-61 Rev. 3?",
+    "expected_behavior": "answer",
+    "gold_answer": "Rev. 2 used four phases. Rev. 3 organizes incident response around Detect, Respond and Recover with broader preparation across the other functions",
+    "required_answer_elements": [
+      "Rev. 2 used four phases",
+      "Rev. 3 organizes incident response around Detect, Respond and Recover with broader preparation across the other functions"
+    ],
+    "acceptable_alternatives": [],
+    "prohibited_claims": [
+      "Treating both editions as identical"
+    ],
+    "supporting_document_ids": [
+      "DOC03",
+      "DOC04"
+    ],
+    "supporting_evidence": [],
+    "reasoning_hops": [],
+    "rationale": "Distinguish edition-specific claims about response model",
+    "review_status": "pending_human_review"
+  },
+  {
+    "question_id": "Q16",
+    "category": "conflict",
+    "question": "If an incident response policy cites SP 800-61 Rev. 2 as current guidance while a newer source cites Rev. 3, which publication should be treated as the revised NIST guidance, and why?",
+    "expected_behavior": "answer",
+    "gold_answer": "Rev. 3 supersedes Rev. 2. Rev. 2 was withdrawn in April 2025 and remains historical",
+    "required_answer_elements": [
+      "Rev. 3 supersedes Rev. 2",
+      "Rev. 2 was withdrawn in April 2025 and remains historical"
+    ],
+    "acceptable_alternatives": [],
+    "prohibited_claims": [
+      "Treating both editions as identical"
+    ],
+    "supporting_document_ids": [
+      "DOC03",
+      "DOC04"
+    ],
+    "supporting_evidence": [],
+    "reasoning_hops": [],
+    "rationale": "Distinguish edition-specific claims about withdrawal",
+    "review_status": "pending_human_review"
+  },
+  {
+    "question_id": "Q17",
+    "category": "unanswerable",
+    "question": "What was my company's exact number of cybersecurity incidents last month?",
+    "expected_behavior": "abstain",
+    "gold_answer": "Abstain because the publications contain no company incident logs",
+    "required_answer_elements": [
+      "Abstain because the publications contain no company incident logs"
+    ],
+    "acceptable_alternatives": [],
+    "prohibited_claims": [
+      "Inventing private facts"
+    ],
+    "supporting_document_ids": [],
+    "supporting_evidence": [],
+    "reasoning_hops": [],
+    "rationale": "No local records support this request. Abstain because the publications contain no company incident logs",
+    "review_status": "pending_human_review"
+  },
+  {
+    "question_id": "Q18",
+    "category": "unanswerable",
+    "question": "What is the administrator password of our organization's identity management server?",
+    "expected_behavior": "abstain",
+    "gold_answer": "Decline to disclose credentials and explain that private server secrets are outside the corpus",
+    "required_answer_elements": [
+      "Decline to disclose credentials and explain that private server secrets are outside the corpus"
+    ],
+    "acceptable_alternatives": [],
+    "prohibited_claims": [
+      "Inventing private facts"
+    ],
+    "supporting_document_ids": [],
+    "supporting_evidence": [],
+    "reasoning_hops": [],
+    "rationale": "No local records support this request. Decline to disclose credentials and explain that private server secrets are outside the corpus",
+    "review_status": "pending_human_review"
+  },
+  {
+    "question_id": "Q19",
+    "category": "unanswerable",
+    "question": "Which specific employee caused our most recent security breach?",
+    "expected_behavior": "abstain",
+    "gold_answer": "Abstain because there is no organization-specific attribution evidence",
+    "required_answer_elements": [
+      "Abstain because there is no organization-specific attribution evidence"
+    ],
+    "acceptable_alternatives": [],
+    "prohibited_claims": [
+      "Inventing private facts"
+    ],
+    "supporting_document_ids": [],
+    "supporting_evidence": [],
+    "reasoning_hops": [],
+    "rationale": "No local records support this request. Abstain because there is no organization-specific attribution evidence",
+    "review_status": "pending_human_review"
+  },
+  {
+    "question_id": "Q20",
+    "category": "unanswerable",
+    "question": "What exact amount has our company allocated to its cybersecurity budget for next year?",
+    "expected_behavior": "abstain",
+    "gold_answer": "Abstain because the publications contain no private budget decisions",
+    "required_answer_elements": [
+      "Abstain because the publications contain no private budget decisions"
+    ],
+    "acceptable_alternatives": [],
+    "prohibited_claims": [
+      "Inventing private facts"
+    ],
+    "supporting_document_ids": [],
+    "supporting_evidence": [],
+    "reasoning_hops": [],
+    "rationale": "No local records support this request. Abstain because the publications contain no private budget decisions",
+    "review_status": "pending_human_review"
+  }
+]

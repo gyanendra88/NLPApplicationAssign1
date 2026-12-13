@@ -1,0 +1,99 @@
+- document_id: DOC01
+  publication_id: NIST Cybersecurity Framework 2.0
+  title: The NIST Cybersecurity Framework (CSF) 2.0
+  publication_year: 2024
+  publication_date: 2024-02
+  revision: '2.0'
+  source_url: https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf
+  local_filename: DOC01_NIST_CSF_2_0.pdf
+  document_status: published (currency requires review)
+  superseded_by: unknown
+  metadata_verified_at: '2026-12-13'
+  metadata_url: https://www.nist.gov/publications/nist-cybersecurity-framework-csf-20
+- document_id: DOC02
+  publication_id: NIST Cybersecurity Framework 1.1
+  title: Framework for Improving Critical Infrastructure Cybersecurity
+  publication_year: 2018
+  publication_date: 2018-04
+  revision: '1.1'
+  source_url: https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.04162018.pdf
+  local_filename: DOC02_NIST_CSF_1_1.pdf
+  document_status: historical
+  superseded_by: DOC01
+  metadata_verified_at: '2026-12-13'
+  metadata_url: https://www.nist.gov/cyberframework/csf-11-quick-start-guide
+- document_id: DOC03
+  publication_id: NIST SP 800-61 Rev. 3
+  title: 'Incident Response Recommendations and Considerations for Cybersecurity Risk
+    Management: A CSF 2.0 Community Profile'
+  publication_year: 2025
+  publication_date: 2025-04
+  revision: '3'
+  source_url: https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-61r3.pdf
+  local_filename: DOC03_NIST_SP_800_61r3.pdf
+  document_status: published (currency requires review)
+  superseded_by: unknown
+  metadata_verified_at: '2026-12-13'
+  metadata_url: https://csrc.nist.gov/pubs/sp/800/61/r3/final
+- document_id: DOC04
+  publication_id: NIST SP 800-61 Rev. 2
+  title: Computer Security Incident Handling Guide
+  publication_year: 2012
+  publication_date: 2012-08
+  revision: '2'
+  source_url: https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-61r2.pdf
+  local_filename: DOC04_NIST_SP_800_61r2.pdf
+  document_status: withdrawn
+  superseded_by: DOC03
+  metadata_verified_at: '2026-12-13'
+  metadata_url: https://csrc.nist.gov/pubs/sp/800/61/r2/final
+- document_id: DOC05
+  publication_id: NIST SP 800-53 Rev. 5
+  title: Security and Privacy Controls for Information Systems and Organizations
+  publication_year: 2020
+  publication_date: 2020-09
+  revision: '5'
+  source_url: https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf
+  local_filename: DOC05_NIST_SP_800_53r5.pdf
+  document_status: Rev. 5 - check Dec 2020 update on PDF
+  superseded_by: unknown
+  metadata_verified_at: '2026-12-13'
+  metadata_url: https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final
+- document_id: DOC06
+  publication_id: NIST SP 800-30 Rev. 1
+  title: Guide for Conducting Risk Assessments
+  publication_year: 2012
+  publication_date: 2012-09
+  revision: '1'
+  source_url: https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-30r1.pdf
+  local_filename: DOC06_NIST_SP_800_30r1.pdf
+  document_status: published (currency requires review)
+  superseded_by: unknown
+  metadata_verified_at: '2026-12-13'
+  alternate_url: https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-30r1.pdf
+  metadata_url: https://csrc.nist.gov/pubs/sp/800/30/r1/final
+- document_id: DOC07
+  publication_id: NIST SP 800-37 Rev. 2
+  title: 'Risk Management Framework for Information Systems and Organizations: A System
+    Life Cycle Approach for Security and Privacy'
+  publication_year: 2018
+  publication_date: 2018-12
+  revision: '2'
+  source_url: https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-37r2.pdf
+  local_filename: DOC07_NIST_SP_800_37r2.pdf
+  document_status: published (currency requires review)
+  superseded_by: unknown
+  metadata_verified_at: '2026-12-13'
+  metadata_url: https://csrc.nist.gov/pubs/sp/800/37/r2/final
+- document_id: DOC08
+  publication_id: NIST SP 800-63-4
+  title: Digital Identity Guidelines
+  publication_year: 2025
+  publication_date: 2025-07
+  revision: '4'
+  source_url: https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63-4.pdf
+  local_filename: DOC08_NIST_SP_800_63_4.pdf
+  document_status: published (currency requires review)
+  superseded_by: unknown
+  metadata_verified_at: '2026-12-13'
+  metadata_url: https://csrc.nist.gov/pubs/sp/800/63/4/final

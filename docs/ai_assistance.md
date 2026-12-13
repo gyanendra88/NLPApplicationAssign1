@@ -1,0 +1,1 @@
+OpenAI Codex assisted with source, candidate questions and answers, prompts, notebooks, tests and documentation. Team members must independently inspect every citation, explain algorithms, review generated code and reproduce results in the Remote Lab. Record corrections and disclose this assistance in the final notebook.

@@ -1,0 +1,57 @@
+project:
+  name: NLPApplicationAssign1
+  problem_statement: PS1
+  seed: 42
+  execution_environment: remote_lab
+
+paths:
+  raw_data: data/raw/nist
+  processed_data: data/processed
+  benchmark: data/benchmark/benchmark.json
+  sparse_index: artifacts/indexes/sparse
+  dense_index: artifacts/indexes/dense
+  outputs: outputs
+  evidence: evidence
+  model_cache: artifacts/model_cache
+
+chunking:
+  strategy: section_aware
+  chunk_size_tokens: 220
+  overlap_tokens: 40
+  preserve_page_numbers: true
+  preserve_section_headings: true
+
+embedding:
+  model_name: sentence-transformers/all-MiniLM-L6-v2
+  normalize_embeddings: true
+  batch_size: 16
+  device: cpu
+
+retrieval:
+  strategy: hybrid
+  sparse_top_k: 20
+  dense_top_k: 20
+  final_top_k: 5
+  hybrid_method: reciprocal_rank_fusion
+  rrf_k: 60
+  max_context_tokens: 3000
+
+generation:
+  model_name: Qwen/Qwen2.5-0.5B-Instruct
+  device: cpu
+  do_sample: false
+  max_new_tokens: 384
+  seed: 42
+
+agent:
+  max_planning_cycles: 3
+  max_correction_attempts: 2
+
+evaluation:
+  benchmark_size: 20
+  stress_test_size: 8
+  save_raw_responses: true
+  save_retrieval_traces: true
+  save_prompts: true
+  save_latency: true
+  fail_on_missing_benchmark: true
