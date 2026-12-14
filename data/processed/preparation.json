@@ -1,0 +1,23 @@
+{
+  "source": "465ec22a053ed04cc666827dbe811f8a810fdf52b465623463b7531b77b363fc",
+  "metadata": "a03ffb09e16fcd5a8355c49deb9be52a4c3124f8177fc69e25df84badf6cad36",
+  "chunking": {
+    "strategy": "section_aware",
+    "chunk_size_tokens": 220,
+    "overlap_tokens": 40,
+    "preserve_page_numbers": true,
+    "preserve_section_headings": true
+  },
+  "encoder": "sentence-transformers/all-MiniLM-L6-v2",
+  "chunks": "06819e4ce0506c1d866561869d27641399cdc655f6fb1b6d1c6a84495aeec5b6",
+  "parsers": {
+    "chunk.py": "db28ac88ea29ec2eaa754722da7ebad5eb853e51384c92232b518c4814a22b8e",
+    "section_parser.py": "be35795dea651c437bbf219402e3b8a8a16fe694094b52ee8b1e17298ae48e99",
+    "extract.py": "ebbe6d0bd6b2d4a21db0df4e70ece9402ea01d0b5904994cef43873358f18975",
+    "clean.py": "cb0de2182a79a086b96c0993cbe2239ae8f9f6049eba77e7784252ad26d60133",
+    "inventory.py": "16bfb04796683931c62c12aca3cc348404e40fc8e51e63a0f8b095c4510bfd7e",
+    "__init__.py": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "download.py": "d1fb1b559813001da004ff0def94724d476bf6da530a7388dc9cee6ce0913141",
+    "structured_controls.py": "c1809f00239a9b3fc80fe92570226a3c6c0511d3ad140e40bfc5036901216c47"
+  }
+}

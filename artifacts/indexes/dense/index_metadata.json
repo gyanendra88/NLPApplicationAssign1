@@ -1,0 +1,18 @@
+{
+  "corpus": "c44954e7b44d3c4f5286c9f9c68eb14709ce165b6cf14df61870537dcb6c7d1e",
+  "configuration": {
+    "strategy": "section_aware",
+    "chunk_size_tokens": 220,
+    "overlap_tokens": 40,
+    "preserve_page_numbers": true,
+    "preserve_section_headings": true
+  },
+  "model": "sentence-transformers/all-MiniLM-L6-v2",
+  "count": 4867,
+  "dimension": 384,
+  "revision": null,
+  "embedding_seconds": 27.731163300000162,
+  "index_seconds": 0.0013260309999623132,
+  "bytes": 7475757,
+  "index_hash": "dcfeb1287bb62f984f23e540842520f33b363cc6b1c304767c2c29c63378b071"
+}

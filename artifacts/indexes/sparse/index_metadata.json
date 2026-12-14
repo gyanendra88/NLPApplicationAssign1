@@ -1,0 +1,13 @@
+{
+  "corpus": "c44954e7b44d3c4f5286c9f9c68eb14709ce165b6cf14df61870537dcb6c7d1e",
+  "configuration": {
+    "strategy": "section_aware",
+    "chunk_size_tokens": 220,
+    "overlap_tokens": 40,
+    "preserve_page_numbers": true,
+    "preserve_section_headings": true
+  },
+  "model": "sentence-transformers/all-MiniLM-L6-v2",
+  "count": 4867,
+  "hash": "0c7eff7d0479cbc93324d5b27eff5bf2bc507630301da6c5a1b3053188597b14"
+}
