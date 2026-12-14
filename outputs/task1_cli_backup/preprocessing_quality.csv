@@ -1,0 +1,1082 @@
+document_id,title,revision,pdf_page,printed_label,duplicate,empty,images,possible_table_or_diagram,removed_margins,fallback,sections
+DOC01,The NIST Cybersecurity Framework (CSF) 2.0,2.0,1,,False,False,True,True,[''],True,['page']
+DOC01,The NIST Cybersecurity Framework (CSF) 2.0,2.0,2,,False,False,False,True,"['', 'February 26, 2024']",True,['page']
+DOC01,The NIST Cybersecurity Framework (CSF) 2.0,2.0,3,,False,False,False,True,"['', 'February 26, 2024']",True,['page']
+DOC01,The NIST Cybersecurity Framework (CSF) 2.0,2.0,4,,False,False,True,False,"['', 'February 26, 2024']",True,['page']
+DOC01,The NIST Cybersecurity Framework (CSF) 2.0,2.0,5,,False,False,False,True,"['', 'February 26, 2024']",True,['page']
+DOC01,The NIST Cybersecurity Framework (CSF) 2.0,2.0,6,,False,False,False,True,"['', 'February 26, 2024']",True,"['page', '1']"
+DOC01,The NIST Cybersecurity Framework (CSF) 2.0,2.0,7,,False,False,False,False,"['', 'February 26, 2024']",True,['page']
+DOC01,The NIST Cybersecurity Framework (CSF) 2.0,2.0,8,,False,False,True,False,"['', 'February 26, 2024']",True,"['page', '2']"
+DOC01,The NIST Cybersecurity Framework (CSF) 2.0,2.0,9,,False,False,False,True,"['', 'February 26, 2024']",True,['page']
+DOC01,The NIST Cybersecurity Framework (CSF) 2.0,2.0,10,,False,False,True,False,"['', 'February 26, 2024']",True,['page']
+DOC01,The NIST Cybersecurity Framework (CSF) 2.0,2.0,11,,False,False,True,True,"['', 'February 26, 2024']",True,"['page', '3', '3.1', '1', '2']"
+DOC01,The NIST Cybersecurity Framework (CSF) 2.0,2.0,12,,False,False,False,False,"['', 'February 26, 2024']",True,"['page', '1', '2', '3', '4', '5', '3.2']"
+DOC01,The NIST Cybersecurity Framework (CSF) 2.0,2.0,13,,False,False,True,True,"['', 'February 26, 2024']",True,['page']
+DOC01,The NIST Cybersecurity Framework (CSF) 2.0,2.0,14,,False,False,False,True,"['', 'February 26, 2024']",True,"['page', '4']"
+DOC01,The NIST Cybersecurity Framework (CSF) 2.0,2.0,15,,False,False,True,False,"['', 'February 26, 2024']",True,"['page', '5', '5.1']"
+DOC01,The NIST Cybersecurity Framework (CSF) 2.0,2.0,16,,False,False,False,False,"['', 'February 26, 2024']",True,"['page', '5.2']"
+DOC01,The NIST Cybersecurity Framework (CSF) 2.0,2.0,17,,False,False,False,True,"['', 'February 26, 2024']",True,['page']
+DOC01,The NIST Cybersecurity Framework (CSF) 2.0,2.0,18,,False,False,True,True,"['', 'February 26, 2024']",True,['page']
+DOC01,The NIST Cybersecurity Framework (CSF) 2.0,2.0,19,,False,False,False,True,"['', 'February 26, 2024']",True,['page']
+DOC01,The NIST Cybersecurity Framework (CSF) 2.0,2.0,20,,False,False,False,True,"['', 'February 26, 2024']",True,"['page', 'Appendix A', '1.1']"
+DOC01,The NIST Cybersecurity Framework (CSF) 2.0,2.0,21,,False,False,False,True,"['', 'February 26, 2024']",True,['page']
+DOC01,The NIST Cybersecurity Framework (CSF) 2.0,2.0,22,,False,False,False,True,"['', 'February 26, 2024']",True,['page']
+DOC01,The NIST Cybersecurity Framework (CSF) 2.0,2.0,23,,False,False,False,True,"['', 'February 26, 2024']",True,['page']
+DOC01,The NIST Cybersecurity Framework (CSF) 2.0,2.0,24,,False,False,False,True,"['', 'February 26, 2024']",True,['page']
+DOC01,The NIST Cybersecurity Framework (CSF) 2.0,2.0,25,,False,False,False,True,"['', 'February 26, 2024']",True,['page']
+DOC01,The NIST Cybersecurity Framework (CSF) 2.0,2.0,26,,False,False,False,True,"['', 'February 26, 2024']",True,['page']
+DOC01,The NIST Cybersecurity Framework (CSF) 2.0,2.0,27,,False,False,False,True,"['', 'February 26, 2024']",True,['page']
+DOC01,The NIST Cybersecurity Framework (CSF) 2.0,2.0,28,,False,False,False,True,"['', 'February 26, 2024']",True,['page']
+DOC01,The NIST Cybersecurity Framework (CSF) 2.0,2.0,29,,False,False,False,True,"['', 'February 26, 2024']",True,"['page', 'Appendix B']"
+DOC01,The NIST Cybersecurity Framework (CSF) 2.0,2.0,30,,False,False,False,True,"['', 'February 26, 2024']",True,['page']
+DOC01,The NIST Cybersecurity Framework (CSF) 2.0,2.0,31,,False,False,False,False,"['', 'February 26, 2024']",True,"['page', 'Appendix C']"
+DOC01,The NIST Cybersecurity Framework (CSF) 2.0,2.0,32,,False,False,False,True,"['', 'February 26, 2024']",True,"['page', '100']"
+DOC02,Framework for Improving Critical Infrastructure Cybersecurity,1.1,1,,False,False,False,False,[''],True,['page']
+DOC02,Framework for Improving Critical Infrastructure Cybersecurity,1.1,2,,False,False,False,True,[''],True,['page']
+DOC02,Framework for Improving Critical Infrastructure Cybersecurity,1.1,3,,False,False,False,True,[''],True,['page']
+DOC02,Framework for Improving Critical Infrastructure Cybersecurity,1.1,4,,False,False,False,True,[''],True,['page']
+DOC02,Framework for Improving Critical Infrastructure Cybersecurity,1.1,5,,False,False,False,True,[''],True,['page']
+DOC02,Framework for Improving Critical Infrastructure Cybersecurity,1.1,6,,False,False,False,False,[''],True,['page']
+DOC02,Framework for Improving Critical Infrastructure Cybersecurity,1.1,7,,False,False,False,False,[''],True,['page']
+DOC02,Framework for Improving Critical Infrastructure Cybersecurity,1.1,8,,False,False,False,True,[''],True,"['page', '1.0']"
+DOC02,Framework for Improving Critical Infrastructure Cybersecurity,1.1,9,,False,False,False,False,[''],True,['page']
+DOC02,Framework for Improving Critical Infrastructure Cybersecurity,1.1,10,,False,False,False,True,[''],True,"['page', '1.1']"
+DOC02,Framework for Improving Critical Infrastructure Cybersecurity,1.1,11,,False,False,False,True,[''],True,"['page', '1.2']"
+DOC02,Framework for Improving Critical Infrastructure Cybersecurity,1.1,12,,False,False,False,True,[''],True,"['page', '1.3', '7']"
+DOC02,Framework for Improving Critical Infrastructure Cybersecurity,1.1,13,,False,False,True,False,[''],True,"['page', '2.0', '2.1']"
+DOC02,Framework for Improving Critical Infrastructure Cybersecurity,1.1,14,,False,False,False,True,[''],True,['page']
+DOC02,Framework for Improving Critical Infrastructure Cybersecurity,1.1,15,,False,False,False,True,[''],True,"['page', '2.2']"
+DOC02,Framework for Improving Critical Infrastructure Cybersecurity,1.1,16,,False,False,False,False,[''],True,['page']
+DOC02,Framework for Improving Critical Infrastructure Cybersecurity,1.1,17,,False,False,False,False,[''],True,['page']
+DOC02,Framework for Improving Critical Infrastructure Cybersecurity,1.1,18,,False,False,False,False,[''],True,"['page', '2.3']"
+DOC02,Framework for Improving Critical Infrastructure Cybersecurity,1.1,19,,False,False,True,False,[''],True,"['page', '2.4']"
+DOC02,Framework for Improving Critical Infrastructure Cybersecurity,1.1,20,,False,False,False,True,[''],True,"['page', '3.0', '3.1', '10']"
+DOC02,Framework for Improving Critical Infrastructure Cybersecurity,1.1,21,,False,False,False,False,[''],True,"['page', '3.2']"
+DOC02,Framework for Improving Critical Infrastructure Cybersecurity,1.1,22,,False,False,False,False,[''],True,"['page', '3.3']"
+DOC02,Framework for Improving Critical Infrastructure Cybersecurity,1.1,23,,False,False,False,True,[''],True,['page']
+DOC02,Framework for Improving Critical Infrastructure Cybersecurity,1.1,24,,False,False,True,False,[''],True,['page']
+DOC02,Framework for Improving Critical Infrastructure Cybersecurity,1.1,25,,False,False,False,False,[''],True,"['page', '3.4', '3.5', '3.6']"
+DOC02,Framework for Improving Critical Infrastructure Cybersecurity,1.1,26,,False,False,False,True,[''],True,['page']
+DOC02,Framework for Improving Critical Infrastructure Cybersecurity,1.1,27,,False,False,False,False,[''],True,"['page', '4.0']"
+DOC02,Framework for Improving Critical Infrastructure Cybersecurity,1.1,28,,False,False,False,False,[''],True,['page']
+DOC02,Framework for Improving Critical Infrastructure Cybersecurity,1.1,29,,False,False,False,True,[''],True,['page']
+DOC02,Framework for Improving Critical Infrastructure Cybersecurity,1.1,30,,False,False,False,True,[''],True,['page']
+DOC02,Framework for Improving Critical Infrastructure Cybersecurity,1.1,31,,False,False,False,True,[''],True,['page']
+DOC02,Framework for Improving Critical Infrastructure Cybersecurity,1.1,32,,False,False,False,True,[''],True,['page']
+DOC02,Framework for Improving Critical Infrastructure Cybersecurity,1.1,33,,False,False,False,True,[''],True,['page']
+DOC02,Framework for Improving Critical Infrastructure Cybersecurity,1.1,34,,False,False,False,True,[''],True,['page']
+DOC02,Framework for Improving Critical Infrastructure Cybersecurity,1.1,35,,False,False,False,True,[''],True,['page']
+DOC02,Framework for Improving Critical Infrastructure Cybersecurity,1.1,36,,False,False,False,True,[''],True,['page']
+DOC02,Framework for Improving Critical Infrastructure Cybersecurity,1.1,37,,False,False,False,True,[''],True,['page']
+DOC02,Framework for Improving Critical Infrastructure Cybersecurity,1.1,38,,False,False,False,True,[''],True,['page']
+DOC02,Framework for Improving Critical Infrastructure Cybersecurity,1.1,39,,False,False,False,True,[''],True,['page']
+DOC02,Framework for Improving Critical Infrastructure Cybersecurity,1.1,40,,False,False,False,True,[''],True,['page']
+DOC02,Framework for Improving Critical Infrastructure Cybersecurity,1.1,41,,False,False,False,True,[''],True,['page']
+DOC02,Framework for Improving Critical Infrastructure Cybersecurity,1.1,42,,False,False,False,True,[''],True,['page']
+DOC02,Framework for Improving Critical Infrastructure Cybersecurity,1.1,43,,False,False,False,True,[''],True,['page']
+DOC02,Framework for Improving Critical Infrastructure Cybersecurity,1.1,44,,False,False,False,True,[''],True,['page']
+DOC02,Framework for Improving Critical Infrastructure Cybersecurity,1.1,45,,False,False,False,True,[''],True,['page']
+DOC02,Framework for Improving Critical Infrastructure Cybersecurity,1.1,46,,False,False,False,True,[''],True,['page']
+DOC02,Framework for Improving Critical Infrastructure Cybersecurity,1.1,47,,False,False,False,True,[''],True,['page']
+DOC02,Framework for Improving Critical Infrastructure Cybersecurity,1.1,48,,False,False,False,True,[''],True,['page']
+DOC02,Framework for Improving Critical Infrastructure Cybersecurity,1.1,49,,False,False,False,True,[''],True,['page']
+DOC02,Framework for Improving Critical Infrastructure Cybersecurity,1.1,50,,False,False,False,True,[''],True,['page']
+DOC02,Framework for Improving Critical Infrastructure Cybersecurity,1.1,51,,False,False,False,True,[''],True,['page']
+DOC02,Framework for Improving Critical Infrastructure Cybersecurity,1.1,52,,False,False,False,True,[''],True,['page']
+DOC02,Framework for Improving Critical Infrastructure Cybersecurity,1.1,53,,False,False,False,True,[''],True,['page']
+DOC02,Framework for Improving Critical Infrastructure Cybersecurity,1.1,54,,False,False,False,True,[''],True,['page']
+DOC02,Framework for Improving Critical Infrastructure Cybersecurity,1.1,55,,False,False,False,False,[''],True,['page']
+DOC03,Incident Response Recommendations and Considerations for Cybersecurity Risk Management: A CSF 2.0 Community Profile,3,1,,False,False,True,False,[''],True,['page']
+DOC03,Incident Response Recommendations and Considerations for Cybersecurity Risk Management: A CSF 2.0 Community Profile,3,2,,False,False,True,False,[''],True,['page']
+DOC03,Incident Response Recommendations and Considerations for Cybersecurity Risk Management: A CSF 2.0 Community Profile,3,3,,False,False,False,True,[''],True,['page']
+DOC03,Incident Response Recommendations and Considerations for Cybersecurity Risk Management: A CSF 2.0 Community Profile,3,4,,False,False,False,True,[''],True,"['page', '100']"
+DOC03,Incident Response Recommendations and Considerations for Cybersecurity Risk Management: A CSF 2.0 Community Profile,3,5,,False,False,False,False,[''],True,['page']
+DOC03,Incident Response Recommendations and Considerations for Cybersecurity Risk Management: A CSF 2.0 Community Profile,3,6,,False,False,False,True,[''],True,['page']
+DOC03,Incident Response Recommendations and Considerations for Cybersecurity Risk Management: A CSF 2.0 Community Profile,3,7,,False,False,False,False,[''],True,['page']
+DOC03,Incident Response Recommendations and Considerations for Cybersecurity Risk Management: A CSF 2.0 Community Profile,3,8,,False,False,True,False,[''],True,['page']
+DOC03,Incident Response Recommendations and Considerations for Cybersecurity Risk Management: A CSF 2.0 Community Profile,3,9,,False,False,False,True,[''],True,"['page', 'bookmark', '2.0']"
+DOC03,Incident Response Recommendations and Considerations for Cybersecurity Risk Management: A CSF 2.0 Community Profile,3,10,,False,False,False,True,[''],True,"['page', '1']"
+DOC03,Incident Response Recommendations and Considerations for Cybersecurity Risk Management: A CSF 2.0 Community Profile,3,11,,False,False,False,True,[''],True,"['page', '1.1', '1.2']"
+DOC03,Incident Response Recommendations and Considerations for Cybersecurity Risk Management: A CSF 2.0 Community Profile,3,12,,False,False,True,False,[''],True,"['page', '2', '2.1']"
+DOC03,Incident Response Recommendations and Considerations for Cybersecurity Risk Management: A CSF 2.0 Community Profile,3,13,,False,False,True,False,[''],True,['page']
+DOC03,Incident Response Recommendations and Considerations for Cybersecurity Risk Management: A CSF 2.0 Community Profile,3,14,,False,False,False,True,[''],True,"['page', '2.2']"
+DOC03,Incident Response Recommendations and Considerations for Cybersecurity Risk Management: A CSF 2.0 Community Profile,3,15,,False,False,False,False,[''],True,['page']
+DOC03,Incident Response Recommendations and Considerations for Cybersecurity Risk Management: A CSF 2.0 Community Profile,3,16,,False,False,False,False,[''],True,"['page', '2.3']"
+DOC03,Incident Response Recommendations and Considerations for Cybersecurity Risk Management: A CSF 2.0 Community Profile,3,17,,False,False,False,False,[''],True,['page']
+DOC03,Incident Response Recommendations and Considerations for Cybersecurity Risk Management: A CSF 2.0 Community Profile,3,18,,False,False,False,False,[''],True,"['page', '3']"
+DOC03,Incident Response Recommendations and Considerations for Cybersecurity Risk Management: A CSF 2.0 Community Profile,3,19,,False,False,False,True,[''],True,"['page', '3.1']"
+DOC03,Incident Response Recommendations and Considerations for Cybersecurity Risk Management: A CSF 2.0 Community Profile,3,20,,False,False,False,True,[''],True,['page']
+DOC03,Incident Response Recommendations and Considerations for Cybersecurity Risk Management: A CSF 2.0 Community Profile,3,21,,False,False,False,True,[''],True,['page']
+DOC03,Incident Response Recommendations and Considerations for Cybersecurity Risk Management: A CSF 2.0 Community Profile,3,22,,False,False,False,True,[''],True,['page']
+DOC03,Incident Response Recommendations and Considerations for Cybersecurity Risk Management: A CSF 2.0 Community Profile,3,23,,False,False,False,True,[''],True,['page']
+DOC03,Incident Response Recommendations and Considerations for Cybersecurity Risk Management: A CSF 2.0 Community Profile,3,24,,False,False,False,True,[''],True,['page']
+DOC03,Incident Response Recommendations and Considerations for Cybersecurity Risk Management: A CSF 2.0 Community Profile,3,25,,False,False,False,True,[''],True,['page']
+DOC03,Incident Response Recommendations and Considerations for Cybersecurity Risk Management: A CSF 2.0 Community Profile,3,26,,False,False,False,True,[''],True,['page']
+DOC03,Incident Response Recommendations and Considerations for Cybersecurity Risk Management: A CSF 2.0 Community Profile,3,27,,False,False,False,True,[''],True,['page']
+DOC03,Incident Response Recommendations and Considerations for Cybersecurity Risk Management: A CSF 2.0 Community Profile,3,28,,False,False,False,True,[''],True,['page']
+DOC03,Incident Response Recommendations and Considerations for Cybersecurity Risk Management: A CSF 2.0 Community Profile,3,29,,False,False,False,True,[''],True,['page']
+DOC03,Incident Response Recommendations and Considerations for Cybersecurity Risk Management: A CSF 2.0 Community Profile,3,30,,False,False,False,True,[''],True,['page']
+DOC03,Incident Response Recommendations and Considerations for Cybersecurity Risk Management: A CSF 2.0 Community Profile,3,31,,False,False,False,True,[''],True,"['page', '3.2']"
+DOC03,Incident Response Recommendations and Considerations for Cybersecurity Risk Management: A CSF 2.0 Community Profile,3,32,,False,False,False,True,[''],True,['page']
+DOC03,Incident Response Recommendations and Considerations for Cybersecurity Risk Management: A CSF 2.0 Community Profile,3,33,,False,False,False,True,[''],True,['page']
+DOC03,Incident Response Recommendations and Considerations for Cybersecurity Risk Management: A CSF 2.0 Community Profile,3,34,,False,False,False,True,[''],True,['page']
+DOC03,Incident Response Recommendations and Considerations for Cybersecurity Risk Management: A CSF 2.0 Community Profile,3,35,,False,False,False,True,[''],True,['page']
+DOC03,Incident Response Recommendations and Considerations for Cybersecurity Risk Management: A CSF 2.0 Community Profile,3,36,,False,False,False,True,[''],True,['page']
+DOC03,Incident Response Recommendations and Considerations for Cybersecurity Risk Management: A CSF 2.0 Community Profile,3,37,,False,False,False,True,[''],True,['page']
+DOC03,Incident Response Recommendations and Considerations for Cybersecurity Risk Management: A CSF 2.0 Community Profile,3,38,,False,False,False,True,[''],True,['page']
+DOC03,Incident Response Recommendations and Considerations for Cybersecurity Risk Management: A CSF 2.0 Community Profile,3,39,,False,False,False,True,[''],True,['page']
+DOC03,Incident Response Recommendations and Considerations for Cybersecurity Risk Management: A CSF 2.0 Community Profile,3,40,,False,False,False,True,[''],True,['page']
+DOC03,Incident Response Recommendations and Considerations for Cybersecurity Risk Management: A CSF 2.0 Community Profile,3,41,,False,False,False,True,[''],True,['page']
+DOC03,Incident Response Recommendations and Considerations for Cybersecurity Risk Management: A CSF 2.0 Community Profile,3,42,,False,False,False,True,[''],True,['page']
+DOC03,Incident Response Recommendations and Considerations for Cybersecurity Risk Management: A CSF 2.0 Community Profile,3,43,,False,False,False,True,[''],True,['page']
+DOC03,Incident Response Recommendations and Considerations for Cybersecurity Risk Management: A CSF 2.0 Community Profile,3,44,,False,False,False,True,[''],True,"['page', 'bookmark']"
+DOC03,Incident Response Recommendations and Considerations for Cybersecurity Risk Management: A CSF 2.0 Community Profile,3,45,,False,False,False,True,[''],True,['page']
+DOC03,Incident Response Recommendations and Considerations for Cybersecurity Risk Management: A CSF 2.0 Community Profile,3,46,,False,False,False,False,[''],True,"['page', 'Appendix A']"
+DOC03,Incident Response Recommendations and Considerations for Cybersecurity Risk Management: A CSF 2.0 Community Profile,3,47,,False,False,False,False,[''],True,"['page', 'Appendix B']"
+DOC03,Incident Response Recommendations and Considerations for Cybersecurity Risk Management: A CSF 2.0 Community Profile,3,48,,False,False,False,False,[''],True,"['page', 'Appendix C']"
+DOC04,Computer Security Incident Handling Guide,2,1,,False,False,True,True,[''],True,['page']
+DOC04,Computer Security Incident Handling Guide,2,2,,False,False,True,True,[''],True,['page']
+DOC04,Computer Security Incident Handling Guide,2,3,,False,False,False,True,[''],True,['page']
+DOC04,Computer Security Incident Handling Guide,2,4,,False,False,False,False,[''],True,['page']
+DOC04,Computer Security Incident Handling Guide,2,5,,False,False,False,True,[''],True,"['page', '100']"
+DOC04,Computer Security Incident Handling Guide,2,6,,False,False,False,False,[''],True,['page']
+DOC04,Computer Security Incident Handling Guide,2,7,,False,False,False,False,[''],True,['page']
+DOC04,Computer Security Incident Handling Guide,2,8,,False,False,False,False,[''],True,"['page', '2', '2.3', '2.3.4', '2.4.3', '2.4.4', '3.2.3', '3.3.1', '3.3.2']"
+DOC04,Computer Security Incident Handling Guide,2,9,,False,False,False,False,[''],True,"['page', '4.1.2']"
+DOC04,Computer Security Incident Handling Guide,2,10,,False,False,False,False,[''],True,['page']
+DOC04,Computer Security Incident Handling Guide,2,11,,False,False,False,True,[''],True,['page']
+DOC04,Computer Security Incident Handling Guide,2,12,,False,False,False,False,[''],True,['page']
+DOC04,Computer Security Incident Handling Guide,2,13,,False,False,False,False,[''],True,['page']
+DOC04,Computer Security Incident Handling Guide,2,14,,False,False,False,True,[''],False,"['1', '1.1', '1.2', '1.3', '1.4']"
+DOC04,Computer Security Incident Handling Guide,2,15,,False,False,False,False,[''],True,['page']
+DOC04,Computer Security Incident Handling Guide,2,16,,False,False,False,True,[''],False,"['2', '2.1', '2.2']"
+DOC04,Computer Security Incident Handling Guide,2,17,,False,False,False,True,[''],True,"['page', '2.3', '2.3.1']"
+DOC04,Computer Security Incident Handling Guide,2,18,,False,False,False,False,[''],True,"['page', '2.3.2', '2.3.3']"
+DOC04,Computer Security Incident Handling Guide,2,19,,False,False,False,False,[''],True,"['page', '2.3.4']"
+DOC04,Computer Security Incident Handling Guide,2,20,,False,False,True,True,[''],True,"['page', '2.3.4.1']"
+DOC04,Computer Security Incident Handling Guide,2,21,,False,False,False,True,[''],True,"['page', '2.3.4.2', '2.3.4.3']"
+DOC04,Computer Security Incident Handling Guide,2,22,,False,False,False,True,[''],True,"['page', '2.3.4.4', '10']"
+DOC04,Computer Security Incident Handling Guide,2,23,,False,False,False,True,[''],True,"['page', '2.4', '2.4.1']"
+DOC04,Computer Security Incident Handling Guide,2,24,,False,False,False,True,[''],True,"['page', '2.4.2']"
+DOC04,Computer Security Incident Handling Guide,2,25,,False,False,False,False,[''],True,['page']
+DOC04,Computer Security Incident Handling Guide,2,26,,False,False,False,False,[''],True,"['page', '2.4.3']"
+DOC04,Computer Security Incident Handling Guide,2,27,,False,False,False,False,[''],True,"['page', '2.4.4']"
+DOC04,Computer Security Incident Handling Guide,2,28,,False,False,False,True,[''],True,"['page', '2.5']"
+DOC04,Computer Security Incident Handling Guide,2,29,,False,False,False,False,[''],True,"['page', '2.6']"
+DOC04,Computer Security Incident Handling Guide,2,30,,False,False,False,False,[''],True,['page']
+DOC04,Computer Security Incident Handling Guide,2,31,,False,False,True,True,[''],False,"['3', '3.1', '3.1.1']"
+DOC04,Computer Security Incident Handling Guide,2,32,,False,False,False,True,[''],True,['page']
+DOC04,Computer Security Incident Handling Guide,2,33,,False,False,False,True,[''],True,"['page', '3.1.2', '23']"
+DOC04,Computer Security Incident Handling Guide,2,34,,False,False,False,True,[''],True,"['page', '29']"
+DOC04,Computer Security Incident Handling Guide,2,35,,False,False,True,True,[''],False,"['3.2', '3.2.1']"
+DOC04,Computer Security Incident Handling Guide,2,36,,False,False,False,False,[''],True,"['page', '3.2.2']"
+DOC04,Computer Security Incident Handling Guide,2,37,,False,False,False,True,[''],True,"['page', '3.2.3']"
+DOC04,Computer Security Incident Handling Guide,2,38,,False,False,False,True,[''],True,"['page', '3.2.4']"
+DOC04,Computer Security Incident Handling Guide,2,39,,False,False,False,True,[''],True,['page']
+DOC04,Computer Security Incident Handling Guide,2,40,,False,False,False,True,[''],True,"['page', '3.2.5', '35']"
+DOC04,Computer Security Incident Handling Guide,2,41,,False,False,False,True,[''],True,['page']
+DOC04,Computer Security Incident Handling Guide,2,42,,False,False,False,False,[''],False,['3.2.6']
+DOC04,Computer Security Incident Handling Guide,2,43,,False,False,False,True,[''],True,"['page', '3.2.7']"
+DOC04,Computer Security Incident Handling Guide,2,44,,False,False,False,False,[''],True,['page']
+DOC04,Computer Security Incident Handling Guide,2,45,,False,False,True,True,[''],False,"['3.3', '3.3.1']"
+DOC04,Computer Security Incident Handling Guide,2,46,,False,False,False,True,[''],True,"['page', '3.3.2']"
+DOC04,Computer Security Incident Handling Guide,2,47,,False,False,False,False,[''],False,"['3.3.3', '3.3.4']"
+DOC04,Computer Security Incident Handling Guide,2,48,,False,False,True,True,[''],True,"['page', '3.4', '3.4.1']"
+DOC04,Computer Security Incident Handling Guide,2,49,,False,False,False,True,[''],True,"['page', '3.4.2']"
+DOC04,Computer Security Incident Handling Guide,2,50,,False,False,False,True,[''],True,['page']
+DOC04,Computer Security Incident Handling Guide,2,51,,False,False,False,False,[''],True,"['page', '3.4.3']"
+DOC04,Computer Security Incident Handling Guide,2,52,,False,False,False,True,[''],True,"['page', '3.5', '1', '1.1', '1.2', '1.3', '1.4', '2', '3', '4', '5', '6', '6.1', '6.2', '6.3', '7', '7.1', '7.2', '7.3', '8', '9', '3.6']"
+DOC04,Computer Security Incident Handling Guide,2,53,,False,False,False,False,[''],True,['page']
+DOC04,Computer Security Incident Handling Guide,2,54,,False,False,False,False,[''],True,['page']
+DOC04,Computer Security Incident Handling Guide,2,55,,False,False,False,True,[''],False,"['4', '4.1']"
+DOC04,Computer Security Incident Handling Guide,2,56,,False,False,True,False,[''],True,"['page', '4.1.1']"
+DOC04,Computer Security Incident Handling Guide,2,57,,False,False,False,True,[''],True,"['page', '4.1.2']"
+DOC04,Computer Security Incident Handling Guide,2,58,,False,False,False,False,[''],False,"['4.2', '4.2.1', '4.2.2']"
+DOC04,Computer Security Incident Handling Guide,2,59,,False,False,False,True,[''],True,"['page', '4.2.3', '4.3', '4.3.1']"
+DOC04,Computer Security Incident Handling Guide,2,60,,False,False,False,False,[''],True,"['page', '4.3.2']"
+DOC04,Computer Security Incident Handling Guide,2,61,,False,False,False,False,[''],True,"['page', '4.4']"
+DOC04,Computer Security Incident Handling Guide,2,62,,False,False,False,True,[''],True,"['page', '1', '2', '1', '2', '3', '4', '5', '6', '1', '2', '3', '4']"
+DOC04,Computer Security Incident Handling Guide,2,63,,False,False,False,False,[''],False,"['5', '1', '2', '3', '1', '2', '3', '4', '5', '6', '7', '1', '2', '3']"
+DOC04,Computer Security Incident Handling Guide,2,64,,False,False,False,False,[''],True,"['page', '1', '2', '3', '4', '5', '6', '7', '8', '1', '2', '3', '4', '1']"
+DOC04,Computer Security Incident Handling Guide,2,65,,False,False,False,False,[''],False,"['2', '3', '4', '1', '2', '3', '1', '2', '3', '4', '5', '6']"
+DOC04,Computer Security Incident Handling Guide,2,66,,False,False,False,False,[''],True,"['page', '1', '2', '3', '4', '5', '6', '1', '2', '3', '4', '5']"
+DOC04,Computer Security Incident Handling Guide,2,67,,False,False,False,False,[''],True,"['page', '1', '2', '1', '2', '3', '1', '2', '3', '4', '5']"
+DOC04,Computer Security Incident Handling Guide,2,68,,False,False,False,True,[''],True,['page']
+DOC04,Computer Security Incident Handling Guide,2,69,,False,False,False,True,[''],True,['page']
+DOC04,Computer Security Incident Handling Guide,2,70,,False,False,False,True,[''],True,['page']
+DOC04,Computer Security Incident Handling Guide,2,71,,False,False,False,True,[''],True,['page']
+DOC04,Computer Security Incident Handling Guide,2,72,,False,False,False,False,[''],True,['page']
+DOC04,Computer Security Incident Handling Guide,2,73,,False,False,False,True,[''],True,['page']
+DOC04,Computer Security Incident Handling Guide,2,74,,False,False,False,True,[''],True,"['page', 'IR-7693', 'IR-7694', 'IR-7692']"
+DOC04,Computer Security Incident Handling Guide,2,75,,False,False,False,True,[''],True,"['page', '1', '2', '3', '4', '5', '6']"
+DOC04,Computer Security Incident Handling Guide,2,76,,False,False,False,False,[''],True,"['page', '7', '8', '9', '10', '11', '12']"
+DOC04,Computer Security Incident Handling Guide,2,77,,False,False,False,False,[''],True,['page']
+DOC04,Computer Security Incident Handling Guide,2,78,,False,False,False,True,[''],True,"['page', '1', '2', '3', '4', '5', '7', '9', '10']"
+DOC04,Computer Security Incident Handling Guide,2,79,,False,False,False,True,[''],True,['page']
+DOC04,Computer Security Incident Handling Guide,2,80,,False,False,False,False,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,1,,False,False,False,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,2,,False,False,False,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,3,,False,False,True,True,[''],True,"['page', '100']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,4,,False,False,True,True,[''],True,"['page', 'bookmark']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,5,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,6,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,7,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,8,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,9,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,10,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,11,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,12,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,13,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,14,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,15,,False,False,True,True,[''],True,"['page', '3.15']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,16,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,17,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,18,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,19,,False,False,True,True,[''],True,"['page', 'bookmark']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,20,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,21,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,22,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,23,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,24,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,25,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,26,,False,False,True,True,[''],True,"['page', 'Appendix A', 'Appendix A', 'Appendix B', 'Appendix B', 'Appendix B', 'Appendix B', 'Appendix B', 'Appendix B', 'Appendix B', 'Appendix B']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,27,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,28,,False,False,True,True,[''],True,"['page', 'bookmark', '3', '6']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,29,,False,False,True,True,[''],True,"['page', '9']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,30,,False,False,True,True,[''],True,"['page', '1.2', '1.3']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,31,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,32,,False,False,True,True,[''],True,"['page', '1.4', '1.6', '22']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,33,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,34,,False,False,True,True,[''],True,"['page', 'bookmark']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,35,,False,False,True,True,[''],True,"['page', '2.2']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,36,,False,False,True,True,[''],True,"['page', 'AU-4']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,37,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,38,,False,False,True,True,[''],True,"['page', '2.3']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,39,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,40,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,41,,False,False,True,True,[''],True,"['page', '31']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,42,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,43,,False,False,True,True,[''],True,"['page', 'bookmark']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,44,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,45,,False,False,True,True,[''],True,"['page', '3.1', 'AC-1']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,46,,False,False,True,True,[''],True,"['page', 'AC-2', '1', '2', '3', '1', '2']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,47,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,48,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,49,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,50,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,51,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,52,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,53,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,54,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,55,,False,False,True,True,[''],True,"['page', 'AC-4']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,56,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,57,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,58,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,59,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,60,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,61,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,62,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,63,,False,False,True,True,[''],True,"['page', 'AC-5', 'AC-6']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,64,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,65,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,66,,False,False,True,True,[''],True,"['page', 'AC-7']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,67,,False,False,True,True,[''],True,"['page', 'AC-8', '1', '2', '3', '4', '1', '2']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,68,,False,False,True,True,[''],True,"['page', '3']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,69,,False,False,True,True,[''],True,"['page', 'AC-11']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,70,,False,False,True,True,[''],True,"['page', 'AC-12']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,71,,False,False,True,True,[''],True,"['page', 'AC-13', 'AC-14', 'AC-15', 'AC-16']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,72,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,73,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,74,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,75,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,76,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,77,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,78,,False,False,True,True,[''],True,"['page', 'AC-19']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,79,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,80,,False,False,True,True,[''],True,"['page', 'AC-20', '2']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,81,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,82,,False,False,True,True,[''],True,"['page', 'AC-21']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,83,,False,False,True,True,[''],True,"['page', 'AC-22', 'AC-23']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,84,,False,False,True,True,[''],True,"['page', 'AC-24']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,85,,False,False,True,True,[''],True,"['page', 'AC-25']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,86,,False,False,True,True,[''],True,"['page', '3.2', 'AT-1', '1']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,87,,False,False,True,True,[''],True,"['page', 'AT-2', '1', '2']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,88,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,89,,False,False,True,True,[''],True,"['page', 'AT-3']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,90,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,91,,False,False,True,True,[''],True,"['page', 'AT-4', 'AT-5', 'AT-6']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,92,,False,False,True,True,[''],True,"['page', '3.3', 'AU-1']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,93,,False,False,True,True,[''],True,"['page', 'AU-2']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,94,,False,False,True,True,[''],True,"['page', 'AU-3']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,95,,False,False,True,True,[''],True,"['page', 'AU-4', 'AU-5']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,96,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,97,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,98,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,99,,False,False,True,True,[''],True,"['page', 'AU-7']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,100,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,101,,False,False,True,True,[''],True,"['page', 'AU-9']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,102,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,103,,False,False,True,True,[''],True,"['page', 'AU-10']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,104,,False,False,True,True,[''],True,"['page', 'AU-12']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,105,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,106,,False,False,True,True,[''],True,"['page', '1']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,107,,False,False,True,True,[''],True,"['page', 'AU-14']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,108,,False,False,True,True,[''],True,"['page', 'AU-15', 'AU-16']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,109,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,110,,False,False,True,True,[''],True,"['page', '3.4', 'CA-1', '2']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,111,,False,False,True,True,[''],True,"['page', 'CA-2', '1', '2']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,112,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,113,,False,False,True,True,[''],True,"['page', 'CA-3']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,114,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,115,,False,False,True,True,[''],True,"['page', 'CA-4', 'CA-5']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,116,,False,False,True,True,[''],True,"['page', 'CA-6', '2']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,117,,False,False,True,True,[''],True,"['page', 'CA-7']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,118,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,119,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,120,,False,False,True,True,[''],True,"['page', 'CA-8']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,121,,False,False,True,True,[''],True,"['page', 'CA-9']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,122,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,123,,False,False,True,True,[''],True,"['page', '3.5', 'CM-1']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,124,,False,False,True,True,[''],True,"['page', 'CM-2', '2', '3']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,125,,False,False,True,True,[''],True,"['page', 'CM-3']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,126,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,127,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,128,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,129,,False,False,True,True,[''],True,"['page', 'CM-5']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,130,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,131,,False,False,True,True,[''],True,"['page', 'CM-7']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,132,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,133,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,134,,False,False,True,True,[''],True,"['page', 'CM-8', '1', '2', '3']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,135,,False,False,True,True,[''],True,"['page', '4', '5']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,136,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,137,,False,False,True,True,[''],True,"['page', 'CM-9']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,138,,False,False,True,True,[''],True,"['page', 'CM-10']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,139,,False,False,True,True,[''],True,"['page', 'CM-11']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,140,,False,False,True,True,[''],True,"['page', 'CM-12', 'CM-13']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,141,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,142,,False,False,True,True,[''],True,"['page', '3.6', 'CP-1']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,143,,False,False,True,True,[''],True,"['page', 'CP-2', '1', '2', '3', '4', '6']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,144,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,145,,False,False,True,True,[''],True,"['page', 'CP-3', '1', '2']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,146,,False,False,True,True,[''],True,"['page', 'CP-4']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,147,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,148,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,149,,False,False,True,True,[''],True,"['page', 'CP-7']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,150,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,151,,False,False,True,True,[''],True,"['page', 'CP-8']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,152,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,153,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,154,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,155,,False,False,True,True,[''],True,"['page', 'CP-10']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,156,,False,False,True,True,[''],True,"['page', 'CP-11', 'CP-13']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,157,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,158,,False,False,True,True,[''],True,"['page', '3.7', 'IA-1', '2']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,159,,False,False,True,True,[''],True,"['page', 'IA-2']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,160,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,161,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,162,,False,False,True,True,[''],True,"['page', 'IA-3']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,163,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,164,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,165,,False,False,True,True,[''],True,"['page', 'IA-5']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,166,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,167,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,168,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,169,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,170,,False,False,True,True,[''],True,"['page', 'IA-6', 'IA-7', 'IA-8']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,171,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,172,,False,False,True,True,[''],True,"['page', 'IA-9']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,173,,False,False,True,True,[''],True,"['page', 'IA-10']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,174,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,175,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,176,,False,False,True,True,[''],True,"['page', '3.8', 'IR-1']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,177,,False,False,True,True,[''],True,"['page', 'IR-2', '1', '2']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,178,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,179,,False,False,True,True,[''],True,"['page', 'IR-4']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,180,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,181,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,182,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,183,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,184,,False,False,True,True,[''],True,"['page', 'IR-6']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,185,,False,False,True,True,[''],True,"['page', 'IR-7', 'IR-8', '1', '2', '3', '4', '5']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,186,,False,False,True,True,[''],True,"['page', '6', '7', '8', '9', '10', 'IR-9']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,187,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,188,,False,False,True,True,[''],True,"['page', 'IR-10']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,189,,False,False,True,True,[''],True,"['page', '3.9', 'MA-1']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,190,,False,False,True,True,[''],True,"['page', 'MA-2', 'MA-3']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,191,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,192,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,193,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,194,,False,False,True,True,[''],True,"['page', 'MA-5']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,195,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,196,,False,False,True,True,[''],True,"['page', 'MA-6']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,197,,False,False,True,True,[''],True,"['page', 'MA-7']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,198,,False,False,True,True,[''],True,"['page', '3.10', 'MP-1']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,199,,False,False,True,True,[''],True,"['page', 'MP-2', 'MP-4']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,200,,False,False,True,True,[''],True,"['page', 'MP-5']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,201,,False,False,True,True,[''],True,"['page', 'MP-6']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,202,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,203,,False,False,True,True,[''],True,"['page', 'MP-7']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,204,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,205,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,206,,False,False,True,True,[''],True,"['page', '3.11', 'PE-1', '2']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,207,,False,False,True,True,[''],True,"['page', 'PE-2']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,208,,False,False,True,True,[''],True,"['page', 'PE-3', '1', '2']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,209,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,210,,False,False,True,True,[''],True,"['page', 'PE-4', 'PE-5']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,211,,False,False,True,True,[''],True,"['page', 'PE-6']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,212,,False,False,True,True,[''],True,"['page', 'PE-7', 'PE-8']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,213,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,214,,False,False,True,True,[''],True,"['page', 'PE-10']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,215,,False,False,True,True,[''],True,"['page', 'PE-12', 'PE-13']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,216,,False,False,True,True,[''],True,"['page', 'PE-14']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,217,,False,False,True,True,[''],True,"['page', 'PE-15', 'PE-16']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,218,,False,False,True,True,[''],True,"['page', 'PE-17', 'PE-18', 'PE-19']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,219,,False,False,True,True,[''],True,"['page', 'PE-20', 'PE-21', 'PE-22']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,220,,False,False,True,True,[''],True,"['page', 'AC-4', 'PE-23']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,221,,False,False,True,True,[''],True,"['page', '3.12', 'PL-1']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,222,,False,False,True,True,[''],True,"['page', 'PL-2', '1', '2', '3', '4', '5', '7', '9', '12', '13', '14', '15']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,223,,False,False,True,True,[''],True,"['page', 'PL-3']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,224,,False,False,True,True,[''],True,"['page', 'PL-4']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,225,,False,False,True,True,[''],True,"['page', 'PL-5', 'PL-6', 'PL-7', '1', '2', '3']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,226,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,227,,False,False,True,True,[''],True,"['page', 'PL-9']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,228,,False,False,True,True,[''],True,"['page', 'PL-10', 'PL-11']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,229,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,230,,False,False,True,True,[''],True,"['page', '3.13', 'PM-1', '1', '2', '3']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,231,,False,False,True,True,[''],True,"['page', 'PM-2', 'PM-3']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,232,,False,False,True,True,[''],True,"['page', '3']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,233,,False,False,True,True,[''],True,"['page', 'PM-5', 'PM-7']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,234,,False,False,True,True,[''],True,"['page', 'PM-9', '1', '2']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,235,,False,False,True,True,[''],True,"['page', 'PM-11']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,236,,False,False,True,True,[''],True,"['page', 'PM-12']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,237,,False,False,True,True,[''],True,"['page', 'PM-13', 'PM-14', '1', '2']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,238,,False,False,True,True,[''],True,"['page', 'PM-15', 'PM-16']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,239,,False,False,True,True,[''],True,"['page', 'PM-17', '1', '2', '3', '4', '5', '6']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,240,,False,False,True,True,[''],True,"['page', 'PM-19', 'PM-20']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,241,,False,False,True,True,[''],True,"['page', 'PM-21', '1', '2']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,242,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,243,,False,False,True,True,[''],True,"['page', 'PM-24']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,244,,False,False,True,True,[''],True,"['page', 'PM-25', 'PM-26']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,245,,False,False,True,True,[''],True,"['page', 'PM-27', 'PM-28', '1', '2', '3', '4']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,246,,False,False,True,True,[''],True,"['page', 'PM-29', 'PM-30']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,247,,False,False,True,True,[''],True,"['page', 'PM-31']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,248,,False,False,True,True,[''],True,"['page', 'PM-32']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,249,,False,False,True,True,[''],True,"['page', '3.14', 'PS-1']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,250,,False,False,True,True,[''],True,"['page', 'PS-2', 'PS-3']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,251,,False,False,True,True,[''],True,"['page', 'PS-4']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,252,,False,False,True,True,[''],True,"['page', 'PS-5']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,253,,False,False,True,True,[''],True,"['page', 'PS-6']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,254,,False,False,True,True,[''],True,"['page', 'PS-7', 'PS-8']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,255,,False,False,True,True,[''],True,"['page', 'PS-9']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,256,,False,False,True,True,[''],True,"['page', '3.15', 'PT-1', '2', '1', '2']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,257,,False,False,True,True,[''],True,"['page', 'PT-2']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,258,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,259,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,260,,False,False,True,True,[''],True,"['page', 'PT-5']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,261,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,262,,False,False,True,True,[''],True,"['page', 'PT-6']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,263,,False,False,True,True,[''],True,"['page', 'PT-7']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,264,,False,False,True,True,[''],True,"['page', 'PT-8']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,265,,False,False,True,True,[''],True,"['page', '3.16', 'RA-1']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,266,,False,False,True,True,[''],True,"['page', 'RA-2']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,267,,False,False,True,True,[''],True,"['page', 'RA-3', '1']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,268,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,269,,False,False,True,True,[''],True,"['page', 'RA-4', 'RA-5', '1']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,270,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,271,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,272,,False,False,True,True,[''],True,"['page', 'RA-6']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,273,,False,False,True,True,[''],True,"['page', 'RA-7', 'RA-8', '2']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,274,,False,False,True,True,[''],True,"['page', 'RA-9', 'RA-10']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,275,,False,False,True,True,[''],True,"['page', '1', '2']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,276,,False,False,True,True,[''],True,"['page', '3.17', 'SA-1', '2']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,277,,False,False,True,True,[''],True,"['page', 'SA-2']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,278,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,279,,False,False,True,True,[''],True,"['page', 'SA-4']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,280,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,281,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,282,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,283,,False,False,True,True,[''],True,"['page', 'SA-5', '1', '2', '3', '3']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,284,,False,False,True,True,[''],True,"['page', 'SA-6', 'SA-7', 'SA-8']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,285,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,286,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,287,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,288,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,289,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,290,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,291,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,292,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,293,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,294,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,295,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,296,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,297,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,298,,False,False,True,True,[''],True,"['page', 'SA-9']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,299,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,300,,False,False,True,True,[''],True,"['page', 'SA-10']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,301,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,302,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,303,,False,False,True,True,[''],True,"['page', 'SA-11']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,304,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,305,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,306,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,307,,False,False,True,True,[''],True,"['page', 'SA-12', 'SA-13']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,308,,False,False,True,True,[''],True,"['page', 'SA-14', 'SA-15', '2', '3', '4']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,309,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,310,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,311,,False,False,True,True,[''],True,"['page', 'SA-17']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,312,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,313,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,314,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,315,,False,False,True,True,[''],True,"['page', 'SA-18']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,316,,False,False,True,True,[''],True,"['page', 'SA-19', 'SA-20', 'SA-21']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,317,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,318,,False,False,True,True,[''],True,"['page', 'SA-23']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,319,,False,False,True,True,[''],True,"['page', '3.18', 'SC-1']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,320,,False,False,True,True,[''],True,"['page', 'SC-2']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,321,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,322,,False,False,True,True,[''],True,"['page', 'SC-4']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,323,,False,False,True,True,[''],True,"['page', 'SC-5']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,324,,False,False,True,True,[''],True,"['page', 'SC-7']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,325,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,326,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,327,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,328,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,329,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,330,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,331,,False,False,True,True,[''],True,"['page', 'SC-8']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,332,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,333,,False,False,True,True,[''],True,"['page', 'SC-9', 'SC-10', 'SC-11']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,334,,False,False,True,True,[''],True,"['page', 'SC-12']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,335,,False,False,True,True,[''],True,"['page', 'SC-13']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,336,,False,False,True,True,[''],True,"['page', 'SC-14', 'SC-15']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,337,,False,False,True,True,[''],True,"['page', 'SC-16']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,338,,False,False,True,True,[''],True,"['page', 'SC-17', 'SC-18']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,339,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,340,,False,False,True,True,[''],True,"['page', 'SC-19', 'SC-20', 'SC-21']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,341,,False,False,True,True,[''],True,"['page', 'SC-23']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,342,,False,False,True,True,[''],True,"['page', 'SC-24', 'SC-25']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,343,,False,False,True,True,[''],True,"['page', 'SC-26', 'SC-28']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,344,,False,False,True,True,[''],True,"['page', 'SC-29']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,345,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,346,,False,False,True,True,[''],True,"['page', 'SC-31']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,347,,False,False,True,True,[''],True,"['page', 'SC-32']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,348,,False,False,True,True,[''],True,"['page', 'SC-33', 'SC-34']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,349,,False,False,True,True,[''],True,"['page', 'SC-35', 'SC-36']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,350,,False,False,True,True,[''],True,"['page', 'SC-37']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,351,,False,False,True,True,[''],True,"['page', 'SC-39', 'SC-40']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,352,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,353,,False,False,True,True,[''],True,"['page', 'SC-41']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,354,,False,False,True,True,[''],True,"['page', 'SC-43']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,355,,False,False,True,True,[''],True,"['page', 'SC-44', 'SC-45']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,356,,False,False,True,True,[''],True,"['page', 'SC-46', 'SC-47']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,357,,False,False,True,True,[''],True,"['page', 'SC-48', 'SC-49', 'SC-50']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,358,,False,False,True,True,[''],True,"['page', 'SC-51']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,359,,False,False,True,True,[''],True,"['page', '3.19', 'SI-1']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,360,,False,False,True,True,[''],True,"['page', 'SI-2']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,361,,False,False,True,True,[''],True,"['page', 'SI-3', '1']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,362,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,363,,False,False,True,True,[''],True,"['page', 'SI-4']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,364,,False,False,True,True,[''],True,"['page', '1', '2', '1', '2']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,365,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,366,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,367,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,368,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,369,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,370,,False,False,True,True,[''],True,"['page', 'SI-5']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,371,,False,False,True,True,[''],True,"['page', 'SI-6']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,372,,False,False,True,True,[''],True,"['page', 'SI-7']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,373,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,374,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,375,,False,False,True,True,[''],True,"['page', 'SI-8']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,376,,False,False,True,True,[''],True,"['page', 'SI-9', 'SI-10']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,377,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,378,,False,False,True,True,[''],True,"['page', 'SI-12']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,379,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,380,,False,False,True,True,[''],True,"['page', 'SI-13']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,381,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,382,,False,False,True,True,[''],True,"['page', 'SI-15', 'SI-16']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,383,,False,False,True,True,[''],True,"['page', 'SI-17']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,384,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,385,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,386,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,387,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,388,,False,False,True,True,[''],True,"['page', 'SI-21', 'SI-22', 'SI-23']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,389,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,390,,False,False,True,True,[''],True,"['page', '3.20', 'SR-1']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,391,,False,False,True,True,[''],True,"['page', 'SR-2']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,392,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,393,,False,False,True,True,[''],True,"['page', 'SR-4']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,394,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,395,,False,False,True,True,[''],True,"['page', 'SR-5']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,396,,False,False,True,True,[''],True,"['page', 'SR-6']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,397,,False,False,True,True,[''],True,"['page', 'SR-7']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,398,,False,False,True,True,[''],True,"['page', 'SR-8']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,399,,False,False,True,True,[''],True,"['page', 'SR-10']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,400,,False,False,True,True,[''],True,"['page', 'SR-12']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,401,,False,False,True,True,[''],True,"['page', 'bookmark']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,402,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,403,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,404,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,405,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,406,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,407,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,408,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,409,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,410,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,411,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,412,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,413,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,414,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,415,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,416,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,417,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,418,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,419,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,420,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,421,,False,False,True,True,[''],True,"['page', 'bookmark']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,422,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,423,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,424,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,425,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,426,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,427,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,428,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,429,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,430,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,431,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,432,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,433,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,434,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,435,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,436,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,437,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,438,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,439,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,440,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,441,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,442,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,443,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,444,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,445,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,446,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,447,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,448,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,449,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,450,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,451,,False,False,True,True,[''],True,"['page', 'bookmark']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,452,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,453,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,454,,False,False,True,True,[''],True,['page']
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,455,,False,False,True,True,[''],True,"['page', 'bookmark']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,456,,False,False,True,True,[''],True,"['page', 'AC-1', 'AC-2', 'AC-4']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,457,,False,False,True,True,[''],True,"['page', 'AC-5', 'AC-6', 'AC-7', 'AC-8', 'AC-9']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,458,,False,False,True,True,[''],True,"['page', 'AC-10', 'AC-11', 'AC-12', 'AC-15', 'AC-17', 'AC-18']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,459,,False,False,True,True,[''],True,"['page', 'AC-19', 'AC-20', 'AC-22', 'AC-25']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,460,,False,False,True,True,[''],True,"['page', 'AT-1', 'AT-2', 'AT-3', 'AT-6']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,461,,False,False,True,True,[''],True,"['page', 'AU-1', 'AU-2', 'AU-5', 'AU-6', 'AU-7', 'AU-8', 'AU-9']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,462,,False,False,True,True,[''],True,"['page', 'AU-10', 'AU-12', 'AU-13', 'AU-14', 'AU-15', 'AU-16']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,463,,False,False,True,True,[''],True,"['page', 'CA-1', 'CA-2', 'CA-3', 'CA-6', 'CA-8', 'CA-9']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,464,,False,False,True,True,[''],True,"['page', 'CM-1', 'CM-2', 'CM-4', 'CM-5', 'CM-6', 'CM-7']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,465,,False,False,True,True,[''],True,"['page', 'CM-8', 'CM-9', 'CM-10', 'CM-12', 'CM-13', 'CM-14']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,466,,False,False,True,True,[''],True,"['page', 'CP-1', 'CP-2', 'CP-6', 'CP-7', 'CP-8', 'CP-9']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,467,,False,False,True,True,[''],True,"['page', 'CP-10', 'CP-13']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,468,,False,False,True,True,[''],True,"['page', 'IA-1', 'IA-2', 'IA-4', 'IA-5']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,469,,False,False,True,True,[''],True,"['page', 'IA-7', 'IA-8', 'IA-12']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,470,,False,False,True,True,[''],True,"['page', 'IR-1', 'IR-2', 'IR-3', 'IR-4', 'IR-5', 'IR-6', 'IR-7', 'IR-8', 'IR-9']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,471,,False,False,True,True,[''],True,"['page', 'IR-10']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,472,,False,False,True,True,[''],True,"['page', 'MA-1', 'MA-2', 'MA-3', 'MA-4', 'MA-6', 'MA-7']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,473,,False,False,True,True,[''],True,"['page', 'MP-1', 'MP-2', 'MP-3', 'MP-4', 'MP-5', 'MP-7', 'MP-8']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,474,,False,False,True,True,[''],True,"['page', 'PE-1', 'PE-2', 'PE-3', 'PE-7', 'PE-8', 'PE-9', 'PE-10', 'PE-11', 'PE-12', 'PE-13']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,475,,False,False,True,True,[''],True,"['page', 'PE-14', 'PE-15', 'PE-17', 'PE-18', 'PE-20', 'PE-21', 'PE-22']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,476,,False,False,True,True,[''],True,"['page', 'PL-1', 'PL-2', 'PL-3', 'PL-5', 'PL-8', 'PL-11']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,477,,False,False,True,True,[''],True,"['page', 'PM-1', 'PM-2', 'PM-3', 'PM-4', 'PM-5', 'PM-7', 'PM-8', 'PM-10', 'PM-11', 'PM-15', 'PM-16', 'PM-18', 'PM-19', 'PM-20', 'PM-21', 'PM-22', 'PM-23', 'PM-24', 'PM-25', 'PM-26', 'PM-28', 'PM-29', 'PM-30', 'PM-31', 'PM-32']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,478,,False,False,True,True,[''],True,"['page', 'PS-1', 'PS-2', 'PS-3', 'PS-4', 'PS-6', 'PS-8', 'PS-9']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,479,,False,False,True,True,[''],True,"['page', 'PT-1', 'PT-2', 'PT-3', 'PT-4', 'PT-5', 'PT-7']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,480,,False,False,True,True,[''],True,"['page', 'RA-1', 'RA-2', 'RA-3', 'RA-4', 'RA-6', 'RA-7', 'RA-8', 'RA-9', 'RA-10']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,481,,False,False,True,True,[''],True,"['page', 'SA-1', 'SA-2', 'SA-3', 'SA-6', 'SA-7', 'SA-8']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,482,,False,False,True,True,[''],True,"['page', 'SA-10', 'SA-11']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,483,,False,False,True,True,[''],True,"['page', 'SA-12', 'SA-15', 'SA-16', 'SA-17']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,484,,False,False,True,True,[''],True,"['page', 'SA-18', 'SA-21', 'SA-22']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,485,,False,False,True,True,[''],True,"['page', 'SC-1', 'SC-2', 'SC-3', 'SC-6', 'SC-7']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,486,,False,False,True,True,[''],True,"['page', 'SC-8', 'SC-9', 'SC-10', 'SC-12', 'SC-13', 'SC-14', 'SC-15', 'SC-16', 'SC-17', 'SC-18']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,487,,False,False,True,True,[''],True,"['page', 'SC-19', 'SC-20', 'SC-21', 'SC-22', 'SC-23', 'SC-24', 'SC-25', 'SC-26', 'SC-27', 'SC-28', 'SC-29', 'SC-30', 'SC-31', 'SC-32']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,488,,False,False,True,True,[''],True,"['page', 'SC-33', 'SC-34', 'SC-35', 'SC-36', 'SC-37', 'SC-40', 'SC-41', 'SC-42', 'SC-43', 'SC-44', 'SC-45', 'SC-48', 'SC-49', 'SC-50', 'SC-51']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,489,,False,False,True,True,[''],True,"['page', 'SI-1', 'SI-2', 'SI-3', 'SI-4']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,490,,False,False,True,True,[''],True,"['page', 'SI-5', 'SI-6', 'SI-7', 'SI-8', 'SI-9', 'SI-10', 'SI-11', 'SI-12']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,491,,False,False,True,True,[''],True,"['page', 'SI-13', 'SI-14', 'SI-15', 'SI-16', 'SI-19', 'SI-20', 'SI-22', 'SI-23']"
+DOC05,Security and Privacy Controls for Information Systems and Organizations,5,492,,False,False,True,True,[''],True,"['page', 'SR-1', 'SR-2', 'SR-3', 'SR-4', 'SR-5', 'SR-6', 'SR-8', 'SR-9', 'SR-10', 'SR-11', 'SR-12']"
+DOC06,Guide for Conducting Risk Assessments,1,1,,False,False,True,True,[''],True,"['page', 'bookmark', 'bookmark', 'bookmark', 'bookmark']"
+DOC06,Guide for Conducting Risk Assessments,1,2,,False,False,False,False,"['', '________________________________________________________________________________________________']",True,['page']
+DOC06,Guide for Conducting Risk Assessments,1,3,,False,False,False,True,"['', '________________________________________________________________________________________________']",True,"['page', 'bookmark', '100']"
+DOC06,Guide for Conducting Risk Assessments,1,4,,False,False,False,True,"['', '________________________________________________________________________________________________']",True,['page']
+DOC06,Guide for Conducting Risk Assessments,1,5,,False,False,False,False,"['', '________________________________________________________________________________________________']",True,['page']
+DOC06,Guide for Conducting Risk Assessments,1,6,,False,False,False,True,"['', '________________________________________________________________________________________________']",True,['page']
+DOC06,Guide for Conducting Risk Assessments,1,7,,False,False,False,False,"['', '________________________________________________________________________________________________']",True,"['page', '3.3']"
+DOC06,Guide for Conducting Risk Assessments,1,8,,False,False,False,False,"['', '________________________________________________________________________________________________']",True,['page']
+DOC06,Guide for Conducting Risk Assessments,1,9,,False,False,False,True,"['', '________________________________________________________________________________________________']",True,['page']
+DOC06,Guide for Conducting Risk Assessments,1,10,,False,False,False,True,"['', '________________________________________________________________________________________________']",True,"['page', '8']"
+DOC06,Guide for Conducting Risk Assessments,1,11,,False,False,False,True,"['', '________________________________________________________________________________________________']",True,"['page', '1.1', '3542', '1.2']"
+DOC06,Guide for Conducting Risk Assessments,1,12,,False,False,False,True,"['', '________________________________________________________________________________________________']",True,"['page', '1.3', '1.4']"
+DOC06,Guide for Conducting Risk Assessments,1,13,,False,False,False,True,"['', '________________________________________________________________________________________________']",True,"['page', '2.1']"
+DOC06,Guide for Conducting Risk Assessments,1,14,,False,False,False,True,"['', '________________________________________________________________________________________________']",True,"['page', '2.2']"
+DOC06,Guide for Conducting Risk Assessments,1,15,,False,False,False,False,"['', '________________________________________________________________________________________________']",True,"['page', '2.3']"
+DOC06,Guide for Conducting Risk Assessments,1,16,,False,False,False,True,"['', '________________________________________________________________________________________________']",True,['page']
+DOC06,Guide for Conducting Risk Assessments,1,17,,False,False,False,True,"['', '________________________________________________________________________________________________']",True,"['page', '2.3.1', '23']"
+DOC06,Guide for Conducting Risk Assessments,1,18,,False,False,False,True,"['', '________________________________________________________________________________________________']",True,['page']
+DOC06,Guide for Conducting Risk Assessments,1,19,,False,False,False,True,"['', '________________________________________________________________________________________________']",True,['page']
+DOC06,Guide for Conducting Risk Assessments,1,20,,False,False,False,True,"['', '________________________________________________________________________________________________']",True,['page']
+DOC06,Guide for Conducting Risk Assessments,1,21,,False,False,False,True,"['', '________________________________________________________________________________________________']",True,['page']
+DOC06,Guide for Conducting Risk Assessments,1,22,,False,False,False,True,"['', '________________________________________________________________________________________________']",True,['page']
+DOC06,Guide for Conducting Risk Assessments,1,23,,False,False,False,False,"['', '________________________________________________________________________________________________']",True,"['page', '2.3.2']"
+DOC06,Guide for Conducting Risk Assessments,1,24,,False,False,False,True,"['', '________________________________________________________________________________________________']",True,"['page', '2.3.3']"
+DOC06,Guide for Conducting Risk Assessments,1,25,,False,False,False,True,"['', '________________________________________________________________________________________________']",True,"['page', '2.3.4', '33']"
+DOC06,Guide for Conducting Risk Assessments,1,26,,False,False,False,True,"['', '________________________________________________________________________________________________']",True,"['page', '2.4']"
+DOC06,Guide for Conducting Risk Assessments,1,27,,False,False,False,True,"['', '________________________________________________________________________________________________']",True,"['page', '2.4.1']"
+DOC06,Guide for Conducting Risk Assessments,1,28,,False,False,False,True,"['', '________________________________________________________________________________________________']",True,"['page', '2.4.2', '2.4.3', '36']"
+DOC06,Guide for Conducting Risk Assessments,1,29,,False,False,False,True,"['', '________________________________________________________________________________________________']",True,['page']
+DOC06,Guide for Conducting Risk Assessments,1,30,,False,False,False,True,"['', '________________________________________________________________________________________________']",True,['page']
+DOC06,Guide for Conducting Risk Assessments,1,31,,False,False,False,True,"['', '________________________________________________________________________________________________']",True,"['page', '2.4.4']"
+DOC06,Guide for Conducting Risk Assessments,1,32,,False,False,False,True,"['', '________________________________________________________________________________________________']",True,['page']
+DOC06,Guide for Conducting Risk Assessments,1,33,,False,False,False,False,"['', '________________________________________________________________________________________________']",True,"['page', '3.1']"
+DOC06,Guide for Conducting Risk Assessments,1,34,,False,False,False,False,"['', '________________________________________________________________________________________________']",True,['page']
+DOC06,Guide for Conducting Risk Assessments,1,35,,False,False,False,False,"['', '________________________________________________________________________________________________']",True,['page']
+DOC06,Guide for Conducting Risk Assessments,1,36,,False,False,False,False,"['', '________________________________________________________________________________________________']",True,['page']
+DOC06,Guide for Conducting Risk Assessments,1,37,,False,False,False,True,"['', '________________________________________________________________________________________________']",True,['page']
+DOC06,Guide for Conducting Risk Assessments,1,38,,False,False,False,True,"['', '________________________________________________________________________________________________']",True,"['page', '3.2']"
+DOC06,Guide for Conducting Risk Assessments,1,39,,False,False,False,True,"['', '________________________________________________________________________________________________']",True,['page']
+DOC06,Guide for Conducting Risk Assessments,1,40,,False,False,False,True,"['', '________________________________________________________________________________________________']",True,['page']
+DOC06,Guide for Conducting Risk Assessments,1,41,,False,False,False,False,"['', '________________________________________________________________________________________________']",True,['page']
+DOC06,Guide for Conducting Risk Assessments,1,42,,False,False,False,True,"['', '________________________________________________________________________________________________']",True,['page']
+DOC06,Guide for Conducting Risk Assessments,1,43,,False,False,False,True,"['', '________________________________________________________________________________________________']",True,['page']
+DOC06,Guide for Conducting Risk Assessments,1,44,,False,False,False,True,"['', '________________________________________________________________________________________________']",True,['page']
+DOC06,Guide for Conducting Risk Assessments,1,45,,False,False,False,True,"['', '________________________________________________________________________________________________']",True,['page']
+DOC06,Guide for Conducting Risk Assessments,1,46,,False,False,False,True,"['', '________________________________________________________________________________________________']",True,"['page', '3.3']"
+DOC06,Guide for Conducting Risk Assessments,1,47,,False,False,False,True,"['', '________________________________________________________________________________________________']",True,"['page', '3.4']"
+DOC06,Guide for Conducting Risk Assessments,1,48,,False,False,False,True,"['', '________________________________________________________________________________________________']",True,['page']
+DOC06,Guide for Conducting Risk Assessments,1,49,,False,False,False,True,"['', '________________________________________________________________________________________________']",True,"['page', '1', '2', '1', '2', '3', '4', '1', '2', '3', '4', '5', '6', '1', '2', '3']"
+DOC06,Guide for Conducting Risk Assessments,1,50,,False,False,False,False,"['', '________________________________________________________________________________________________']",True,"['page', '4', '5', '6', '7', '8', '9', '10', '11', '12', '13', '14']"
+DOC06,Guide for Conducting Risk Assessments,1,51,,False,False,False,False,"['', '________________________________________________________________________________________________']",True,['page']
+DOC06,Guide for Conducting Risk Assessments,1,52,,False,False,False,False,"['', '________________________________________________________________________________________________']",True,['page']
+DOC06,Guide for Conducting Risk Assessments,1,53,,False,False,False,False,"['', '________________________________________________________________________________________________']",True,['page']
+DOC06,Guide for Conducting Risk Assessments,1,54,,False,False,False,False,"['', '________________________________________________________________________________________________']",True,['page']
+DOC06,Guide for Conducting Risk Assessments,1,55,,False,False,False,False,"['', '________________________________________________________________________________________________']",True,['page']
+DOC06,Guide for Conducting Risk Assessments,1,56,,False,False,False,False,"['', '________________________________________________________________________________________________']",True,['page']
+DOC06,Guide for Conducting Risk Assessments,1,57,,False,False,False,False,"['', '________________________________________________________________________________________________']",True,['page']
+DOC06,Guide for Conducting Risk Assessments,1,58,,False,False,False,False,"['', '________________________________________________________________________________________________']",True,['page']
+DOC06,Guide for Conducting Risk Assessments,1,59,,False,False,False,False,"['', '________________________________________________________________________________________________']",True,['page']
+DOC06,Guide for Conducting Risk Assessments,1,60,,False,False,False,False,"['', '________________________________________________________________________________________________']",True,['page']
+DOC06,Guide for Conducting Risk Assessments,1,61,,False,False,False,False,"['', '________________________________________________________________________________________________']",True,['page']
+DOC06,Guide for Conducting Risk Assessments,1,62,,False,False,False,False,"['', '________________________________________________________________________________________________']",True,['page']
+DOC06,Guide for Conducting Risk Assessments,1,63,,False,False,False,False,"['', '________________________________________________________________________________________________']",True,['page']
+DOC06,Guide for Conducting Risk Assessments,1,64,,False,False,False,False,"['', '________________________________________________________________________________________________']",True,['page']
+DOC06,Guide for Conducting Risk Assessments,1,65,,False,False,False,True,"['', '________________________________________________________________________________________________']",True,['page']
+DOC06,Guide for Conducting Risk Assessments,1,66,,False,False,False,True,"['', '________________________________________________________________________________________________']",True,['page']
+DOC06,Guide for Conducting Risk Assessments,1,67,,False,False,False,True,"['', '________________________________________________________________________________________________']",True,['page']
+DOC06,Guide for Conducting Risk Assessments,1,68,,False,False,False,True,"['', '________________________________________________________________________________________________']",True,['page']
+DOC06,Guide for Conducting Risk Assessments,1,69,,False,False,False,True,"['', '________________________________________________________________________________________________']",True,['page']
+DOC06,Guide for Conducting Risk Assessments,1,70,,False,False,False,True,"['', '________________________________________________________________________________________________']",True,['page']
+DOC06,Guide for Conducting Risk Assessments,1,71,,False,False,False,True,"['', '________________________________________________________________________________________________']",True,['page']
+DOC06,Guide for Conducting Risk Assessments,1,72,,False,False,False,True,"['', '________________________________________________________________________________________________']",True,['page']
+DOC06,Guide for Conducting Risk Assessments,1,73,,False,False,False,True,"['', '________________________________________________________________________________________________']",True,['page']
+DOC06,Guide for Conducting Risk Assessments,1,74,,False,False,False,True,"['', '________________________________________________________________________________________________']",True,['page']
+DOC06,Guide for Conducting Risk Assessments,1,75,,False,False,False,True,"['', '________________________________________________________________________________________________']",True,['page']
+DOC06,Guide for Conducting Risk Assessments,1,76,,False,False,False,True,"['', '________________________________________________________________________________________________']",True,['page']
+DOC06,Guide for Conducting Risk Assessments,1,77,,False,False,False,True,"['', '________________________________________________________________________________________________']",True,['page']
+DOC06,Guide for Conducting Risk Assessments,1,78,,False,False,False,True,"['', '________________________________________________________________________________________________']",True,['page']
+DOC06,Guide for Conducting Risk Assessments,1,79,,False,False,False,True,"['', '________________________________________________________________________________________________']",True,['page']
+DOC06,Guide for Conducting Risk Assessments,1,80,,False,False,False,True,"['', '________________________________________________________________________________________________']",True,['page']
+DOC06,Guide for Conducting Risk Assessments,1,81,,False,False,False,True,"['', '________________________________________________________________________________________________']",True,['page']
+DOC06,Guide for Conducting Risk Assessments,1,82,,False,False,False,True,"['', '________________________________________________________________________________________________']",True,['page']
+DOC06,Guide for Conducting Risk Assessments,1,83,,False,False,False,True,"['', '________________________________________________________________________________________________']",True,['page']
+DOC06,Guide for Conducting Risk Assessments,1,84,,False,False,False,True,"['', '________________________________________________________________________________________________']",True,['page']
+DOC06,Guide for Conducting Risk Assessments,1,85,,False,False,False,True,"['', '________________________________________________________________________________________________']",True,['page']
+DOC06,Guide for Conducting Risk Assessments,1,86,,False,False,False,True,"['', '________________________________________________________________________________________________']",True,['page']
+DOC06,Guide for Conducting Risk Assessments,1,87,,False,False,False,True,"['', '________________________________________________________________________________________________']",True,['page']
+DOC06,Guide for Conducting Risk Assessments,1,88,,False,False,False,True,"['', '________________________________________________________________________________________________']",True,"['page', '1', '3', '4', '5', '9', '13']"
+DOC06,Guide for Conducting Risk Assessments,1,89,,False,False,False,True,"['', '________________________________________________________________________________________________']",True,"['page', '1']"
+DOC06,Guide for Conducting Risk Assessments,1,90,,False,False,False,True,"['', '________________________________________________________________________________________________']",True,['page']
+DOC06,Guide for Conducting Risk Assessments,1,91,,False,False,False,True,"['', '________________________________________________________________________________________________']",True,['page']
+DOC06,Guide for Conducting Risk Assessments,1,92,,False,False,False,True,"['', '________________________________________________________________________________________________']",True,['page']
+DOC06,Guide for Conducting Risk Assessments,1,93,,False,False,False,False,"['', '________________________________________________________________________________________________']",True,['page']
+DOC06,Guide for Conducting Risk Assessments,1,94,,False,False,False,True,"['', '________________________________________________________________________________________________']",True,['page']
+DOC06,Guide for Conducting Risk Assessments,1,95,,False,False,False,True,"['', '________________________________________________________________________________________________']",True,['page']
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,1,,False,False,True,True,[''],False,"['bookmark', 'bookmark']"
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,2,,False,False,False,True,[''],False,"['bookmark', 'bookmark', 'bookmark', 'bookmark', 'bookmark']"
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,3,,False,False,True,True,[''],True,"['page', 'bookmark', 'bookmark', '100']"
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,4,,False,False,True,True,[''],True,"['page', 'bookmark']"
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,5,,False,False,True,True,[''],True,['page']
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,6,,False,False,True,True,[''],True,['page']
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,7,,False,False,True,True,[''],True,['page']
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,8,,False,False,True,True,[''],True,['page']
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,9,,False,False,True,True,[''],True,['page']
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,10,,False,False,True,True,[''],True,['page']
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,11,,False,False,True,True,[''],True,['page']
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,12,,False,False,True,True,[''],True,['page']
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,13,,False,False,True,True,[''],True,['page']
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,14,,False,False,True,True,[''],True,['page']
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,15,,False,False,True,True,[''],True,['page']
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,16,,False,False,True,True,[''],True,['page']
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,17,,False,False,True,True,[''],True,['page']
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,18,,False,False,True,True,[''],True,['page']
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,19,,False,False,True,True,[''],True,['page']
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,20,,False,False,True,True,[''],True,"['page', 'bookmark', '3']"
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,21,,False,False,True,True,[''],True,['page']
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,22,,False,False,True,True,[''],True,"['page', '1.2', '11']"
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,23,,False,False,True,True,[''],True,['page']
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,24,,False,False,True,True,[''],True,"['page', '1.4']"
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,25,,False,False,True,True,[''],True,"['page', 'bookmark', '2.1']"
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,26,,False,False,True,True,[''],True,['page']
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,27,,False,False,True,True,[''],True,"['page', '2.2']"
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,28,,False,False,True,True,[''],True,['page']
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,29,,False,False,True,True,[''],True,['page']
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,30,,False,False,True,True,[''],True,"['page', '3.1', 'bookmark']"
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,31,,False,False,True,True,[''],True,"['page', '28']"
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,32,,False,False,True,True,[''],True,"['page', '2.3']"
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,33,,False,False,True,True,[''],True,['page']
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,34,,False,False,True,True,[''],True,"['page', '2.4']"
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,35,,False,False,True,True,[''],True,['page']
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,36,,False,False,True,True,[''],True,"['page', '2.5']"
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,37,,False,False,True,True,[''],True,['page']
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,38,,False,False,True,True,[''],True,['page']
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,39,,False,False,True,True,[''],True,"['page', '2.8', '45']"
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,40,,False,False,True,True,[''],True,['page']
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,41,,False,False,True,True,[''],True,['page']
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,42,,False,False,True,True,[''],True,"['page', 'bookmark']"
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,43,,False,False,True,True,[''],True,['page']
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,44,,False,False,True,True,[''],True,['page']
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,45,,False,False,True,True,[''],True,['page']
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,46,,False,False,True,True,[''],True,['page']
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,47,,False,False,True,True,[''],True,"['page', '3.1', 'bookmark']"
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,48,,False,False,True,True,[''],True,['page']
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,49,,False,False,True,True,[''],True,"['page', '55']"
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,50,,False,False,True,True,[''],True,['page']
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,51,,False,False,True,True,[''],True,"['page', '58', '59']"
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,52,,False,False,True,True,[''],True,['page']
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,53,,False,False,True,True,[''],True,['page']
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,54,,False,False,True,True,[''],True,['page']
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,55,,False,False,True,True,[''],True,['page']
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,56,,False,False,True,True,[''],True,"['page', 'bookmark', 'bookmark']"
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,57,,False,False,True,True,[''],True,"['page', 'bookmark', 'bookmark']"
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,58,,False,False,True,True,[''],True,"['page', '66']"
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,59,,False,False,True,True,[''],True,['page']
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,60,,False,False,True,True,[''],True,['page']
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,61,,False,False,True,True,[''],True,"['page', '69']"
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,62,,False,False,True,True,[''],True,"['page', 'bookmark']"
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,63,,False,False,True,True,[''],True,"['page', 'bookmark', 'bookmark']"
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,64,,False,False,True,True,[''],True,['page']
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,65,,False,False,True,True,[''],True,"['page', '3.2', 'bookmark']"
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,66,,False,False,True,True,[''],True,"['page', 'bookmark']"
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,67,,False,False,True,True,[''],True,"['page', 'bookmark']"
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,68,,False,False,True,True,[''],True,"['page', 'bookmark', '76']"
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,69,,False,False,True,True,[''],True,"['page', '3.3']"
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,70,,False,False,True,True,[''],True,"['page', 'bookmark']"
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,71,,False,False,True,True,[''],True,"['page', 'bookmark', '77', '78']"
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,72,,False,False,True,True,[''],True,['page']
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,73,,False,False,True,True,[''],True,['page']
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,74,,False,False,True,True,[''],True,"['page', 'bookmark']"
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,75,,False,False,True,True,[''],True,['page']
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,76,,False,False,True,True,[''],True,['page']
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,77,,False,False,True,True,[''],True,"['page', '3.4', 'bookmark']"
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,78,,False,False,True,True,[''],True,"['page', 'bookmark']"
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,79,,False,False,True,True,[''],True,['page']
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,80,,False,False,True,True,[''],True,"['page', '3.5', 'bookmark']"
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,81,,False,False,True,True,[''],True,['page']
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,82,,False,False,True,True,[''],True,['page']
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,83,,False,False,True,True,[''],True,"['page', 'bookmark', '90']"
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,84,,False,False,True,True,[''],True,['page']
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,85,,False,False,True,True,[''],True,"['page', 'bookmark']"
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,86,,False,False,True,True,[''],True,['page']
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,87,,False,False,True,True,[''],True,"['page', 'bookmark']"
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,88,,False,False,True,True,[''],True,"['page', '3.6', 'bookmark', '94', '95']"
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,89,,False,False,True,True,[''],True,"['page', 'bookmark']"
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,90,,False,False,True,True,[''],True,"['page', 'bookmark']"
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,91,,False,False,True,True,[''],True,"['page', 'bookmark']"
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,92,,False,False,True,True,[''],True,"['page', 'bookmark']"
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,93,,False,False,True,True,[''],True,['page']
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,94,,False,False,True,True,[''],True,"['page', 'bookmark']"
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,95,,False,False,True,True,[''],True,"['page', '3.7', 'bookmark']"
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,96,,False,False,True,True,[''],True,"['page', 'bookmark']"
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,97,,False,False,True,True,[''],True,['page']
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,98,,False,False,True,True,[''],True,"['page', 'bookmark', 'bookmark']"
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,99,,False,False,True,True,[''],True,"['page', 'bookmark']"
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,100,,False,False,True,True,[''],True,"['page', '110']"
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,101,,False,False,True,True,[''],True,"['page', 'bookmark', '111']"
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,102,,False,False,True,True,[''],True,['page']
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,103,,False,False,True,True,[''],True,"['page', 'bookmark']"
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,104,,False,False,True,True,[''],True,['page']
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,105,,False,False,True,True,[''],True,['page']
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,106,,False,False,True,True,[''],True,['page']
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,107,,False,False,True,True,[''],True,['page']
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,108,,False,False,True,True,[''],True,['page']
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,109,,False,False,True,True,[''],True,"['page', 'bookmark']"
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,110,,False,False,True,True,[''],True,['page']
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,111,,False,False,True,True,[''],True,['page']
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,112,,False,False,True,True,[''],True,['page']
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,113,,False,False,True,True,[''],True,['page']
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,114,,False,False,True,True,[''],True,['page']
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,115,,False,False,True,True,[''],True,"['page', '31']"
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,116,,False,False,True,True,[''],True,['page']
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,117,,False,False,True,True,[''],True,['page']
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,118,,False,False,True,True,[''],True,['page']
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,119,,False,False,True,True,[''],True,['page']
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,120,,False,False,True,True,[''],True,['page']
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,121,,False,False,True,True,[''],True,['page']
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,122,,False,False,True,True,[''],True,['page']
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,123,,False,False,True,True,[''],True,['page']
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,124,,False,False,True,True,[''],True,['page']
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,125,,False,False,True,True,[''],True,['page']
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,126,,False,False,True,True,[''],True,['page']
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,127,,False,False,True,True,[''],True,['page']
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,128,,False,False,True,True,[''],True,['page']
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,129,,False,False,True,True,[''],True,['page']
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,130,,False,False,True,True,[''],True,['page']
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,131,,False,False,True,True,[''],True,"['page', 'bookmark']"
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,132,,False,False,True,True,[''],True,['page']
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,133,,False,False,True,True,[''],True,"['page', 'bookmark', '112']"
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,134,,False,False,True,True,[''],True,['page']
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,135,,False,False,True,True,[''],True,['page']
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,136,,False,False,True,True,[''],True,['page']
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,137,,False,False,True,True,[''],True,['page']
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,138,,False,False,True,True,[''],True,['page']
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,139,,False,False,True,True,[''],True,['page']
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,140,,False,False,True,True,[''],True,['page']
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,141,,False,False,True,True,[''],True,['page']
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,142,,False,False,True,True,[''],True,"['page', '121']"
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,143,,False,False,True,True,[''],True,['page']
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,144,,False,False,True,True,[''],True,['page']
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,145,,False,False,True,True,[''],True,"['page', 'bookmark']"
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,146,,False,False,True,True,[''],True,['page']
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,147,,False,False,True,True,[''],True,['page']
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,148,,False,False,True,True,[''],True,['page']
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,149,,False,False,True,True,[''],True,['page']
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,150,,False,False,True,True,[''],True,['page']
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,151,,False,False,True,True,[''],True,['page']
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,152,,False,False,True,True,[''],True,['page']
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,153,,False,False,True,True,[''],True,['page']
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,154,,False,False,True,True,[''],True,['page']
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,155,,False,False,True,True,[''],True,['page']
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,156,,False,False,True,True,[''],True,['page']
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,157,,False,False,True,True,[''],True,['page']
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,158,,False,False,True,True,[''],True,"['page', 'bookmark']"
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,159,,False,False,True,True,[''],True,['page']
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,160,,False,False,True,True,[''],True,['page']
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,161,,False,False,True,True,[''],True,['page']
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,162,,False,False,True,True,[''],True,"['page', 'bookmark', 'bookmark', '137', '138']"
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,163,,False,False,True,True,[''],True,"['page', 'bookmark']"
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,164,,False,False,True,True,[''],True,['page']
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,165,,False,False,True,True,[''],True,"['page', 'bookmark']"
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,166,,False,False,True,True,[''],True,"['page', '146']"
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,167,,False,False,True,True,[''],True,['page']
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,168,,False,False,True,True,[''],True,['page']
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,169,,False,False,True,True,[''],True,['page']
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,170,,False,False,True,True,[''],True,['page']
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,171,,False,False,True,True,[''],True,['page']
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,172,,False,False,True,True,[''],True,['page']
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,173,,False,False,True,True,[''],True,['page']
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,174,,False,False,True,True,[''],True,['page']
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,175,,False,False,True,True,[''],True,['page']
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,176,,False,False,True,True,[''],True,"['page', 'bookmark']"
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,177,,False,False,True,True,[''],True,['page']
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,178,,False,False,True,True,[''],True,"['page', '165']"
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,179,,False,False,True,True,[''],True,['page']
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,180,,False,False,True,True,[''],True,['page']
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,181,,False,False,True,True,[''],True,"['page', 'bookmark', '167', '168']"
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,182,,False,False,True,True,[''],True,['page']
+DOC07,Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy,2,183,,False,False,True,True,[''],True,['page']
+DOC08,Digital Identity Guidelines,4,1,I,False,False,True,True,[''],True,['page']
+DOC08,Digital Identity Guidelines,4,2,I,False,False,False,True,[''],True,['page']
+DOC08,Digital Identity Guidelines,4,3,I,False,False,False,False,[''],True,['page']
+DOC08,Digital Identity Guidelines,4,4,II,False,False,False,False,[''],True,"['page', '100']"
+DOC08,Digital Identity Guidelines,4,5,i,False,False,False,False,"['', 'July 2025']",True,['page']
+DOC08,Digital Identity Guidelines,4,6,ii,False,False,False,False,"['', 'July 2025']",True,['page']
+DOC08,Digital Identity Guidelines,4,7,iii,False,False,False,False,"['', 'July 2025']",True,"['page', '1', '1.1', '1.2', '1.3', '1.3.1', '1.3.2', '1.3.3', '1.4', '1.5', '2', '2.1', '2.2', '2.2.1', '2.3', '2.3.1', '2.3.2', '2.4', '2.5', '2.5.1', '2.5.2', '2.5.3', '3', '3.1', '3.2', '3.2.1', '3.2.2', '3.2.3', '3.2.4', '3.3']"
+DOC08,Digital Identity Guidelines,4,8,iv,False,False,False,False,"['', 'July 2025']",True,"['page', '3.3.1', '3.3.2', '3.3.3', '3.3.4', '3.4', '3.4.1', '3.4.2', '3.4.3', '3.4.4', '3.5', '3.5.1', '3.5.2', '3.5.3', '3.6', '3.7', '3.8', 'Appendix A', 'Appendix B', 'Appendix C']"
+DOC08,Digital Identity Guidelines,4,9,v,False,False,False,False,"['', 'July 2025']",True,['page']
+DOC08,Digital Identity Guidelines,4,10,vi,False,False,False,False,"['', 'July 2025']",True,"['page', 'bookmark']"
+DOC08,Digital Identity Guidelines,4,11,1,False,False,False,False,"['', 'July 2025']",True,"['page', '1']"
+DOC08,Digital Identity Guidelines,4,12,2,False,False,False,False,"['', 'July 2025']",True,"['page', '1.1']"
+DOC08,Digital Identity Guidelines,4,13,3,False,False,False,True,[''],True,"['page', '1.2']"
+DOC08,Digital Identity Guidelines,4,14,4,False,False,False,False,"['', 'July 2025']",True,"['page', '1.3', '1.3.1']"
+DOC08,Digital Identity Guidelines,4,15,5,False,False,False,False,"['', 'July 2025']",True,"['page', '1.3.2']"
+DOC08,Digital Identity Guidelines,4,16,6,False,False,False,False,"['', 'July 2025']",True,"['page', '1.3.3']"
+DOC08,Digital Identity Guidelines,4,17,7,False,False,False,False,"['', 'July 2025']",True,"['page', '1', '2']"
+DOC08,Digital Identity Guidelines,4,18,8,False,False,False,True,"['', 'July 2025']",True,"['page', '1.4', '1.5']"
+DOC08,Digital Identity Guidelines,4,19,9,False,False,False,False,"['', 'July 2025']",True,"['page', '2', '2.1']"
+DOC08,Digital Identity Guidelines,4,20,10,False,False,False,True,"['', 'July 2025']",True,"['page', '2.2', '2.2.1', '2.3']"
+DOC08,Digital Identity Guidelines,4,21,11,False,False,False,True,"['', 'July 2025']",True,"['page', '2.3.1']"
+DOC08,Digital Identity Guidelines,4,22,12,False,False,False,False,"['', 'July 2025']",True,"['page', '2.3.2']"
+DOC08,Digital Identity Guidelines,4,23,13,False,False,False,True,"['', 'July 2025']",True,"['page', '2.4']"
+DOC08,Digital Identity Guidelines,4,24,14,False,False,False,False,"['', 'July 2025']",True,['page']
+DOC08,Digital Identity Guidelines,4,25,15,False,False,False,False,"['', 'July 2025']",True,"['page', '2.5', '2.5.1']"
+DOC08,Digital Identity Guidelines,4,26,16,False,False,False,True,"['', 'July 2025']",True,"['page', '5', '1', '4', '2']"
+DOC08,Digital Identity Guidelines,4,27,17,False,False,False,True,"['', 'July 2025']",True,"['page', '2.5.2', '6', '1', '4', '2']"
+DOC08,Digital Identity Guidelines,4,28,18,False,False,False,False,"['', 'July 2025']",True,"['page', '2.5.3']"
+DOC08,Digital Identity Guidelines,4,29,19,False,False,False,True,"['', 'July 2025']",True,"['page', '7', '1', '5', '3', '2']"
+DOC08,Digital Identity Guidelines,4,30,20,False,False,False,False,"['', 'July 2025']",True,['page']
+DOC08,Digital Identity Guidelines,4,31,21,False,False,False,False,"['', 'July 2025']",True,"['page', '3']"
+DOC08,Digital Identity Guidelines,4,32,22,False,False,False,True,"['', 'July 2025']",True,"['page', '1', '2']"
+DOC08,Digital Identity Guidelines,4,33,23,False,False,False,True,"['', 'July 2025']",True,"['page', '1', '2', '3', '4']"
+DOC08,Digital Identity Guidelines,4,34,24,False,False,False,True,"['', 'July 2025']",True,"['page', '5', '3.1']"
+DOC08,Digital Identity Guidelines,4,35,25,False,False,False,True,"['', 'July 2025']",True,['page']
+DOC08,Digital Identity Guidelines,4,36,26,False,False,False,True,"['', 'July 2025']",True,['page']
+DOC08,Digital Identity Guidelines,4,37,27,False,False,False,True,"['', 'July 2025']",True,"['page', '3.2', '3.2.1']"
+DOC08,Digital Identity Guidelines,4,38,28,False,False,False,True,"['', 'July 2025']",True,['page']
+DOC08,Digital Identity Guidelines,4,39,29,False,False,False,False,"['', 'July 2025']",True,"['page', '3.2.2']"
+DOC08,Digital Identity Guidelines,4,40,30,False,False,False,True,"['', 'July 2025']",True,['page']
+DOC08,Digital Identity Guidelines,4,41,31,False,False,False,True,"['', 'July 2025']",True,"['page', '3.2.3']"
+DOC08,Digital Identity Guidelines,4,42,32,False,False,False,True,"['', 'July 2025']",True,"['page', '3.2.4']"
+DOC08,Digital Identity Guidelines,4,43,33,False,False,False,True,"['', 'July 2025']",True,"['page', '3.3', '3.3.1', '3.3.2']"
+DOC08,Digital Identity Guidelines,4,44,34,False,False,False,False,"['', 'July 2025']",True,"['page', '3.3.2.1']"
+DOC08,Digital Identity Guidelines,4,45,35,False,False,False,True,"['', 'July 2025']",True,"['page', '3.3.2.2']"
+DOC08,Digital Identity Guidelines,4,46,36,False,False,False,True,"['', 'July 2025']",True,['page']
+DOC08,Digital Identity Guidelines,4,47,37,False,False,False,True,"['', 'July 2025']",True,"['page', '3.3.2.3']"
+DOC08,Digital Identity Guidelines,4,48,38,False,False,False,True,"['', 'July 2025']",True,"['page', '3.3.3', '3.3.3.1']"
+DOC08,Digital Identity Guidelines,4,49,39,False,False,False,True,"['', 'July 2025']",True,"['page', '3.3.3.2', '3.3.3.3']"
+DOC08,Digital Identity Guidelines,4,50,40,False,False,False,True,"['', 'July 2025']",True,"['page', '3.3.4']"
+DOC08,Digital Identity Guidelines,4,51,41,False,False,False,True,[''],True,"['page', '3.4']"
+DOC08,Digital Identity Guidelines,4,52,42,False,False,False,True,[''],True,"['page', '3.4.1']"
+DOC08,Digital Identity Guidelines,4,53,43,False,False,False,True,"['', 'July 2025']",True,['page']
+DOC08,Digital Identity Guidelines,4,54,44,False,False,False,True,"['', 'July 2025']",True,"['page', '3.4.2', '3.4.3']"
+DOC08,Digital Identity Guidelines,4,55,45,False,False,False,True,"['', 'July 2025']",True,"['page', '3.4.4']"
+DOC08,Digital Identity Guidelines,4,56,46,False,False,False,True,"['', 'July 2025']",True,"['page', '3.5']"
+DOC08,Digital Identity Guidelines,4,57,47,False,False,False,True,"['', 'July 2025']",True,"['page', '3.5.1', '3.5.2']"
+DOC08,Digital Identity Guidelines,4,58,48,False,False,False,True,"['', 'July 2025']",True,['page']
+DOC08,Digital Identity Guidelines,4,59,49,False,False,False,True,"['', 'July 2025']",True,['page']
+DOC08,Digital Identity Guidelines,4,60,50,False,False,False,True,[''],True,"['page', '3.5.3', '3.6']"
+DOC08,Digital Identity Guidelines,4,61,51,False,False,False,True,"['', 'July 2025']",True,"['page', '3.7']"
+DOC08,Digital Identity Guidelines,4,62,52,False,False,False,True,"['', 'July 2025']",True,"['page', '3.8']"
+DOC08,Digital Identity Guidelines,4,63,53,False,False,False,True,"['', 'July 2025']",True,['page']
+DOC08,Digital Identity Guidelines,4,64,54,False,False,False,False,"['', 'July 2025']",True,"['page', 'bookmark']"
+DOC08,Digital Identity Guidelines,4,65,55,False,False,False,False,"['', 'July 2025']",True,['page']
+DOC08,Digital Identity Guidelines,4,66,56,False,False,False,False,"['', 'July 2025']",True,['page']
+DOC08,Digital Identity Guidelines,4,67,57,False,False,False,False,"['', 'July 2025']",True,"['page', 'Appendix A']"
+DOC08,Digital Identity Guidelines,4,68,58,False,False,False,False,"['', 'July 2025']",True,['page']
+DOC08,Digital Identity Guidelines,4,69,59,False,False,False,False,"['', 'July 2025']",True,['page']
+DOC08,Digital Identity Guidelines,4,70,60,False,False,False,False,"['', 'July 2025']",True,['page']
+DOC08,Digital Identity Guidelines,4,71,61,False,False,False,False,"['', 'July 2025']",True,['page']
+DOC08,Digital Identity Guidelines,4,72,62,False,False,False,False,"['', 'July 2025']",True,"['page', 'Appendix B']"
+DOC08,Digital Identity Guidelines,4,73,63,False,False,False,False,"['', 'July 2025']",True,['page']
+DOC08,Digital Identity Guidelines,4,74,64,False,False,False,False,"['', 'July 2025']",True,['page']
+DOC08,Digital Identity Guidelines,4,75,65,False,False,False,False,"['', 'July 2025']",True,['page']
+DOC08,Digital Identity Guidelines,4,76,66,False,False,False,False,"['', 'July 2025']",True,['page']
+DOC08,Digital Identity Guidelines,4,77,67,False,False,False,False,"['', 'July 2025']",True,['page']
+DOC08,Digital Identity Guidelines,4,78,68,False,False,False,False,"['', 'July 2025']",True,['page']
+DOC08,Digital Identity Guidelines,4,79,69,False,False,False,False,"['', 'July 2025']",True,['page']
+DOC08,Digital Identity Guidelines,4,80,70,False,False,False,False,"['', 'July 2025']",True,['page']
+DOC08,Digital Identity Guidelines,4,81,71,False,False,False,False,"['', 'July 2025']",True,['page']
+DOC08,Digital Identity Guidelines,4,82,72,False,False,False,False,"['', 'July 2025']",True,"['page', '1', '2']"
+DOC08,Digital Identity Guidelines,4,83,73,False,False,False,False,"['', 'July 2025']",True,['page']
+DOC08,Digital Identity Guidelines,4,84,74,False,False,False,False,"['', 'July 2025']",True,['page']
+DOC08,Digital Identity Guidelines,4,85,75,False,False,False,False,"['', 'July 2025']",True,['page']
+DOC08,Digital Identity Guidelines,4,86,76,False,False,False,False,"['', 'July 2025']",True,['page']
+DOC08,Digital Identity Guidelines,4,87,77,False,False,False,False,"['', 'July 2025']",True,"['page', '1', '2', '3', '4']"
+DOC08,Digital Identity Guidelines,4,88,78,False,False,False,False,"['', 'July 2025']",True,"['page', '1', '2', '3']"
+DOC08,Digital Identity Guidelines,4,89,79,False,False,False,False,"['', 'July 2025']",True,['page']
+DOC08,Digital Identity Guidelines,4,90,80,False,False,False,False,"['', 'July 2025']",True,['page']
+DOC08,Digital Identity Guidelines,4,91,81,False,False,False,False,"['', 'July 2025']",True,['page']
+DOC08,Digital Identity Guidelines,4,92,82,False,False,False,False,"['', 'July 2025']",True,['page']
+DOC08,Digital Identity Guidelines,4,93,83,False,False,False,False,"['', 'July 2025']",True,['page']
+DOC08,Digital Identity Guidelines,4,94,84,False,False,False,False,"['', 'July 2025']",True,['page']
+DOC08,Digital Identity Guidelines,4,95,85,False,False,False,False,"['', 'July 2025']",True,"['page', 'Appendix C']"
+DOC08,Digital Identity Guidelines,4,96,86,False,False,False,False,"['', 'July 2025']",True,['page']

@@ -17,7 +17,6 @@
 14. Maintain rubric traceability.
 15. Record changes to prompts and model settings.
 16. Update documentation when interfaces change.
-17. Keep credentials and private academic data out of Git.
-18. Record real failure cases rather than hiding them.
-19. Maintain backward compatibility between Tasks 1–5.
-20. Never push to the remote without the owner's approval.
+17. Record real failure cases rather than hiding them.
+18. Maintain backward compatibility between Tasks 1–5.
+19. Never push to the remote without the owner's approval.
