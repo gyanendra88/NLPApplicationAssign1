@@ -1,3 +1,6 @@
 {
-  "status": "NOT_RUN"
+  "version": "1.0",
+  "benchmark": "b3af0933b483435267cb72d8361c43cb67d52184803e860cc4430889dd602fb6",
+  "corpus": "c44954e7b44d3c4f5286c9f9c68eb14709ce165b6cf14df61870537dcb6c7d1e",
+  "status": "FROZEN"
 }

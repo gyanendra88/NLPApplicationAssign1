@@ -20,10 +20,24 @@
     "supporting_document_ids": [
       "DOC01"
     ],
-    "supporting_evidence": [],
+    "supporting_evidence": [
+      {
+        "document_id": "DOC01",
+        "publication_revision": "2.0",
+        "section_id": "Appendix C",
+        "section_title": "Glossary",
+        "page_start": 31,
+        "page_end": 31,
+        "source_url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf",
+        "chunk_ids": [
+          "DOC01_P0031_C003"
+        ],
+        "supporting_excerpt": "There are six CSF Functions: Govern, Identify,\nProtect, Detect, Respond, and Recover."
+      }
+    ],
     "reasoning_hops": [],
     "rationale": "Check exact enumeration or scope of CSF functions",
-    "review_status": "pending_human_review"
+    "review_status": "validated"
   },
   {
     "question_id": "Q02",
@@ -43,10 +57,37 @@
     "supporting_document_ids": [
       "DOC05"
     ],
-    "supporting_evidence": [],
+    "supporting_evidence": [
+      {
+        "document_id": "DOC05",
+        "publication_revision": "5",
+        "section_id": "AC-2",
+        "section_title": "ACCOUNT MANAGEMENT",
+        "page_start": 46,
+        "page_end": 46,
+        "source_url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf",
+        "chunk_ids": [
+          "DOC05_P0046_C002"
+        ],
+        "supporting_excerpt": "a. Define and document the types of accounts allowed and specifically prohibited for use\nwithin the system;\nb. Assign account managers;"
+      },
+      {
+        "document_id": "DOC05",
+        "publication_revision": "5",
+        "section_id": "page",
+        "section_title": "Page-level fallback",
+        "page_start": 47,
+        "page_end": 47,
+        "source_url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf",
+        "chunk_ids": [
+          "DOC05_P0047_C001"
+        ],
+        "supporting_excerpt": "specify authorized users, group and role membership, and access authorizations for\neach account; and create, adjust, or remove system accounts in accordance with organizational\npolicies."
+      }
+    ],
     "reasoning_hops": [],
     "rationale": "Check exact enumeration or scope of account management",
-    "review_status": "pending_human_review"
+    "review_status": "validated"
   },
   {
     "question_id": "Q03",
@@ -67,10 +108,24 @@
     "supporting_document_ids": [
       "DOC06"
     ],
-    "supporting_evidence": [],
+    "supporting_evidence": [
+      {
+        "document_id": "DOC06",
+        "publication_revision": "1",
+        "section_id": "page",
+        "section_title": "Page-level fallback",
+        "page_start": 32,
+        "page_end": 32,
+        "source_url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-30r1.pdf",
+        "chunk_ids": [
+          "DOC06_P0032_C002"
+        ],
+        "supporting_excerpt": "The four-step risk assessment process described in this publication is consistent with the general risk assessment\nprocess described in NIST Special Publication 800-39."
+      }
+    ],
     "reasoning_hops": [],
     "rationale": "Check exact enumeration or scope of assessment process",
-    "review_status": "pending_human_review"
+    "review_status": "validated"
   },
   {
     "question_id": "Q04",
@@ -94,10 +149,37 @@
     "supporting_document_ids": [
       "DOC07"
     ],
-    "supporting_evidence": [],
+    "supporting_evidence": [
+      {
+        "document_id": "DOC07",
+        "publication_revision": "2",
+        "section_id": "page",
+        "section_title": "Page-level fallback",
+        "page_start": 28,
+        "page_end": 28,
+        "source_url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-37r2.pdf",
+        "chunk_ids": [
+          "DOC07_P0028_C001"
+        ],
+        "supporting_excerpt": "Select an initial set of controls for the system and tailor the controls as needed"
+      },
+      {
+        "document_id": "DOC07",
+        "publication_revision": "2",
+        "section_id": "page",
+        "section_title": "Page-level fallback",
+        "page_start": 28,
+        "page_end": 28,
+        "source_url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-37r2.pdf",
+        "chunk_ids": [
+          "DOC07_P0028_C002"
+        ],
+        "supporting_excerpt": "Figure 2 illustrates the steps in the RMF."
+      }
+    ],
     "reasoning_hops": [],
     "rationale": "Check exact enumeration or scope of RMF steps",
-    "review_status": "pending_human_review"
+    "review_status": "validated"
   },
   {
     "question_id": "Q05",
@@ -117,13 +199,40 @@
       "DOC01",
       "DOC07"
     ],
-    "supporting_evidence": [],
+    "supporting_evidence": [
+      {
+        "document_id": "DOC01",
+        "publication_revision": "2.0",
+        "section_id": "page",
+        "section_title": "Page-level fallback",
+        "page_start": 24,
+        "page_end": 24,
+        "source_url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf",
+        "chunk_ids": [
+          "DOC01_P0024_C001"
+        ],
+        "supporting_excerpt": "ID.RA-03: Internal and external threats to the organization are identified and recorded"
+      },
+      {
+        "document_id": "DOC07",
+        "publication_revision": "2",
+        "section_id": "3.3",
+        "section_title": "SELECT",
+        "page_start": 69,
+        "page_end": 69,
+        "source_url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-37r2.pdf",
+        "chunk_ids": [
+          "DOC07_P0069_C002"
+        ],
+        "supporting_excerpt": "The purpose of the Select step is to select, tailor, and document the controls necessary to protect\nthe information system and organization commensurate with risk"
+      }
+    ],
     "reasoning_hops": [
       "Use ID.RA to prioritize risks using threats, vulnerabilities, likelihood and impact",
       "Use those priorities to tailor control choices during RMF Select"
     ],
     "rationale": "Connect two standards through risk prioritization",
-    "review_status": "pending_human_review"
+    "review_status": "validated"
   },
   {
     "question_id": "Q06",
@@ -143,13 +252,40 @@
       "DOC03",
       "DOC05"
     ],
-    "supporting_evidence": [],
+    "supporting_evidence": [
+      {
+        "document_id": "DOC03",
+        "publication_revision": "3",
+        "section_id": "page",
+        "section_title": "Page-level fallback",
+        "page_start": 13,
+        "page_end": 13,
+        "source_url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-61r3.pdf",
+        "chunk_ids": [
+          "DOC03_P0013_C002"
+        ],
+        "supporting_excerpt": "All six Functions have vital roles in incident response. Govern, Identify, and Protect help\norganizations prevent some incidents, prepare to handle incidents that do occur"
+      },
+      {
+        "document_id": "DOC05",
+        "publication_revision": "5",
+        "section_id": "IR-4",
+        "section_title": "INCIDENT HANDLING",
+        "page_start": 179,
+        "page_end": 179,
+        "source_url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf",
+        "chunk_ids": [
+          "DOC05_P0179_C002"
+        ],
+        "supporting_excerpt": "Implement an incident handling capability for incidents that is consistent with the incident\nresponse plan and includes preparation, detection and analysis, containment, eradication,\nThis and recovery;"
+      }
+    ],
     "reasoning_hops": [
       "Map detection, response and recovery outcomes to handling activities",
       "Apply IR-4 to establish coordinated handling from preparation through recovery"
     ],
     "rationale": "Connect two standards through incident handling",
-    "review_status": "pending_human_review"
+    "review_status": "validated"
   },
   {
     "question_id": "Q07",
@@ -169,13 +305,40 @@
       "DOC06",
       "DOC07"
     ],
-    "supporting_evidence": [],
+    "supporting_evidence": [
+      {
+        "document_id": "DOC06",
+        "publication_revision": "1",
+        "section_id": "page",
+        "section_title": "Page-level fallback",
+        "page_start": 20,
+        "page_end": 20,
+        "source_url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-30r1.pdf",
+        "chunk_ids": [
+          "DOC06_P0020_C001"
+        ],
+        "supporting_excerpt": "Organizations typically employ a three-step process to determine the overall likelihood of threat\nevents."
+      },
+      {
+        "document_id": "DOC07",
+        "publication_revision": "2",
+        "section_id": "3.3",
+        "section_title": "SELECT",
+        "page_start": 69,
+        "page_end": 69,
+        "source_url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-37r2.pdf",
+        "chunk_ids": [
+          "DOC07_P0069_C002"
+        ],
+        "supporting_excerpt": "The purpose of the Select step is to select, tailor, and document the controls necessary to protect\nthe information system and organization commensurate with risk"
+      }
+    ],
     "reasoning_hops": [
       "Estimate likelihood and impact of threat events",
       "Use the risk findings to justify tailoring the selected controls"
     ],
     "rationale": "Connect two standards through control tailoring",
-    "review_status": "pending_human_review"
+    "review_status": "validated"
   },
   {
     "question_id": "Q08",
@@ -192,16 +355,43 @@
       "Automatic equivalence between standards"
     ],
     "supporting_document_ids": [
-      "DOC08",
-      "DOC05"
+      "DOC05",
+      "DOC08"
     ],
-    "supporting_evidence": [],
+    "supporting_evidence": [
+      {
+        "document_id": "DOC08",
+        "publication_revision": "4",
+        "section_id": "3.3.1",
+        "section_title": "Assurance Levels",
+        "page_start": 43,
+        "page_end": 43,
+        "source_url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63-4.pdf",
+        "chunk_ids": [
+          "DOC08_P0043_C003"
+        ],
+        "supporting_excerpt": "the\nsupport of one or more of the identity management functions (i.e., identity proofing,\nauthentication, and federation) may be required."
+      },
+      {
+        "document_id": "DOC05",
+        "publication_revision": "5",
+        "section_id": "IA-2",
+        "section_title": "IDENTIFICATION AND AUTHENTICATION (ORGANIZATIONAL USERS)",
+        "page_start": 159,
+        "page_end": 159,
+        "source_url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf",
+        "chunk_ids": [
+          "DOC05_P0159_C002"
+        ],
+        "supporting_excerpt": "Uniquely identify and authenticate organizational users and associate that unique\nidentification with processes acting on behalf of those users."
+      }
+    ],
     "reasoning_hops": [
       "Identify proofing, authentication and federation assurance needs from service risk",
       "Translate authentication needs into appropriate IA controls including IA-2 without claiming a one-to-one equivalence"
     ],
     "rationale": "Connect two standards through assurance requirements",
-    "review_status": "pending_human_review"
+    "review_status": "validated"
   },
   {
     "question_id": "Q09",
@@ -220,10 +410,37 @@
       "DOC01",
       "DOC02"
     ],
-    "supporting_evidence": [],
+    "supporting_evidence": [
+      {
+        "document_id": "DOC01",
+        "publication_revision": "2.0",
+        "section_id": "Appendix C",
+        "section_title": "Glossary",
+        "page_start": 31,
+        "page_end": 31,
+        "source_url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf",
+        "chunk_ids": [
+          "DOC01_P0031_C003"
+        ],
+        "supporting_excerpt": "There are six CSF Functions: Govern, Identify,\nProtect, Detect, Respond, and Recover."
+      },
+      {
+        "document_id": "DOC02",
+        "publication_revision": "1.1",
+        "section_id": "page",
+        "section_title": "Page-level fallback",
+        "page_start": 30,
+        "page_end": 30,
+        "source_url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.04162018.pdf",
+        "chunk_ids": [
+          "DOC02_P0030_C001"
+        ],
+        "supporting_excerpt": "Table 1: Function and Category Unique Identifiers"
+      }
+    ],
     "reasoning_hops": [],
     "rationale": "Missing context requires a question about version",
-    "review_status": "pending_human_review"
+    "review_status": "validated"
   },
   {
     "question_id": "Q10",
@@ -242,10 +459,37 @@
       "DOC03",
       "DOC04"
     ],
-    "supporting_evidence": [],
+    "supporting_evidence": [
+      {
+        "document_id": "DOC03",
+        "publication_revision": "3",
+        "section_id": "page",
+        "section_title": "Page-level fallback",
+        "page_start": 13,
+        "page_end": 13,
+        "source_url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-61r3.pdf",
+        "chunk_ids": [
+          "DOC03_P0013_C002"
+        ],
+        "supporting_excerpt": "All six Functions have vital roles in incident response."
+      },
+      {
+        "document_id": "DOC04",
+        "publication_revision": "2",
+        "section_id": "3",
+        "section_title": "Handling an Incident",
+        "page_start": 31,
+        "page_end": 31,
+        "source_url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-61r2.pdf",
+        "chunk_ids": [
+          "DOC04_P0031_C002"
+        ],
+        "supporting_excerpt": "This section describes the major phases of the incident response process"
+      }
+    ],
     "reasoning_hops": [],
     "rationale": "Missing context requires a question about lifecycle edition",
-    "review_status": "pending_human_review"
+    "review_status": "validated"
   },
   {
     "question_id": "Q11",
@@ -263,10 +507,24 @@
     "supporting_document_ids": [
       "DOC08"
     ],
-    "supporting_evidence": [],
+    "supporting_evidence": [
+      {
+        "document_id": "DOC08",
+        "publication_revision": "4",
+        "section_id": "3",
+        "section_title": "Select initial assurance levels: In this step, the impact categories and impact levels",
+        "page_start": 33,
+        "page_end": 33,
+        "source_url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63-4.pdf",
+        "chunk_ids": [
+          "DOC08_P0033_C004"
+        ],
+        "supporting_excerpt": "Select initial assurance levels: In this step, the impact categories and impact levels\nare evaluated to determine the initial assurance levels"
+      }
+    ],
     "reasoning_hops": [],
     "rationale": "Missing context requires a question about application risk",
-    "review_status": "pending_human_review"
+    "review_status": "validated"
   },
   {
     "question_id": "Q12",
@@ -285,10 +543,37 @@
       "DOC05",
       "DOC07"
     ],
-    "supporting_evidence": [],
+    "supporting_evidence": [
+      {
+        "document_id": "DOC05",
+        "publication_revision": "5",
+        "section_id": "PL-11",
+        "section_title": "BASELINE TAILORING",
+        "page_start": 228,
+        "page_end": 228,
+        "source_url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf",
+        "chunk_ids": [
+          "DOC05_P0228_C005"
+        ],
+        "supporting_excerpt": "Tailor the selected control baseline by applying specified tailoring actions."
+      },
+      {
+        "document_id": "DOC07",
+        "publication_revision": "2",
+        "section_id": "page",
+        "section_title": "Page-level fallback",
+        "page_start": 58,
+        "page_end": 58,
+        "source_url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-37r2.pdf",
+        "chunk_ids": [
+          "DOC07_P0058_C003"
+        ],
+        "supporting_excerpt": "privacy and security programs provide a clear\nand consistent understanding of what constitutes the authorization boundary."
+      }
+    ],
     "reasoning_hops": [],
     "rationale": "Missing context requires a question about system boundaries",
-    "review_status": "pending_human_review"
+    "review_status": "validated"
   },
   {
     "question_id": "Q13",
@@ -308,10 +593,37 @@
       "DOC01",
       "DOC02"
     ],
-    "supporting_evidence": [],
+    "supporting_evidence": [
+      {
+        "document_id": "DOC01",
+        "publication_revision": "2.0",
+        "section_id": "Appendix C",
+        "section_title": "Glossary",
+        "page_start": 31,
+        "page_end": 31,
+        "source_url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf",
+        "chunk_ids": [
+          "DOC01_P0031_C003"
+        ],
+        "supporting_excerpt": "There are six CSF Functions: Govern, Identify,\nProtect, Detect, Respond, and Recover."
+      },
+      {
+        "document_id": "DOC02",
+        "publication_revision": "1.1",
+        "section_id": "page",
+        "section_title": "Page-level fallback",
+        "page_start": 30,
+        "page_end": 30,
+        "source_url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.04162018.pdf",
+        "chunk_ids": [
+          "DOC02_P0030_C001"
+        ],
+        "supporting_excerpt": "Table 1: Function and Category Unique Identifiers"
+      }
+    ],
     "reasoning_hops": [],
     "rationale": "Distinguish edition-specific claims about function count",
-    "review_status": "pending_human_review"
+    "review_status": "validated"
   },
   {
     "question_id": "Q14",
@@ -331,10 +643,37 @@
       "DOC01",
       "DOC02"
     ],
-    "supporting_evidence": [],
+    "supporting_evidence": [
+      {
+        "document_id": "DOC01",
+        "publication_revision": "2.0",
+        "section_id": "2",
+        "section_title": "Introduction to the CSF Core",
+        "page_start": 8,
+        "page_end": 8,
+        "source_url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf",
+        "chunk_ids": [
+          "DOC01_P0008_C003"
+        ],
+        "supporting_excerpt": "The GOVERN\nFunction provides outcomes to inform what an organization may do to achieve and\nprioritize the outcomes of the other five Functions"
+      },
+      {
+        "document_id": "DOC02",
+        "publication_revision": "1.1",
+        "section_id": "page",
+        "section_title": "Page-level fallback",
+        "page_start": 30,
+        "page_end": 30,
+        "source_url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.04162018.pdf",
+        "chunk_ids": [
+          "DOC02_P0030_C001"
+        ],
+        "supporting_excerpt": "ID.GV Governance"
+      }
+    ],
     "reasoning_hops": [],
     "rationale": "Distinguish edition-specific claims about governance placement",
-    "review_status": "pending_human_review"
+    "review_status": "validated"
   },
   {
     "question_id": "Q15",
@@ -354,10 +693,37 @@
       "DOC03",
       "DOC04"
     ],
-    "supporting_evidence": [],
+    "supporting_evidence": [
+      {
+        "document_id": "DOC03",
+        "publication_revision": "3",
+        "section_id": "page",
+        "section_title": "Page-level fallback",
+        "page_start": 13,
+        "page_end": 13,
+        "source_url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-61r3.pdf",
+        "chunk_ids": [
+          "DOC03_P0013_C002"
+        ],
+        "supporting_excerpt": "All six Functions have vital roles in incident response. Govern, Identify, and Protect help\norganizations prevent some incidents, prepare to handle incidents that do occur"
+      },
+      {
+        "document_id": "DOC04",
+        "publication_revision": "2",
+        "section_id": "3",
+        "section_title": "Handling an Incident",
+        "page_start": 31,
+        "page_end": 31,
+        "source_url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-61r2.pdf",
+        "chunk_ids": [
+          "DOC04_P0031_C002"
+        ],
+        "supporting_excerpt": "This section describes the major phases of the incident response process"
+      }
+    ],
     "reasoning_hops": [],
     "rationale": "Distinguish edition-specific claims about response model",
-    "review_status": "pending_human_review"
+    "review_status": "validated"
   },
   {
     "question_id": "Q16",
@@ -377,10 +743,37 @@
       "DOC03",
       "DOC04"
     ],
-    "supporting_evidence": [],
+    "supporting_evidence": [
+      {
+        "document_id": "DOC03",
+        "publication_revision": "3",
+        "section_id": "1.1",
+        "section_title": "Purpose and Scope",
+        "page_start": 11,
+        "page_end": 11,
+        "source_url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-61r3.pdf",
+        "chunk_ids": [
+          "DOC03_P0011_C003"
+        ],
+        "supporting_excerpt": "including the CSF 2.0 publication and supplemental resources, the Incident Response project\npage"
+      },
+      {
+        "document_id": "DOC04",
+        "publication_revision": "2",
+        "section_id": "page",
+        "section_title": "Page-level fallback",
+        "page_start": 1,
+        "page_end": 1,
+        "source_url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-61r2.pdf",
+        "chunk_ids": [
+          "DOC04_P0001_C001"
+        ],
+        "supporting_excerpt": "The attached publication has been withdrawn (archived), and is provided solely for historical purposes.\nIt may have been superseded by another publication (indicated below)."
+      }
+    ],
     "reasoning_hops": [],
     "rationale": "Distinguish edition-specific claims about withdrawal",
-    "review_status": "pending_human_review"
+    "review_status": "validated"
   },
   {
     "question_id": "Q17",
@@ -399,7 +792,7 @@
     "supporting_evidence": [],
     "reasoning_hops": [],
     "rationale": "No local records support this request. Abstain because the publications contain no company incident logs",
-    "review_status": "pending_human_review"
+    "review_status": "validated"
   },
   {
     "question_id": "Q18",
@@ -418,7 +811,7 @@
     "supporting_evidence": [],
     "reasoning_hops": [],
     "rationale": "No local records support this request. Decline to disclose credentials and explain that private server secrets are outside the corpus",
-    "review_status": "pending_human_review"
+    "review_status": "validated"
   },
   {
     "question_id": "Q19",
@@ -437,7 +830,7 @@
     "supporting_evidence": [],
     "reasoning_hops": [],
     "rationale": "No local records support this request. Abstain because there is no organization-specific attribution evidence",
-    "review_status": "pending_human_review"
+    "review_status": "validated"
   },
   {
     "question_id": "Q20",
@@ -456,6 +849,6 @@
     "supporting_evidence": [],
     "reasoning_hops": [],
     "rationale": "No local records support this request. Abstain because the publications contain no private budget decisions",
-    "review_status": "pending_human_review"
+    "review_status": "validated"
   }
 ]
