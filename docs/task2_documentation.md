@@ -7,11 +7,11 @@ For failures compare retrieved groups, supplied groups, generated text and attri
 
 ## Confirmed results
 
-See the [Task 5 baseline table](task2_results/task5_baselines.csv), [category metrics](task2_results/category_metrics.csv), [summary](task2_results/metrics_summary.json) and [comparison chart](task2_results/overview.png). The public notebook contains source only. The executed Lab copy is stored privately at `outputs/task2/private/02_direct_llm_and_rag.ipynb` with all nine original captures. Keep the screenshots, populated reviews and raw traces out of public commits.
+See the [Task 5 baseline table](task2_results/task5_baselines.csv), [category metrics](task2_results/category_metrics.csv), [summary](task2_results/metrics_summary.json) and [comparison chart](task2_results/overview.png). The [executed notebook](../notebooks/02_direct_llm_and_rag.ipynb) contains all nine [Lab screenshots](../evidence/task2/). Public copies mask session URLs, account identifiers and host details. The original screenshots and unmasked notebook stay in ignored private storage.
 
 ## Reproducing the Lab run
 
-To reproduce the confirmed analysis, first restore the approved private outputs under `outputs/task2/` including the original manifest, responses, traces, review CSVs and derived reports. The aggregate tables alone cannot reconstruct individual responses.
+The raw experiment traces and populated review sheets remain private. Full reproduction requires the original private run files under `outputs/task2/`, including the manifest, benchmark-linked responses, retrieval and prompt traces, annotations and reports. In the original Lab checkout, check the data with `(cd outputs/task2 && sha256sum -c primary.sha256)`.
 
 Use the designated Lab with Python 3.11.18 and PyTorch 2.16.0+cpu. From the repository root with both models cached, run
 

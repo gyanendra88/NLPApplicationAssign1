@@ -26,4 +26,4 @@ Five-case error analysis and justified conclusion|evaluation/error_analysis|05 P
 
 ## Task 2 evidence checkpoint
 
-All four criteria have Lab execution records. Notebook sections 01–02 show the model and Direct response, 03–04 show ranking and context, 05 shows citation attribution, 06 shows the paired comparison, 07–08 cover Q03 and Q05, and 09 reports confirmed metrics. See outputs/task2 for the owner-confirmed AI-assisted review. All nine full-screen captures are embedded under Remote Lab evidence in the private executed Task 2 notebook. Capture 09 shows a display warning alongside the verified metrics.
+All four criteria have Lab execution records. Notebook sections 01–02 show the model and Direct response, 03–04 show ranking and context, 05 shows citation attribution, 06 shows the paired comparison, 07–08 cover Q03 and Q05, and 09 reports confirmed metrics. See outputs/task2 for the owner-confirmed AI-assisted review. All nine full-screen captures are embedded under Remote Lab evidence in the executed Task 2 notebook with session and account information masked. Capture 09 shows a display warning alongside the verified metrics.
