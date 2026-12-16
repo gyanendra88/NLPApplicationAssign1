@@ -1,8 +1,10 @@
+import ast
 import json
 import os
 from time import perf_counter
 
 import pandas as pd
+import torch
 
 from ..benchmark.freeze import frozen
 from ..config import ROOT, T2, C, check, digest, read, rows, save
@@ -15,6 +17,23 @@ from .metrics import metrics
 from .retrieval_metrics import coverage
 
 SYSTEMS = ["direct_llm", "rag"]
+
+
+def reviewed_support(record, review, claims):
+    """Require a human coverage audit and explicit supplied evidence per fact."""
+    valid = {c["chunk_id"] for c in record["citations"] if c["valid"]}
+    for claim in claims:
+        if claim["verdict"] == "supported":
+            ids = ast.literal_eval(claim["citations"] or "[]")
+            check(isinstance(ids, list) and ids and set(ids) <= valid
+                  and claim["text"].strip(), "Supported claim needs cited evidence")
+    return (
+        record["status"] == "OK"
+        and review.get("claims_complete") == "yes"
+        and bool(claims)
+        and all(c["valid"] for c in record["citations"])
+        and all(c["verdict"] == "supported" for c in claims)
+    )
 
 
 def run():
@@ -36,6 +55,15 @@ def run():
         "benchmark": stamp,
         "environment": {
             k: v for k, v in env.items() if k not in ["free_disk", "available_ram"]
+        },
+        "threads": torch.get_num_threads(),
+        "snapshots": {
+            p.parents[1].name: read(p).strip()
+            for p in sorted((ROOT / C["paths"]["model_cache"]).glob("models--*/refs/main"))
+            if p.parents[1].name in {
+                "models--" + C[k]["model_name"].replace("/", "--")
+                for k in ("generation", "embedding")
+            }
         },
         "revision": getattr(llm.model.config, "_commit_hash", None),
         "source": {
@@ -139,6 +167,7 @@ def report(results, folder):
             "supporting_evidence",
             "score",
             "all_hops",
+            "claims_complete",
             "failure_category",
             "incorrect_evidence",
             "root_cause",
@@ -201,9 +230,9 @@ def report(results, folder):
                 context_coverage=coverage(x, context).get("group_coverage"),
             )
             reviewed = [c for c in claims if key(c) == key(x)]
-            support = bool(reviewed) and all(
-                c["verdict"] == "supported" for c in reviewed
-            )
+            support = reviewed_support(x, review, reviewed)
+            row["evidence_supported"] = support
+            row["claims_complete"] = review.get("claims_complete", "")
             row.update(
                 cited_documents=sorted(
                     {c["evidence"]["document_id"] for c in x["citations"] if c["valid"]}
@@ -222,7 +251,7 @@ def report(results, folder):
                     else "retrieval"
                     if x.get("group_coverage", 1) < 1
                     else "context"
-                    if x.get("context_coverage", 1) < 1
+                    if x.get("context_coverage") is not None and x["context_coverage"] < 1
                     else "attribution"
                     if any(not c["valid"] for c in x["citations"])
                     else "generation"

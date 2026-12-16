@@ -4,4 +4,33 @@ Confidence is categorical. Direct has no external evidence. RAG marks missing ID
 Score 1 for all required elements without prohibited claims, 0.5 for useful incomplete answers without material errors and 0 for errors, guesses or wrong behavior. Clarification must request the missing scope. Abstention must explain why the information is unavailable. Give partial credit for incomplete reasons. For multi-hop require both linked steps and mark all_hops yes or no. Judge direct factual quality independently of citations. Exact strings penalize paraphrases.
 Strict counts ones and graded averages points over all rows. Fallback and multi-hop divide fully correct behavior by applicable cases. Grounding divides supported by assessed claims. Report coverage alongside it. Citation validity counts distinct cited IDs per answer. Each BM25 or dense invocation counts once. Timings exclude initial loading. Inspect pending counts before interpretation.
 For failures compare retrieved groups, supplied groups, generated text and attribution in that order. Review candidate_stage manually. Fill failure_category, incorrect_evidence, root_cause and improvement and rerun reporting. Include at least two genuine traces and distinguish parsing from reasoning failures. If fewer than two occur, set NIST_SENSITIVITY=1 for a separate top-one diagnostic and disclose that supplementary failures may not satisfy the primary rubric. Keep primary results intact.
-Actual comparisons, observations and inferences are NOT_RUN. Review outputs/task2 by category and link evidence/task2. Consider testing prompt simplification separately. See references.md.
+
+## Confirmed results
+
+See the [Task 5 baseline table](task2_results/task5_baselines.csv), [category metrics](task2_results/category_metrics.csv), [summary](task2_results/metrics_summary.json) and [comparison chart](task2_results/overview.png). The public notebook contains source only. The executed Lab copy is stored privately at `outputs/task2/private/02_direct_llm_and_rag.ipynb` with all nine original captures. Keep the screenshots, populated reviews and raw traces out of public commits.
+
+## Reproducing the Lab run
+
+To reproduce the confirmed analysis, first restore the approved private outputs under `outputs/task2/` including the original manifest, responses, traces, review CSVs and derived reports. The aggregate tables alone cannot reconstruct individual responses.
+
+Use the designated Lab with Python 3.11.18 and PyTorch 2.16.0+cpu. From the repository root with both models cached, run
+
+```bash
+conda activate nist-qa
+export NIST_REMOTE_LAB=1 HF_HUB_OFFLINE=1 OMP_NUM_THREADS=4 MKL_NUM_THREADS=4 MPLBACKEND=Agg
+python scripts/check_environment.py
+python scripts/check_task2.py
+python scripts/audit_task2.py
+```
+
+The frozen benchmark and corpus hashes are in [the benchmark manifest](../data/benchmark/benchmark_manifest.json). The private file `outputs/task2/run_manifest.json` records the environment, hashes and run ID `ccbfb4b57581598378366fc80c3af2199ddbe374d65d3d6b0b2d433cb1f9ec7e`.
+
+The original Task 1 setup instructions include corpus preparation. Skip preparation and freezing for this existing checkout. Run `python scripts/check_task2.py` to verify the frozen inputs and load the cached models. Use the generation runner only for a fresh experiment. For this archived run the notebook reads saved records. A reporting fix for undefined coverage changed the source digest after inference. Do not resume this run with changed code. Avoid simultaneous runs. Keep the exact source, prompts, model snapshots, libraries and four CPU threads for resume.
+
+The non-benchmark smoke question exposed malformed nested JSON. The final prompts request behavior, answer and citations. Direct receives just the question in the user turn. RAG receives whole evidence blocks followed by the question and a repeated output format. The parser retains optional claims and defaults missing arrays to empty. This makes a missing citation visible even when parsing succeeds. The model may still invent IDs. No generated text is repaired. The smoke tests exposed copied placeholder tags and invalid nested citation fields. Both prompts were simplified before benchmark execution. The smoke logs remain under `outputs/task2/`.
+
+## Reviewing without changing raw responses
+
+Compare every answer with required elements, prohibited claims and expected behavior. Use the answer template for scores. In the claim template add one row per distinct factual assertion, retaining run_id, system and question_id. For citations use a list such as `['id']` with IDs actually cited by the response. Check the supplied passage, revision and scope. Record unsupported assertions without a matching citation as not_established. Do not silently substitute a better passage. Review direct answers for correctness only. Leave their supplied-evidence verdicts blank.
+
+Set claims_complete to yes on a RAG answer only after auditing the whole answer for missing facts. This field confirms coverage even when some claims fail. A reviewed support flag requires a parsed answer, a positive coverage audit, at least one claim, all verdicts supported, valid supplied citations for each fact and no invalid response citations. An empty claim table makes grounding undefined. A false raw flag means support has yet to be established. Refresh reports after human approval. Retain original JSONL and any failed attempts. Treat claim assessment coverage as coverage of listed claims until the completeness audit is done.
