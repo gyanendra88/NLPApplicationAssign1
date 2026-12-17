@@ -11,10 +11,10 @@ Direct-LLM and RAG baseline implementations|generation/direct_qa+generation/rag_
 Transparent retrieval and prompt construction|retrieval/context_builder|02 Retrieval and attribution|prompt_traces.jsonl|task2_04_grounded_prompt_and_context.png|IMPLEMENTED|EXECUTED_IN_LAB|OWNER_CONFIRMED_AI_ASSISTED
 Citations and evidence-aware output|generation/response_parser|02 Retrieval and attribution|rag_results.jsonl|task2_05_cited_answer.png|IMPLEMENTED|EXECUTED_IN_LAB|OWNER_CONFIRMED_AI_ASSISTED
 20-question results and failure examples|evaluation/baseline_evaluation|02 Paired results and failure analysis|rag_failure_analysis.jsonl|task2_07_rag_failure_case_1.png|IMPLEMENTED|EXECUTED_IN_LAB|OWNER_CONFIRMED_AI_ASSISTED
-Three genuine tool implementations and routing|agent/router|03 Pending implementation|routes.jsonl|task3_01.png|NOT_STARTED|PENDING_REMOTE_LAB_EXECUTION|PENDING_HUMAN_REVIEW
-Dependent multi-hop planning and synthesis|agent/planner|03 Pending implementation|plans.jsonl|task3_02.png|NOT_STARTED|PENDING_REMOTE_LAB_EXECUTION|PENDING_HUMAN_REVIEW
-Bounded execution and fallback logic|agent/agent_loop|03 Pending implementation|stops.jsonl|task3_03.png|NOT_STARTED|PENDING_REMOTE_LAB_EXECUTION|PENDING_HUMAN_REVIEW
-Five interpretable agent traces|schemas|03 Pending implementation|traces.jsonl|task3_04.png|NOT_STARTED|PENDING_REMOTE_LAB_EXECUTION|PENDING_HUMAN_REVIEW
+Three genuine tool implementations and routing|agent/router|03 Routing on all 20 questions|agent_summary.csv|task3_01.png|IMPLEMENTED|PENDING_REMOTE_LAB_EXECUTION|PENDING_HUMAN_REVIEW
+Dependent multi-hop planning and synthesis|agent/planner|03 Multi-hop attempts|agent_traces.jsonl|task3_02.png|IMPLEMENTED|PENDING_REMOTE_LAB_EXECUTION|PENDING_HUMAN_REVIEW
+Bounded execution and fallback logic|agent/agent_loop|03 Routing on all 20 questions|agent_summary.csv|task3_03.png|IMPLEMENTED|PENDING_REMOTE_LAB_EXECUTION|PENDING_HUMAN_REVIEW
+Five interpretable agent traces|schemas|03 Five complete traces|agent_traces.jsonl|task3_04.png|IMPLEMENTED|PENDING_REMOTE_LAB_EXECUTION|PENDING_HUMAN_REVIEW
 Claim-level evidence checking|verification/verifier|04 Pending implementation|verdicts.csv|task4_01.png|NOT_STARTED|PENDING_REMOTE_LAB_EXECUTION|PENDING_HUMAN_REVIEW
 Bounded correction / abstention behavior|verification/correction|04 Pending implementation|corrections.jsonl|task4_02.png|NOT_STARTED|PENDING_REMOTE_LAB_EXECUTION|PENDING_HUMAN_REVIEW
 Eight complete stress tests|schemas|04 Pending implementation|stress_tests.json|task4_03.png|NOT_STARTED|PENDING_REMOTE_LAB_EXECUTION|PENDING_HUMAN_REVIEW
