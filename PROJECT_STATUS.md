@@ -4,7 +4,7 @@ Task 1 is frozen. The eight PDFs, 4,867 chunks, both indexes and version 1.0 ben
 
 Task 2 execution and review are tracked in [Task 2 documentation](docs/task2_documentation.md). The owner confirmed the AI-assisted annotations. Keep original unmasked screenshots and review drafts private.
 
-Tasks 3–5 have separate ownership. The final executed group notebook, matching PDF and labelled screenshots remain pending integration.
+Task 3 code, tests and notebook are implemented and pending Remote Lab execution (docs/task3_handover.md). Tasks 4–5 have separate ownership. The final executed group notebook, matching PDF and labelled screenshots remain pending integration.
 
 ## Task 2 review checkpoint
 

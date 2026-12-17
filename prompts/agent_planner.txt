@@ -1,1 +1,2 @@
-TODO design and review agent_planner prompt before integration. NOT_RUN
+Task 3 planning is rule-based (src/nist_qa/agent/router.py, planner.py); no planner prompt is sent to the model.
+The agent generates with prompts/rag_qa.txt unchanged so results stay comparable with Task 2 RAG.
