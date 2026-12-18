@@ -1,0 +1,26 @@
+Could not reach the Hub (Cannot reach https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2: offline mode is enabled. To disable it, please unset the `HF_HUB_OFFLINE` environment variable.). Using cached commit hash for 'sentence-transformers/all-MiniLM-L6-v2'.
+WARNING:huggingface_hub.hf_api:Could not reach the Hub (Cannot reach https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2: offline mode is enabled. To disable it, please unset the `HF_HUB_OFFLINE` environment variable.). Using cached commit hash for 'sentence-transformers/all-MiniLM-L6-v2'.
+INFO:sentence_transformers.base.model:Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 12419.53it/s]
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00, 152.44it/s]
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 4098.46it/s]
+Task 2 | Remote Lab | Python 3.11.18
+FROZEN 1.0 20 questions
+Benchmark b3af0933b483435267cb72d8361c43cb67d52184803e860cc4430889dd602fb6
+Corpus    c44954e7b44d3c4f5286c9f9c68eb14709ce165b6cf14df61870537dcb6c7d1e
+4867 chunks | AC-2 rows 1 | hybrid ['DOC05_P0046_C002', 'DOC05_P0456_C003', 'DOC05_P0063_C003', 'DOC05_P0163_C004', 'DOC05_P0163_C003']
+Encoder sentence-transformers/all-MiniLM-L6-v2
+Generator Qwen/Qwen2.5-0.5B-Instruct cpu torch.float32
+Model loaded in 0.36 s | capacity 32768
+Generation {'model_name': 'Qwen/Qwen2.5-0.5B-Instruct', 'device': 'cpu', 'do_sample': False, 'max_new_tokens': 384, 'seed': 42}
+Smoke test only What does the acronym CSF stand for in NIST publications?
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00, 194.14it/s]
+direct_llm OK  {"behavior":"answer","answer":"NIST Publications"}
+rag PARSE_ERROR 2 validation errors for Payload
+claims.0.citation
+  Extra inputs are not permitted [type=extra_forbidden, input_value='DOC01_P0002_C003', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden
+claims.1.citation
+  Extra inputs are not permitted [type=extra_forbidden, input_value='DOC01_P0002_C003', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden {"behavior":"answer","answer":"response","claims":[{"text":"The Cybersecurity Framework","citation":"DOC01_P0002_C003"},{"text":"Cybersecurity Framework (CSF)","citation":"DOC01_P0002_C003"}]}

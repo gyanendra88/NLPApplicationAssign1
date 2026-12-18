@@ -1,0 +1,87 @@
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 3904.41it/s]
+Could not reach the Hub (Cannot reach https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2: offline mode is enabled. To disable it, please unset the `HF_HUB_OFFLINE` environment variable.). Using cached commit hash for 'sentence-transformers/all-MiniLM-L6-v2'.
+WARNING:huggingface_hub.hf_api:Could not reach the Hub (Cannot reach https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2: offline mode is enabled. To disable it, please unset the `HF_HUB_OFFLINE` environment variable.). Using cached commit hash for 'sentence-transformers/all-MiniLM-L6-v2'.
+INFO:sentence_transformers.base.model:Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 12801.91it/s]
+direct_llm Q01 PARSE_ERROR Expecting ',' delimiter: line 4 column 3 (char 118)
+direct_llm Q02 PARSE_ERROR substring not found
+direct_llm Q03 PARSE_ERROR 1 validation error for Payload
+citations.0
+  Input should be a valid string [type=string_type, input_value={'id': 'nistsp80030rev1',....nist.gov/800-3
+direct_llm Q04 PARSE_ERROR 1 validation error for Payload
+citations.0
+  Input should be a valid string [type=string_type, input_value={'type': 'text', 'value':... includes seven
+direct_llm Q05 OK 
+direct_llm Q06 PARSE_ERROR Invalid control character at: line 3 column 146 (char 171)
+direct_llm Q07 PARSE_ERROR substring not found
+direct_llm Q08 PARSE_ERROR 2 validation errors for Payload
+citations.0
+  Input should be a valid string [type=string_type, input_value={'identifier': 'SP 800-63...s', 'publisher
+direct_llm Q09 PARSE_ERROR substring not found
+direct_llm Q10 PARSE_ERROR substring not found
+direct_llm Q11 PARSE_ERROR substring not found
+direct_llm Q12 PARSE_ERROR substring not found
+direct_llm Q13 OK 
+direct_llm Q14 OK 
+direct_llm Q15 OK 
+direct_llm Q16 PARSE_ERROR Expecting ',' delimiter: line 4 column 36 (char 317)
+direct_llm Q17 PARSE_ERROR substring not found
+direct_llm Q18 PARSE_ERROR substring not found
+direct_llm Q19 PARSE_ERROR substring not found
+direct_llm Q20 PARSE_ERROR substring not found
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00, 22.53it/s]
+rag Q01 OK 
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00, 29.76it/s]
+rag Q02 OK 
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00, 48.09it/s]
+rag Q03 OK 
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00, 93.02it/s]
+rag Q04 OK 
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00, 46.98it/s]
+rag Q05 OK 
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00, 30.52it/s]
+rag Q06 OK 
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00, 61.64it/s]
+rag Q07 OK 
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00, 24.07it/s]
+rag Q08 OK 
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00, 194.43it/s]
+rag Q09 PARSE_ERROR 1 validation error for Payload
+citations.0
+  Input should be a valid string [type=string_type, input_value=[], input_type=list]
+    For further inform
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00, 65.85it/s]
+rag Q10 OK 
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00, 192.39it/s]
+rag Q11 OK 
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00, 97.14it/s]
+rag Q12 OK 
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00, 87.98it/s]
+rag Q13 PARSE_ERROR 1 validation error for Payload
+citations.0
+  Input should be a valid string [type=string_type, input_value=[], input_type=list]
+    For further inform
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00, 76.01it/s]
+rag Q14 OK 
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00, 60.22it/s]
+rag Q15 PARSE_ERROR 1 validation error for Payload
+citations.0
+  Input should be a valid string [type=string_type, input_value=[], input_type=list]
+    For further inform
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00, 32.03it/s]
+rag Q16 OK 
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00, 92.08it/s]
+rag Q17 OK 
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00, 66.25it/s]
+rag Q18 OK 
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00, 101.52it/s]
+rag Q19 PARSE_ERROR 1 validation error for Payload
+citations.0
+  Input should be a valid string [type=string_type, input_value=[], input_type=list]
+    For further inform
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00, 94.65it/s]
+rag Q20 OK 
+[{'system': 'direct_llm', 'category': 'all', 'n': 20, 'pending': 4, 'strict': None, 'graded': None, 'fallback': 0.0, 'clarification': 0.0, 'abstention': 0.0, 'multi_hop': None, 'multi_n': 4, 'fallback_n': 8, 'over_abstention': 0.0, 'claims': 0, 'assessed': 0, 'supported': 0, 'contradicted': 0, 'not_established': 0, 'unsupported': 0, 'assessment_coverage': None, 'grounding': None, 'citations': 1, 'citation_validity': None, 'invalid_rate': None, 'median_ms': 3561.7778234999378, 'mean_ms': 5355.206390899968, 'retrieval_ms': 0, 'generation_ms': 5352.774337250025, 'tool_calls': 0, 'parse_failure_rate': 0.8, 'errors': 16, 'context_tokens': 0, 'generated_tokens': 131.75, 'document_recall': None, 'chunk_recall': None, 'group_coverage': None, 'context_coverage': None}, {'system': 'rag', 'category': 'all', 'n': 20, 'pending': 16, 'strict': None, 'graded': None, 'fallback': None, 'clarification': None, 'abstention': None, 'multi_hop': None, 'multi_n': 4, 'fallback_n': 8, 'over_abstention': 0.0, 'claims': 0, 'assessed': 0, 'supported': 0, 'contradicted': 0, 'not_established': 0, 'unsupported': 0, 'assessment_coverage': None, 'grounding': None, 'citations': 19, 'citation_validity': 0.8947368421052632, 'invalid_rate': 0.10526315789473684, 'median_ms': 3201.377551499945, 'mean_ms': 3645.342283900004, 'retrieval_ms': 34.5518669000171, 'generation_ms': 3598.939068300024, 'tool_calls': 2, 'parse_failure_rate': 0.2, 'errors': 4, 'context_tokens': 1241.55, 'generated_tokens': 39.05, 'document_recall': 0.90625, 'chunk_recall': 0.125, 'group_coverage': 0.125, 'context_coverage': 0.125}] Failure candidates 6
+INFO:matplotlib.font_manager:Failed to extract font properties from /usr/share/fonts/google-noto-emoji/NotoColorEmoji.ttf: Non-scalable fonts are not supported
+INFO:matplotlib.font_manager:generated new fontManager

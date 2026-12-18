@@ -1,0 +1,6 @@
+direct_llm 20 responses, 4 parsed
+rag 20 responses, 16 parsed
+prompt 40 matched
+generation 40 matched
+retrieval 20 matched
+Verified ccbfb4b57581598378366fc80c3af2199ddbe374d65d3d6b0b2d433cb1f9ec7e

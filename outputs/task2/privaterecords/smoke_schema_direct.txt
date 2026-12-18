@@ -1,0 +1,3 @@
+Answer the cybersecurity question from existing knowledge. Use "clarify" to request missing scope for an ambiguous question, "abstain" with a reason if unknown, or "answer" for a concise complete answer. Do not invent identifiers, quotations or organizational facts. No external evidence is provided. Keep citations empty.
+Return only one JSON object. Replace placeholders, list each atomic fact separately and use [] for claims if there are no facts.
+{"behavior":"answer","answer":"<response>","claims":[{"text":"<fact>","citations":[]}],"citations":[]}
