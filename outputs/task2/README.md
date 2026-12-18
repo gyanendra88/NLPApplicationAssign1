@@ -59,3 +59,20 @@ Ask Gyanendra for restricted Lab access to the original directory. Verify with `
 Q03 had DOC06_P0032_C001 but failed to enumerate the steps. Q05 returned only DOC01, missing DOC07 (half the documents and zero complete groups). Q07 copied a placeholder, Q10 guessed an edition with invalid attribution and Q20 invented a private budget. Preserve these examples and the original traces.
 
 The public notebook has 18 execution counts and nine filtered captures. The private executed copy retains the detailed paired outputs. Use those results in the integrated Lab notebook with filtered evidence. The standalone folder lacks capture 06, so its current contents cannot satisfy the notebook's nine-file loop. See the [submission checklist](../../docs/rubric_traceability.md).
+
+## Sanitized JSONL for team analysis
+
+These derivatives support coordination and evaluation only. Keep scores, categories and review fields out of model inputs. The original files at the root of this directory remain private. Use the paths below even in the Lab checkout.
+
+| File | Rows | Contents |
+|---|---:|---|
+| [Direct results](sanitized/direct_llm_results.jsonl) | 20 | Parsed answers, behavior, citations, status, latency, tool calls and reviewed score |
+| [RAG results](sanitized/rag_results.jsonl) | 20 | Same fields plus counts of reviewed claims by verdict |
+| [Generation trace](sanitized/generation_traces.jsonl) | 40 | Input and output tokens, generation and total milliseconds, status |
+| [Retrieval trace](sanitized/retrieval_traces.jsonl) | 20 | RAG only. Ranked chunks, page ranges, sparse and dense scores and ranks, fused score, supplied and dropped IDs, time and calls |
+| [Prompt trace](sanitized/prompt_traces.jsonl) | 40 | SHA-256 of UTF-8 prompt and context, context token count. Direct has no context hash |
+| [RAG failure analysis](sanitized/rag_failure_analysis.jsonl) | 20 | Coverage, recall, candidate stage and five owner-confirmed failure categories |
+
+Join each result to its traces by `(run_id, system, question_id)`. Pair systems on question ID within the same frozen benchmark. The results combine parsed execution fields with scores from the confirmed answer sheet and RAG verdict counts from the confirmed claim sheet. A null answer indicates a parse failure. Invalid free-text citation IDs are null with validity preserved. Zero assessed claims do not imply zero grounding. Missing recall is inapplicable. Candidate stages are diagnostic suggestions, and a null reviewed category means no category was assigned.
+
+Raw completions, prompts, context, embeddings, reference answers, full reviews and error messages stay private. These exports cannot reconstruct the original prompts or replace the submission evidence.

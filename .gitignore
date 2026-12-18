@@ -56,3 +56,11 @@ data/structured/**/*.csv
 !outputs/task2/run_manifest.json
 !outputs/task2/tests.log
 !outputs/task2/figures/overview.png
+
+# Task 2 team exports only. Original JSONL records remain private.
+!outputs/task2/sanitized/direct_llm_results.jsonl
+!outputs/task2/sanitized/rag_results.jsonl
+!outputs/task2/sanitized/rag_failure_analysis.jsonl
+!outputs/task2/sanitized/generation_traces.jsonl
+!outputs/task2/sanitized/retrieval_traces.jsonl
+!outputs/task2/sanitized/prompt_traces.jsonl
