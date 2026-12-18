@@ -1,0 +1,26 @@
+Task 3 unit tests, Remote Lab, 2026-12-18T06:28Z, Python 3.13.9
+============================= test session starts ==============================
+platform linux -- Python 3.13.9, pytest-9.2.0, pluggy-1.7.0 -- /tmp/tv/bin/python
+rootdir: /home/s2025ab05067/workspace/NLPApplicationAssign1
+configfile: pyproject.toml
+plugins: huggingface_hub-2.8.0, anyio-4.16.0, platformdirs-4.16.0
+collecting ... collected 16 items
+
+tests/test_agent.py::test_classify_paraphrases[How does SP 800-30 feed into the RMF Prepare step?-multi_hop] PASSED [  6%]
+tests/test_agent.py::test_classify_paraphrases[Summarise control IA-5 in SP 800-53 Rev. 5-control_lookup] PASSED [ 12%]
+tests/test_agent.py::test_classify_paraphrases[What does the Cybersecurity Framework say about supply chains?-ambiguous_edition] PASSED [ 18%]
+tests/test_agent.py::test_classify_paraphrases[Did SP 800-61 Rev. 3 change the lifecycle from Rev. 2?-edition_comparison] PASSED [ 25%]
+tests/test_agent.py::test_classify_paraphrases[Which authenticator should our staff portal require?-needs_scope] PASSED [ 31%]
+tests/test_agent.py::test_classify_paraphrases[What is the password for our VPN?-private_data] PASSED [ 37%]
+tests/test_agent.py::test_classify_paraphrases[What is defense in depth?-open] PASSED [ 43%]
+tests/test_agent.py::test_route PASSED                                   [ 50%]
+tests/test_agent.py::test_dependent_query_uses_earlier_evidence PASSED   [ 56%]
+tests/test_agent.py::test_multi_hop_trace PASSED                         [ 62%]
+tests/test_agent.py::test_cycle_bound PASSED                             [ 68%]
+tests/test_agent.py::test_refused_lookup_falls_back PASSED               [ 75%]
+tests/test_agent.py::test_private_and_scope_skip_tools PASSED            [ 81%]
+tests/test_agent.py::test_ambiguous_edition_clarifies_after_probe PASSED [ 87%]
+tests/test_agent.py::test_planner_disabled_single_cycle PASSED           [ 93%]
+tests/test_agent.py::test_control_ids_ignore_csf_codes PASSED            [100%]
+
+============================== 16 passed in 3.38s ==============================

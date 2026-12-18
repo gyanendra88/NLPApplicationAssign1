@@ -42,3 +42,12 @@ Reserve screenshot directories for Tasks 3–5.
 
 
 Store under task1 or task2. Use PNG for notebook embedding.
+
+For Task 3 (captured in the Remote Lab on 17 December 2026):
+
+```text
+task3_01_question_routing_table.png
+task3_02_multi_hop_agent_traces.png
+task3_03_stop_reasons_and_cycle_limit.png
+task3_04_control_lookup_and_planner_ablation.png
+```
