@@ -100,4 +100,4 @@ Ensure your notebook includes: aim, inputs, Python implementation, prompt templa
 ---
 
 ## 4. Handover After Task 2
-Once Task 2 is complete and reviewed, pass your `outputs/task2/` baselines and notebook to **Mandhumita (Task 3: Agentic Planning, Tool Selection & Bounded Multi-Step Reasoning)** and **Lakshay (Task 4: Verification & Stress Testing; Task 5: Comparative Evaluation & Ablations)**.
+Share the [baseline handover](../outputs/task2/README.md) with Lakshay (Task 3) and Madhumita (Tasks 4 and 5). Keep the full notebook and linked evaluations in restricted Lab storage.

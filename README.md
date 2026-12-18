@@ -2,20 +2,20 @@
 
 Evidence-Grounded Agentic Question Answering System for NIST Cybersecurity Standards Using Hybrid RAG, Multi-Step Planning and Self-Correction
 
-NLP Applications Assignment 1, PS1. Measure quality and cost of evidence use against direct generation. Tasks 1 and 2 source prepared, NOT_RUN. Tasks 3 through 5 planned. AI-assisted development requires human validation. See docs/ai_assistance.md, limitations.md and references.md in docs.
+NLP Applications Assignment 1, PS1. Measure quality and cost of evidence use against direct generation. Task 1 is frozen. Task 2 ran with owner-confirmed AI-assisted evaluation. Lakshay executed Task 3, with correctness and grounding review pending. Tasks 4, 5 and final integration remain open. AI-assisted development requires human validation. See docs/ai_assistance.md, limitations.md and references.md in docs.
 
-# Proposed ownership
+# Ownership
 
 
 | Member | Responsibility |
 |---|---|
 | Shobana | Task 1 – Domain Corpus, Evidence Index and Adversarial QA Benchmark |
-| Gyanendra / repository owner, name to be confirmed | Task 2 – Generative QA Baselines, RAG and Evidence Attribution |
+| Gyanendra | Task 2 – Generative QA Baselines, RAG and Evidence Attribution |
 | Lakshay | Task 3 – Agentic Planning, Tool Selection and Bounded Multi-Step Reasoning |
 | Madhumita | Task 4 – Claim-Level Verification, Self-Correction and Attack Resistance |
-| All four members | Task 5 – Controlled Comparative Evaluation and Error Analysis |
+| Madhumita | Task 5 – Controlled Comparative Evaluation and Error Analysis |
 
-Task 5 will be consolidated by Lakshay with support from all members.
+Madhumita can load the [confirmed Task 2 baselines](outputs/task2/README.md) without running inference.
 
 The proposed contribution percentage is 25% per member, subject to confirmation based on actual work.
 
@@ -119,7 +119,7 @@ python -m pytest tests/
 jupyter notebook
 ~~~
 
-Validation, freezing, tests and retrieval can run offline with cached dependencies and encoder. Review outputs/task2 per task2_documentation.md, then rerun run_task2.py to refresh reports. Archive the entire output tree before changing inputs or restarting an experiment. Avoid concurrent writers. Reuse the same kernel environment. Run component notebooks in Jupyter or use the following after setup and review.
+Validation, freezing, tests and retrieval can run offline with cached dependencies and encoder. For the archived Task 2 experiment, use the saved summaries and leave the run directory unchanged. Archive the entire output tree before changing inputs or restarting an experiment. Avoid concurrent writers. Reuse the same kernel environment. Run component notebooks in Jupyter or use the following after setup and review.
 
 ~~~bash
 python -m nbconvert --to notebook --execute --inplace --ExecutePreprocessor.timeout=-1 notebooks/01_corpus_and_evidence_index.ipynb

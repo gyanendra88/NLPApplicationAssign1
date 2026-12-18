@@ -45,3 +45,14 @@ data/structured/**/*.csv
 !data/raw/**/
 !data/processed/**/
 !**/.gitkeep
+
+# Reviewed Task 2 aggregates and provenance only
+!outputs/task2/README.md
+!outputs/task2/artifact_inventory.csv
+!outputs/task2/task5_baselines.csv
+!outputs/task2/metrics_summary.json
+!outputs/task2/category_metrics.csv
+!outputs/task2/baseline_validation.csv
+!outputs/task2/run_manifest.json
+!outputs/task2/tests.log
+!outputs/task2/figures/overview.png

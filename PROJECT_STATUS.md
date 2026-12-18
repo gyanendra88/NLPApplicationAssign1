@@ -71,6 +71,8 @@ Any additional diagnostic experiments must be separately identified and must not
 
 ## 3. Task 2 – Direct LLM and RAG Baselines
 
+The [artifact inventory and Task 5 handover](outputs/task2/README.md) document the recovered run. Four summaries already exist under `docs/task2_results/`. The owner approved the standalone summaries and provenance files for publication. Keep the full paired output for final Lab integration.
+
 **Owner:** Gyanendra  
 **Status:** COMPLETED AND REVIEWED
 

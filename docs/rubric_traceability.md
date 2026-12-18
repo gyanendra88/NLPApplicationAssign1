@@ -27,3 +27,16 @@ Five-case error analysis and justified conclusion|evaluation/error_analysis|05 P
 ## Task 2 evidence checkpoint
 
 All four criteria have Lab execution records. Notebook sections 01–02 show the model and Direct response, 03–04 show ranking and context, 05 shows citation attribution, 06 shows the paired comparison, 07–08 cover Q03 and Q05, and 09 reports confirmed metrics. See outputs/task2 for the owner-confirmed AI-assisted review. All nine full-screen captures are embedded under Remote Lab evidence in the executed Task 2 notebook with session and account information masked. Capture 09 shows a display warning alongside the verified metrics.
+
+### Task 2 submission checks
+
+Each criterion above carries 0.5 mark. All four were implemented, executed and reviewed. The notebook and four summaries are tracked. The owner approved the standalone outputs for publication. See the [run audit](../outputs/task2/README.md).
+
+| Assignment criterion | Notebook and Lab capture numbers | Evidence and remaining integration check |
+|---|---|---|
+| Direct-LLM and RAG baseline implementations | Implementation and prompts, 01–02 | Same Qwen and frozen 20, zero vs two retrieval calls. Include executable functions and both prompt templates. |
+| Transparent retrieval and prompt construction | 03–04 | MiniLM, BM25 and dense ranks, fusion and whole chunks. Include exact IDs, scores and supplied context from private traces. Explain the context budget and relevance versus noise. |
+| Citations and evidence-aware output | 05, 09 | Show answer, cited IDs, support flag and categorical confidence. Explain how plausible text can lack support. Distinguish 17/19 valid IDs from 6/29 supported claims. |
+| 20-question results and failure examples | 06–09 | Include all 20 private paired rows, malformed attempts and Q03/Q05 traces. Explain category differences and how better retrieval or answer checks could help. |
+
+In the designated Lab assemble one executed notebook with aims, inputs, code, observed outputs, rationale, inferences, limitations, improvements, versions, sources, assumptions and AI disclosure. Export the same code and results to PDF. Include legible full-screen Lab proof in a labelled section of both and package screenshots with them for a single upload. Follow the original assignment's ZIP and PDF names. The standalone CSVs, JSON, log, inventory and charts are optional repository aids. Keep the full audit trail privately. Verify that masking leaves the Lab identifiable.
