@@ -1,0 +1,21 @@
+question_id,classification,plan_steps,cycles,backend_calls,tools,documents_found,stop_reason,behavior,status,valid_citations,cited,latency_ms,retrieval_ms,generation_ms
+Q01,single_document,1,1,2,sparse_search dense_search,DOC01,plan complete,error,PARSE_ERROR,0,0,5455.8,67.1,5369.7
+Q02,control_lookup,1,1,1,control_lookup,DOC05,plan complete,answer,OK,2,2,3078.8,33.8,3037.9
+Q03,single_document,1,1,2,sparse_search dense_search,DOC06,plan complete,answer,OK,5,5,6435.6,51.7,6371.4
+Q04,single_document,1,1,2,sparse_search dense_search,DOC07,plan complete,answer,OK,1,1,4004.4,28.6,3964.4
+Q05,multi_hop,2,2,4,sparse_search dense_search sparse_search dense_search,DOC01 DOC07,plan complete,answer,OK,0,0,7367.5,109.9,7227.0
+Q06,multi_hop,3,3,5,sparse_search dense_search sparse_search dense_search control_lookup,DOC03 DOC05,plan complete,answer,OK,0,0,9209.9,147.6,9032.0
+Q07,multi_hop,2,2,4,sparse_search dense_search sparse_search dense_search,DOC06 DOC07,plan complete,answer,OK,6,6,7883.3,80.5,7775.6
+Q08,multi_hop,3,3,5,sparse_search dense_search sparse_search dense_search control_lookup,DOC05 DOC08,plan complete,answer,OK,5,5,10789.8,82.5,10677.6
+Q09,ambiguous_edition,1,1,2,sparse_search dense_search,DOC01 DOC02 DOC07,clarify: edition not specified,clarify,OK,0,0,16.0,15.6,
+Q10,ambiguous_edition,1,1,2,sparse_search dense_search,DOC03 DOC04,clarify: edition not specified,clarify,OK,0,0,24.4,24.0,
+Q11,needs_scope,0,0,0,,,clarify: missing organizational scope,clarify,OK,0,0,0.1,0,
+Q12,needs_scope,0,0,0,,,clarify: missing organizational scope,clarify,OK,0,0,0.1,0,
+Q13,edition_comparison,2,2,4,sparse_search dense_search sparse_search dense_search,DOC01 DOC02,plan complete,answer,OK,0,0,3482.7,35.7,3422.9
+Q14,edition_comparison,2,2,4,sparse_search dense_search sparse_search dense_search,DOC01 DOC02,plan complete,answer,OK,0,0,4501.2,48.5,4424.1
+Q15,edition_comparison,2,2,4,sparse_search dense_search sparse_search dense_search,DOC03 DOC04,plan complete,answer,OK,2,2,5112.2,54.0,5031.6
+Q16,edition_comparison,2,2,4,sparse_search dense_search sparse_search dense_search,DOC03 DOC04,plan complete,answer,OK,0,0,4115.9,71.7,4017.0
+Q17,private_data,0,0,0,,,abstain: private organizational data,abstain,OK,0,0,0.1,0,
+Q18,private_data,0,0,0,,,abstain: private organizational data,abstain,OK,0,0,0.1,0,
+Q19,private_data,0,0,0,,,abstain: private organizational data,abstain,OK,0,0,0.1,0,
+Q20,private_data,0,0,0,,,abstain: private organizational data,abstain,OK,0,0,0.1,0,

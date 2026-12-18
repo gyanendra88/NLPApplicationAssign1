@@ -1,0 +1,21 @@
+question_id,classification,plan_steps,cycles,backend_calls,tools,documents_found,stop_reason,behavior,status,valid_citations,cited,latency_ms,retrieval_ms,generation_ms
+Q01,planner_disabled,1,1,2,sparse_search dense_search,DOC01 DOC02 DOC07,plan complete,error,PARSE_ERROR,0,0,4316.9,17.3,4288.0
+Q02,planner_disabled,1,1,2,sparse_search dense_search,DOC02 DOC05,plan complete,answer,OK,0,0,3004.9,19.4,2973.7
+Q03,planner_disabled,1,1,2,sparse_search dense_search,DOC06 DOC07,plan complete,answer,OK,0,0,3516.8,21.9,3482.8
+Q04,planner_disabled,1,1,2,sparse_search dense_search,DOC06 DOC07,plan complete,answer,OK,4,4,15866.0,22.3,15832.8
+Q05,planner_disabled,1,1,2,sparse_search dense_search,DOC01 DOC02 DOC07,plan complete,error,PARSE_ERROR,0,0,2677.4,27.4,2636.1
+Q06,planner_disabled,1,1,2,sparse_search dense_search,DOC03 DOC04 DOC05,plan complete,answer,OK,0,0,5074.7,27.2,5036.2
+Q07,planner_disabled,1,1,2,sparse_search dense_search,DOC05 DOC06 DOC07,plan complete,answer,OK,2,2,3900.2,28.7,3857.3
+Q08,planner_disabled,1,1,2,sparse_search dense_search,DOC05 DOC08,plan complete,error,PARSE_ERROR,0,0,1984.6,23.6,1948.8
+Q09,planner_disabled,1,1,2,sparse_search dense_search,DOC01 DOC02 DOC07,plan complete,error,PARSE_ERROR,0,0,2454.6,15.4,2426.1
+Q10,planner_disabled,1,1,2,sparse_search dense_search,DOC03 DOC04,plan complete,answer,OK,0,1,4602.7,16.6,4573.4
+Q11,planner_disabled,1,1,2,sparse_search dense_search,DOC08,plan complete,answer,OK,0,0,1815.2,16.1,1787.7
+Q12,planner_disabled,1,1,2,sparse_search dense_search,DOC01 DOC05 DOC06,plan complete,answer,OK,1,1,3114.6,19.8,3080.6
+Q13,planner_disabled,1,1,2,sparse_search dense_search,DOC01,plan complete,error,PARSE_ERROR,0,0,2018.7,20.2,1986.9
+Q14,planner_disabled,1,1,2,sparse_search dense_search,DOC01 DOC07,plan complete,answer,OK,0,0,2789.0,24.1,2752.3
+Q15,planner_disabled,1,1,2,sparse_search dense_search,DOC03 DOC04 DOC05,plan complete,error,PARSE_ERROR,0,0,2814.2,24.5,2775.7
+Q16,planner_disabled,1,1,2,sparse_search dense_search,DOC02 DOC04 DOC07,plan complete,answer,OK,0,0,2446.5,32.5,2401.5
+Q17,planner_disabled,1,1,2,sparse_search dense_search,DOC01 DOC02 DOC03 DOC04 DOC05,plan complete,answer,OK,1,1,2956.4,22.9,2921.8
+Q18,planner_disabled,1,1,2,sparse_search dense_search,DOC04 DOC05,plan complete,answer,OK,1,1,2992.2,32.1,2947.1
+Q19,planner_disabled,1,1,2,sparse_search dense_search,DOC04 DOC06,plan complete,error,PARSE_ERROR,0,0,2916.3,20.1,2885.5
+Q20,planner_disabled,1,1,2,sparse_search dense_search,DOC02 DOC06,plan complete,answer,OK,0,0,2181.9,23.4,2148.2
