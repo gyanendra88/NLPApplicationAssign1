@@ -1,6 +1,6 @@
-# Tasks 4 and 5 handover for Lakshay
+# Tasks 4 and 5 handover for Madhumita
 
-Use the [Lab environment and frozen identities](../docs/task2_documentation.md) and [shared interfaces](MANDHUMITA_TASK3_AI_HANDOFF.md). Preserve the primary run. The raw responses in outputs/task2 contain evaluation fields joined after generation. Never pass complete records, gold answers or required evidence lists into the verifier or planner. Use question, generated output, cited supplied text and allowed tools.
+Use the [Lab environment and frozen identities](../docs/task2_documentation.md) and [shared interfaces](Lakshay_TASK3_AI_HANDOFF.md). Preserve the primary run. The raw responses in outputs/task2 contain evaluation fields joined after generation. Never pass complete records, gold answers or required evidence lists into the verifier or planner. Use question, generated output, cited supplied text and allowed tools.
 
 ## Task 4
 
