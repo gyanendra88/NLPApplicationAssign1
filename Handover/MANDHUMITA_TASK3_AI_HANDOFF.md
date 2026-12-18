@@ -1,4 +1,4 @@
-# Task 3 handover for Mandhumita
+# Task 3 handover for Lakshay
 
 PS1 requires an evidence-grounded NIST QA agent with observable plans and bounded tool use. This is a working handover from feature/task2-rag based on 2714de6. Task 2 inference is complete. The [Task 2 documentation](../docs/task2_documentation.md) has the environment, hashes and run ID. The owner confirmed the AI-assisted annotations. All nine screenshots are embedded in the executed Task 2 notebook with private details masked. Keep browser session details out of public copies.
 
