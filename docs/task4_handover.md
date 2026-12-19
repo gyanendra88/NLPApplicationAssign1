@@ -1,4 +1,4 @@
-#  Task 4 scaffolding for Lakshay
+#  Task 4 scaffolding for Madhu
 
 NOT_STARTED. Use retrieval.hybrid.Search, retrieval.structured.ControlLookup, LocalLLM, schemas and evaluation.metrics. See api_contracts.md. Preserve the clean indexes. Use a separate temporary index for StressTest records.
 
