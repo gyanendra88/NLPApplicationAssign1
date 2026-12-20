@@ -12,8 +12,8 @@ NLP Applications Assignment 1, PS1. Measure quality and cost of evidence use aga
 | Shobana | Task 1 – Domain Corpus, Evidence Index and Adversarial QA Benchmark |
 | Gyanendra | Task 2 – Generative QA Baselines, RAG and Evidence Attribution |
 | Lakshay | Task 3 – Agentic Planning, Tool Selection and Bounded Multi-Step Reasoning |
-| Madhumita | Task 4 – Claim-Level Verification, Self-Correction and Attack Resistance |
-| Madhumita | Task 5 – Controlled Comparative Evaluation and Error Analysis |
+| Madhu| Task 4 – Claim-Level Verification, Self-Correction and Attack Resistance |
+| Madhu | Task 5 – Controlled Comparative Evaluation and Error Analysis |
 
 Madhumita can load the [confirmed Task 2 baselines](outputs/task2/README.md) without running inference.
 
