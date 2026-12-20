@@ -22,6 +22,9 @@ for key, value in config(os.getenv("NIST_PROFILE", "cpu")).items():
 P = {k: ROOT / v for k, v in C["paths"].items()}
 T1 = P["outputs"] / "task1"
 T2 = P["outputs"] / "task2"
+T3 = P["outputs"] / "task3"
+T4 = P["outputs"] / "task4"
+T5 = P["outputs"] / "task5"
 CH = P["processed_data"] / "chunks/chunks.jsonl"
 CTRL = ROOT / "data/structured/controls/nist_controls.csv"
 MAN = ROOT / "data/metadata/manifest.csv"
