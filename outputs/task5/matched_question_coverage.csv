@@ -1,0 +1,6 @@
+system,records,unique_frozen_questions,missing_questions,duplicate_question_ids,eligible_for_matched_comparison
+Direct LLM,20,20,0,0,True
+Standard RAG,20,20,0,0,True
+Agentic Verified QA,0,0,20,0,False
+Agent without planner,0,0,20,0,False
+Agent without verifier,0,0,20,0,False

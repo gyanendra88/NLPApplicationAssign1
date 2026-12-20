@@ -9,19 +9,6 @@ __pycache__/
 .env.*
 !.env.example
 
-artifacts/**
-
-data/raw/**
-data/processed/**
-
-outputs/**
-evidence/**/*.png
-evidence/**/*.jpg
-evidence/**/*.jpeg
-
-submission/**
-configs/submission.yaml
-docs/team_contributions.csv
 
 reference/*
 !reference/.gitkeep
@@ -39,11 +26,6 @@ data/structured/**/*.csv
 *.pem
 *.key
 .ruff_cache/
-!outputs/**/
-!submission/**/
-!artifacts/**/
-!data/raw/**/
-!data/processed/**/
 !**/.gitkeep
 
 # Reviewed Task 2 aggregates and provenance only

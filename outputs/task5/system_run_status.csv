@@ -1,0 +1,6 @@
+system,result_file,responses_loaded,run_status
+Direct LLM,C:\Users\madhu\NLPApplicationAssign1\outputs\task2\direct_llm_results.jsonl,20,AVAILABLE
+Standard RAG,C:\Users\madhu\NLPApplicationAssign1\outputs\task2\rag_results.jsonl,20,AVAILABLE
+Agentic Verified QA,C:\Users\madhu\NLPApplicationAssign1\outputs\task2\agentic_verified_results.jsonl,0,NOT_RUN_OR_INCOMPLETE
+Agent without planner,C:\Users\madhu\NLPApplicationAssign1\outputs\task2\agent_no_planner_results.jsonl,0,NOT_RUN_OR_INCOMPLETE
+Agent without verifier,C:\Users\madhu\NLPApplicationAssign1\outputs\task2\agent_no_verifier_results.jsonl,0,NOT_RUN_OR_INCOMPLETE
