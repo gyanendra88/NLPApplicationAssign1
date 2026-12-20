@@ -1,11 +1,14 @@
 """Validate completed baseline traces against the frozen questions and chunks."""
 import json
 from nist_qa.benchmark.freeze import frozen
-from nist_qa.config import CH, T2, check, guard, read, rows
+from nist_qa.config import CH, check, guard, read, rows
 from nist_qa.generation.prompts import messages
 
 
 def audit():
+    from nist_qa.config import T2
+    if not (T2 / "direct_llm_results.jsonl").exists():
+        T2 = T2 / "privaterecords"
     guard()
     questions, stamp = frozen()
     manifest = json.loads(read(T2 / "run_manifest.json"))
