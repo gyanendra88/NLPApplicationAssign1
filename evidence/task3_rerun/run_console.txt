@@ -1,0 +1,57 @@
+cb285c5 Merge branch 'main' of https://github.com/gyanendra88/NLPApplicationAssign1
+blobs
+CACHEDIR.TAG
+models--Qwen--Qwen2.5-0.5B-Instruct
+dense
+sparse
+PIP_OK
+/home/s2025ab05067/workspace/NLPApplicationAssign1/outputs/task3/20261220T161447Z
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Could not reach the Hub (Cannot reach https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2: offline mode is enabled. To disable it, please unset the `HF_HUB_OFFLINE` environment variable.). Using cached commit hash for 'sentence-transformers/all-MiniLM-L6-v2'.
+WARNING:huggingface_hub.hf_api:Could not reach the Hub (Cannot reach https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2: offline mode is enabled. To disable it, please unset the `HF_HUB_OFFLINE` environment variable.). Using cached commit hash for 'sentence-transformers/all-MiniLM-L6-v2'.
+INFO:sentence_transformers.base.model:Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+agent Q01 PARSE_ERROR error
+agent Q02 OK answer
+agent Q03 OK answer
+agent Q04 OK answer
+agent Q05 OK answer
+agent Q06 PARSE_ERROR error
+agent Q07 OK answer
+agent Q08 OK answer
+agent Q09 OK clarify
+agent Q10 OK clarify
+agent Q11 OK clarify
+agent Q12 OK clarify
+agent Q13 PARSE_ERROR error
+agent Q14 OK answer
+agent Q15 PARSE_ERROR error
+agent Q16 OK answer
+agent Q17 OK abstain
+agent Q18 OK abstain
+agent Q19 OK abstain
+agent Q20 OK abstain
+planner_disabled Q01 PARSE_ERROR error
+planner_disabled Q02 OK answer
+planner_disabled Q03 OK answer
+planner_disabled Q04 OK answer
+planner_disabled Q05 PARSE_ERROR error
+planner_disabled Q06 OK answer
+planner_disabled Q07 OK answer
+planner_disabled Q08 PARSE_ERROR error
+planner_disabled Q09 PARSE_ERROR error
+planner_disabled Q10 OK answer
+planner_disabled Q11 OK answer
+planner_disabled Q12 OK answer
+planner_disabled Q13 PARSE_ERROR error
+planner_disabled Q14 OK answer
+planner_disabled Q15 PARSE_ERROR error
+planner_disabled Q16 OK answer
+planner_disabled Q17 OK answer
+planner_disabled Q18 OK answer
+planner_disabled Q19 PARSE_ERROR error
+planner_disabled Q20 OK answer
+RUN=20261220T161447Z
+AU-2 lists AC-2 first. Its heading is ACCOUNT MANAGEMENT. ['DOC05_P0093_C006', 'DOC05_P0046_C002']
+13:run="20261220T161447Z"
+22:b=lines(root/"task4"/run/"agent.jsonl") if sys.argv[1][0]!="3" else []
+ALL_DONE
