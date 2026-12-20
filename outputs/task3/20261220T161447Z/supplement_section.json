@@ -1,0 +1,98 @@
+{
+  "question": "What is the first related control listed under AU-2, and what is its heading?",
+  "classification": "related control",
+  "reason": "one identifier and ordered relation",
+  "plan": [
+    "Read the first related identifier",
+    "Look up its heading"
+  ],
+  "calls": [
+    {
+      "tool": "control_lookup",
+      "inputs": {
+        "query": "AU-2",
+        "filters": null,
+        "top_k": 30
+      },
+      "outputs": {
+        "hits": [],
+        "error": "ValueError('Review control rows first')",
+        "allowed": []
+      },
+      "evidence_ids": [],
+      "elapsed_ms": 6.103534999965632
+    },
+    {
+      "tool": "exact section scan",
+      "inputs": {
+        "section_id": "AU-2"
+      },
+      "outputs": {
+        "hits": [
+          "DOC05_P0093_C003",
+          "DOC05_P0093_C004",
+          "DOC05_P0093_C005",
+          "DOC05_P0093_C006",
+          "DOC05_P0093_C007",
+          "DOC05_P0461_C003"
+        ],
+        "score": "exact section",
+        "error": ""
+      }
+    },
+    {
+      "tool": "control_lookup",
+      "inputs": {
+        "query": "AC-2",
+        "filters": null,
+        "top_k": 30
+      },
+      "outputs": {
+        "hits": [
+          {
+            "chunk_id": "DOC05_P0046_C002",
+            "document_id": "DOC05",
+            "section": "AC-2 ACCOUNT MANAGEMENT",
+            "pages": "46-46",
+            "score": 1.0
+          },
+          {
+            "chunk_id": "DOC05_P0047_C003",
+            "document_id": "DOC05",
+            "section": "page Page-level fallback",
+            "pages": "47-47",
+            "score": 1.0
+          }
+        ],
+        "error": "",
+        "allowed": [
+          "DOC05_P0046_C002",
+          "DOC05_P0047_C003"
+        ]
+      },
+      "evidence_ids": [
+        "DOC05_P0046_C002",
+        "DOC05_P0047_C003"
+      ],
+      "elapsed_ms": 35.775000000057844
+    }
+  ],
+  "answer": "AU-2 lists AC-2 first. Its heading is ACCOUNT MANAGEMENT.",
+  "citations": [
+    "DOC05_P0093_C006",
+    "DOC05_P0046_C002"
+  ],
+  "stop": "joined on identifier",
+  "intermediate": {
+    "reference": "Related Controls: AC-2",
+    "id": "DOC05_P0093_C006"
+  },
+  "evidence": [
+    "Related Controls: AC-2",
+    "AC-2 ACCOUNT MANAGEMENT"
+  ],
+  "cycles": 3,
+  "backend_calls": 3,
+  "latency_ms": 44.20635500014214,
+  "source": "a748181a7769eac444872eaa9a804e7bb12c89071c714aa90fd25166091efebf"
+}
