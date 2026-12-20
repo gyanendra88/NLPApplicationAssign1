@@ -1,0 +1,33 @@
+{
+  "question": "What is the first related control listed under AU-2, and what is its heading?",
+  "classification": "related control",
+  "reason": "one identifier and ordered relation",
+  "plan": [
+    "Read the first related identifier",
+    "Look up its heading"
+  ],
+  "calls": [
+    {
+      "tool": "control_lookup",
+      "inputs": {
+        "query": "AU-2",
+        "filters": null,
+        "top_k": 30
+      },
+      "outputs": {
+        "hits": [],
+        "error": "ValueError('Review control rows first')",
+        "allowed": []
+      },
+      "evidence_ids": [],
+      "elapsed_ms": 3.597945999899821
+    }
+  ],
+  "answer": "No verified connection.",
+  "citations": [],
+  "stop": "missing relation",
+  "cycles": 1,
+  "backend_calls": 1,
+  "latency_ms": 3.676670999993803,
+  "source": "1895823276c40a6b821da0c9a80515765550f21485faf5c5a27de4bdb93d92db"
+}

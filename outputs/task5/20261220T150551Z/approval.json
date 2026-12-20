@@ -1,0 +1,10 @@
+{
+  "status": "Owner approved the revised answer grades and claim labels",
+  "recorded": "2026-12-20T15:11:54.787966+00:00",
+  "origin": "AI proposals and automatic evidence checks. Approval does not constitute independent double annotation.",
+  "scope": "Supersedes pending review fields in this run only. New screenshots pending.",
+  "sha256": {
+    "docs/revision/answer_proposals.csv": "5c36398200953739e15d33eaf2dc092ff7a7237136c6a1d8567e7c6ef91c8270",
+    "outputs/task5/20261220T150551Z/claim_proposals.csv": "a78da36f4531a1d56f458440bd6cc7c9f7ddd08c2854afd7e840d2fbc3648343"
+  }
+}

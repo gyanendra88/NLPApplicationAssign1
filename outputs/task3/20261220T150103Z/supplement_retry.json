@@ -1,0 +1,953 @@
+{
+  "question": "What is the first related control listed under AU-2, and what is its heading?",
+  "classification": "related control",
+  "reason": "one identifier and ordered relation",
+  "plan": [
+    "Read the first related identifier",
+    "Look up its heading"
+  ],
+  "calls": [
+    {
+      "tool": "control_lookup",
+      "inputs": {
+        "query": "AU-2",
+        "filters": null,
+        "top_k": 30
+      },
+      "outputs": {
+        "hits": [],
+        "error": "ValueError('Review control rows first')",
+        "allowed": []
+      },
+      "evidence_ids": [],
+      "elapsed_ms": 5.061988000306883
+    },
+    {
+      "tool": "sparse_search",
+      "inputs": {
+        "query": "AU-2 Related Controls",
+        "filters": {
+          "document_id": "DOC05"
+        },
+        "top_k": 100
+      },
+      "outputs": {
+        "hits": [
+          {
+            "chunk_id": "DOC05_P0461_C003",
+            "document_id": "DOC05",
+            "section": "AU-2 Event Logging O",
+            "pages": "461-461",
+            "score": 9.2586
+          },
+          {
+            "chunk_id": "DOC05_P0061_C004",
+            "document_id": "DOC05",
+            "section": "page Page-level fallback",
+            "pages": "61-61",
+            "score": 8.0554
+          },
+          {
+            "chunk_id": "DOC05_P0048_C001",
+            "document_id": "DOC05",
+            "section": "page Page-level fallback",
+            "pages": "48-48",
+            "score": 8.025
+          },
+          {
+            "chunk_id": "DOC05_P0076_C001",
+            "document_id": "DOC05",
+            "section": "page Page-level fallback",
+            "pages": "76-76",
+            "score": 7.9558
+          },
+          {
+            "chunk_id": "DOC05_P0374_C001",
+            "document_id": "DOC05",
+            "section": "page Page-level fallback",
+            "pages": "374-374",
+            "score": 7.8431
+          },
+          {
+            "chunk_id": "DOC05_P0357_C003",
+            "document_id": "DOC05",
+            "section": "SC-48 SENSOR RELOCATION",
+            "pages": "357-357",
+            "score": 6.9579
+          },
+          {
+            "chunk_id": "DOC05_P0365_C001",
+            "document_id": "DOC05",
+            "section": "page Page-level fallback",
+            "pages": "365-365",
+            "score": 6.9512
+          },
+          {
+            "chunk_id": "DOC05_P0065_C004",
+            "document_id": "DOC05",
+            "section": "page Page-level fallback",
+            "pages": "65-65",
+            "score": 6.8503
+          },
+          {
+            "chunk_id": "DOC05_P0054_C001",
+            "document_id": "DOC05",
+            "section": "page Page-level fallback",
+            "pages": "54-54",
+            "score": 6.8072
+          },
+          {
+            "chunk_id": "DOC05_P0131_C002",
+            "document_id": "DOC05",
+            "section": "page Page-level fallback",
+            "pages": "131-131",
+            "score": 6.6559
+          },
+          {
+            "chunk_id": "DOC05_P0192_C004",
+            "document_id": "DOC05",
+            "section": "page Page-level fallback",
+            "pages": "192-192",
+            "score": 6.4088
+          },
+          {
+            "chunk_id": "DOC05_P0200_C003",
+            "document_id": "DOC05",
+            "section": "page Page-level fallback",
+            "pages": "200-200",
+            "score": 6.4029
+          },
+          {
+            "chunk_id": "DOC05_P0339_C002",
+            "document_id": "DOC05",
+            "section": "page Page-level fallback",
+            "pages": "339-339",
+            "score": 6.3867
+          },
+          {
+            "chunk_id": "DOC05_P0098_C001",
+            "document_id": "DOC05",
+            "section": "page Page-level fallback",
+            "pages": "98-98",
+            "score": 6.2805
+          },
+          {
+            "chunk_id": "DOC05_P0208_C006",
+            "document_id": "DOC05",
+            "section": "2 Controlling ingress and egress to the facility using [Selection (one or more): [Assignment:",
+            "pages": "208-208",
+            "score": 6.1382
+          },
+          {
+            "chunk_id": "DOC05_P0105_C002",
+            "document_id": "DOC05",
+            "section": "page Page-level fallback",
+            "pages": "105-105",
+            "score": 6.0592
+          },
+          {
+            "chunk_id": "DOC05_P0047_C003",
+            "document_id": "DOC05",
+            "section": "page Page-level fallback",
+            "pages": "47-47",
+            "score": 6.0303
+          },
+          {
+            "chunk_id": "DOC05_P0073_C001",
+            "document_id": "DOC05",
+            "section": "page Page-level fallback",
+            "pages": "73-73",
+            "score": 5.9829
+          },
+          {
+            "chunk_id": "DOC05_P0107_C003",
+            "document_id": "DOC05",
+            "section": "AU-14 SESSION AUDIT",
+            "pages": "107-107",
+            "score": 5.9504
+          },
+          {
+            "chunk_id": "DOC05_P0129_C003",
+            "document_id": "DOC05",
+            "section": "CM-5 ACCESS RESTRICTIONS FOR CHANGE",
+            "pages": "129-129",
+            "score": 5.8983
+          },
+          {
+            "chunk_id": "DOC05_P0377_C002",
+            "document_id": "DOC05",
+            "section": "page Page-level fallback",
+            "pages": "377-377",
+            "score": 5.8134
+          },
+          {
+            "chunk_id": "DOC05_P0094_C001",
+            "document_id": "DOC05",
+            "section": "page Page-level fallback",
+            "pages": "94-94",
+            "score": 5.769
+          },
+          {
+            "chunk_id": "DOC05_P0327_C001",
+            "document_id": "DOC05",
+            "section": "page Page-level fallback",
+            "pages": "327-327",
+            "score": 5.7622
+          },
+          {
+            "chunk_id": "DOC05_P0192_C003",
+            "document_id": "DOC05",
+            "section": "page Page-level fallback",
+            "pages": "192-192",
+            "score": 5.7177
+          },
+          {
+            "chunk_id": "DOC05_P0048_C002",
+            "document_id": "DOC05",
+            "section": "page Page-level fallback",
+            "pages": "48-48",
+            "score": 5.6246
+          },
+          {
+            "chunk_id": "DOC05_P0096_C001",
+            "document_id": "DOC05",
+            "section": "page Page-level fallback",
+            "pages": "96-96",
+            "score": 5.6055
+          },
+          {
+            "chunk_id": "DOC05_P0065_C003",
+            "document_id": "DOC05",
+            "section": "page Page-level fallback",
+            "pages": "65-65",
+            "score": 5.549
+          },
+          {
+            "chunk_id": "DOC05_P0378_C003",
+            "document_id": "DOC05",
+            "section": "page Page-level fallback",
+            "pages": "378-378",
+            "score": 5.5349
+          },
+          {
+            "chunk_id": "DOC05_P0104_C003",
+            "document_id": "DOC05",
+            "section": "page Page-level fallback",
+            "pages": "104-104",
+            "score": 5.5122
+          },
+          {
+            "chunk_id": "DOC05_P0328_C003",
+            "document_id": "DOC05",
+            "section": "page Page-level fallback",
+            "pages": "328-328",
+            "score": 5.4754
+          },
+          {
+            "chunk_id": "DOC05_P0105_C001",
+            "document_id": "DOC05",
+            "section": "page Page-level fallback",
+            "pages": "105-105",
+            "score": 5.272
+          },
+          {
+            "chunk_id": "DOC05_P0098_C002",
+            "document_id": "DOC05",
+            "section": "page Page-level fallback",
+            "pages": "98-98",
+            "score": 5.2543
+          },
+          {
+            "chunk_id": "DOC05_P0363_C003",
+            "document_id": "DOC05",
+            "section": "page Page-level fallback",
+            "pages": "363-363",
+            "score": 5.2543
+          },
+          {
+            "chunk_id": "DOC05_P0193_C001",
+            "document_id": "DOC05",
+            "section": "page Page-level fallback",
+            "pages": "193-193",
+            "score": 5.2525
+          },
+          {
+            "chunk_id": "DOC05_P0163_C001",
+            "document_id": "DOC05",
+            "section": "page Page-level fallback",
+            "pages": "163-163",
+            "score": 5.2139
+          },
+          {
+            "chunk_id": "DOC05_P0100_C001",
+            "document_id": "DOC05",
+            "section": "page Page-level fallback",
+            "pages": "100-100",
+            "score": 5.1949
+          },
+          {
+            "chunk_id": "DOC05_P0036_C002",
+            "document_id": "DOC05",
+            "section": "AU-4 AUDIT STORAGE CAPACITY",
+            "pages": "36-36",
+            "score": 5.1736
+          },
+          {
+            "chunk_id": "DOC05_P0066_C004",
+            "document_id": "DOC05",
+            "section": "AC-7 UNSUCCESSFUL LOGON ATTEMPTS",
+            "pages": "66-66",
+            "score": 5.1341
+          },
+          {
+            "chunk_id": "DOC05_P0094_C003",
+            "document_id": "DOC05",
+            "section": "AU-3 CONTENT OF AUDIT RECORDS",
+            "pages": "94-94",
+            "score": 5.1341
+          },
+          {
+            "chunk_id": "DOC05_P0095_C002",
+            "document_id": "DOC05",
+            "section": "AU-4 AUDIT LOG STORAGE CAPACITY",
+            "pages": "95-95",
+            "score": 5.0194
+          },
+          {
+            "chunk_id": "DOC05_P0242_C002",
+            "document_id": "DOC05",
+            "section": "page Page-level fallback",
+            "pages": "242-242",
+            "score": 4.9639
+          },
+          {
+            "chunk_id": "DOC05_P0211_C003",
+            "document_id": "DOC05",
+            "section": "PE-6 MONITORING PHYSICAL ACCESS",
+            "pages": "211-211",
+            "score": 4.9276
+          },
+          {
+            "chunk_id": "DOC05_P0339_C001",
+            "document_id": "DOC05",
+            "section": "page Page-level fallback",
+            "pages": "339-339",
+            "score": 4.9079
+          },
+          {
+            "chunk_id": "DOC05_P0363_C002",
+            "document_id": "DOC05",
+            "section": "page Page-level fallback",
+            "pages": "363-363",
+            "score": 4.8391
+          },
+          {
+            "chunk_id": "DOC05_P0293_C002",
+            "document_id": "DOC05",
+            "section": "page Page-level fallback",
+            "pages": "293-293",
+            "score": 4.8046
+          },
+          {
+            "chunk_id": "DOC05_P0093_C002",
+            "document_id": "DOC05",
+            "section": "AU-2 EVENT LOGGING",
+            "pages": "93-93",
+            "score": 4.3525
+          },
+          {
+            "chunk_id": "DOC05_P0211_C002",
+            "document_id": "DOC05",
+            "section": "PE-6 MONITORING PHYSICAL ACCESS",
+            "pages": "211-211",
+            "score": 4.0326
+          },
+          {
+            "chunk_id": "DOC05_P0022_C004",
+            "document_id": "DOC05",
+            "section": "page Page-level fallback",
+            "pages": "22-22",
+            "score": 2.8415
+          },
+          {
+            "chunk_id": "DOC05_P0024_C005",
+            "document_id": "DOC05",
+            "section": "page Page-level fallback",
+            "pages": "24-24",
+            "score": 2.8415
+          },
+          {
+            "chunk_id": "DOC05_P0144_C001",
+            "document_id": "DOC05",
+            "section": "page Page-level fallback",
+            "pages": "144-144",
+            "score": 2.7497
+          },
+          {
+            "chunk_id": "DOC05_P0037_C002",
+            "document_id": "DOC05",
+            "section": "page Page-level fallback",
+            "pages": "37-37",
+            "score": 2.7214
+          },
+          {
+            "chunk_id": "DOC05_P0024_C006",
+            "document_id": "DOC05",
+            "section": "page Page-level fallback",
+            "pages": "24-24",
+            "score": 2.721
+          },
+          {
+            "chunk_id": "DOC05_P0021_C004",
+            "document_id": "DOC05",
+            "section": "page Page-level fallback",
+            "pages": "21-21",
+            "score": 2.5667
+          },
+          {
+            "chunk_id": "DOC05_P0267_C001",
+            "document_id": "DOC05",
+            "section": "page Page-level fallback",
+            "pages": "267-267",
+            "score": 2.5273
+          },
+          {
+            "chunk_id": "DOC05_P0178_C003",
+            "document_id": "DOC05",
+            "section": "page Page-level fallback",
+            "pages": "178-178",
+            "score": 2.5183
+          },
+          {
+            "chunk_id": "DOC05_P0108_C001",
+            "document_id": "DOC05",
+            "section": "page Page-level fallback",
+            "pages": "108-108",
+            "score": 2.4993
+          },
+          {
+            "chunk_id": "DOC05_P0037_C001",
+            "document_id": "DOC05",
+            "section": "page Page-level fallback",
+            "pages": "37-37",
+            "score": 2.4733
+          },
+          {
+            "chunk_id": "DOC05_P0380_C001",
+            "document_id": "DOC05",
+            "section": "page Page-level fallback",
+            "pages": "380-380",
+            "score": 2.4528
+          },
+          {
+            "chunk_id": "DOC05_P0399_C004",
+            "document_id": "DOC05",
+            "section": "SR-10 INSPECTION OF SYSTEMS OR COMPONENTS",
+            "pages": "399-399",
+            "score": 2.4469
+          },
+          {
+            "chunk_id": "DOC05_P0147_C002",
+            "document_id": "DOC05",
+            "section": "page Page-level fallback",
+            "pages": "147-147",
+            "score": 2.4416
+          },
+          {
+            "chunk_id": "DOC05_P0257_C001",
+            "document_id": "DOC05",
+            "section": "page Page-level fallback",
+            "pages": "257-257",
+            "score": 2.4377
+          },
+          {
+            "chunk_id": "DOC05_P0255_C001",
+            "document_id": "DOC05",
+            "section": "page Page-level fallback",
+            "pages": "255-255",
+            "score": 2.4307
+          },
+          {
+            "chunk_id": "DOC05_P0083_C001",
+            "document_id": "DOC05",
+            "section": "page Page-level fallback",
+            "pages": "83-83",
+            "score": 2.4228
+          },
+          {
+            "chunk_id": "DOC05_P0196_C001",
+            "document_id": "DOC05",
+            "section": "page Page-level fallback",
+            "pages": "196-196",
+            "score": 2.4081
+          },
+          {
+            "chunk_id": "DOC05_P0228_C001",
+            "document_id": "DOC05",
+            "section": "page Page-level fallback",
+            "pages": "228-228",
+            "score": 2.3936
+          },
+          {
+            "chunk_id": "DOC05_P0147_C001",
+            "document_id": "DOC05",
+            "section": "page Page-level fallback",
+            "pages": "147-147",
+            "score": 2.3864
+          },
+          {
+            "chunk_id": "DOC05_P0205_C002",
+            "document_id": "DOC05",
+            "section": "page Page-level fallback",
+            "pages": "205-205",
+            "score": 2.3822
+          },
+          {
+            "chunk_id": "DOC05_P0269_C001",
+            "document_id": "DOC05",
+            "section": "page Page-level fallback",
+            "pages": "269-269",
+            "score": 2.3737
+          },
+          {
+            "chunk_id": "DOC05_P0213_C003",
+            "document_id": "DOC05",
+            "section": "page Page-level fallback",
+            "pages": "213-213",
+            "score": 2.3533
+          },
+          {
+            "chunk_id": "DOC05_P0205_C001",
+            "document_id": "DOC05",
+            "section": "page Page-level fallback",
+            "pages": "205-205",
+            "score": 2.3516
+          },
+          {
+            "chunk_id": "DOC05_P0347_C002",
+            "document_id": "DOC05",
+            "section": "page Page-level fallback",
+            "pages": "347-347",
+            "score": 2.3269
+          },
+          {
+            "chunk_id": "DOC05_P0121_C002",
+            "document_id": "DOC05",
+            "section": "page Page-level fallback",
+            "pages": "121-121",
+            "score": 2.3176
+          },
+          {
+            "chunk_id": "DOC05_P0339_C003",
+            "document_id": "DOC05",
+            "section": "page Page-level fallback",
+            "pages": "339-339",
+            "score": 2.3107
+          },
+          {
+            "chunk_id": "DOC05_P0319_C006",
+            "document_id": "DOC05",
+            "section": "SC-1 POLICY AND PROCEDURES",
+            "pages": "319-319",
+            "score": 2.3101
+          },
+          {
+            "chunk_id": "DOC05_P0359_C006",
+            "document_id": "DOC05",
+            "section": "SI-1 POLICY AND PROCEDURES",
+            "pages": "359-359",
+            "score": 2.3101
+          },
+          {
+            "chunk_id": "DOC05_P0184_C003",
+            "document_id": "DOC05",
+            "section": "IR-6 INCIDENT REPORTING",
+            "pages": "184-184",
+            "score": 2.3085
+          },
+          {
+            "chunk_id": "DOC05_P0211_C001",
+            "document_id": "DOC05",
+            "section": "page Page-level fallback",
+            "pages": "211-211",
+            "score": 2.2967
+          },
+          {
+            "chunk_id": "DOC05_P0164_C003",
+            "document_id": "DOC05",
+            "section": "page Page-level fallback",
+            "pages": "164-164",
+            "score": 2.2901
+          },
+          {
+            "chunk_id": "DOC05_P0102_C003",
+            "document_id": "DOC05",
+            "section": "page Page-level fallback",
+            "pages": "102-102",
+            "score": 2.2842
+          },
+          {
+            "chunk_id": "DOC05_P0188_C001",
+            "document_id": "DOC05",
+            "section": "page Page-level fallback",
+            "pages": "188-188",
+            "score": 2.2835
+          },
+          {
+            "chunk_id": "DOC05_P0206_C007",
+            "document_id": "DOC05",
+            "section": "2 Procedures [Assignment: organization-defined frequency] and following [Assignment:",
+            "pages": "206-206",
+            "score": 2.2835
+          },
+          {
+            "chunk_id": "DOC05_P0351_C003",
+            "document_id": "DOC05",
+            "section": "SC-39 PROCESS ISOLATIONThis",
+            "pages": "351-351",
+            "score": 2.275
+          },
+          {
+            "chunk_id": "DOC05_P0092_C006",
+            "document_id": "DOC05",
+            "section": "AU-1 POLICY AND PROCEDURES",
+            "pages": "92-92",
+            "score": 2.2705
+          },
+          {
+            "chunk_id": "DOC05_P0109_C001",
+            "document_id": "DOC05",
+            "section": "page Page-level fallback",
+            "pages": "109-109",
+            "score": 2.2705
+          },
+          {
+            "chunk_id": "DOC05_P0023_C003",
+            "document_id": "DOC05",
+            "section": "page Page-level fallback",
+            "pages": "23-23",
+            "score": 2.2683
+          },
+          {
+            "chunk_id": "DOC05_P0340_C005",
+            "document_id": "DOC05",
+            "section": "SC-20 SECURE NAME/ADDRESS RESOLUTION SERVICE (AUTHORITATIVE SOURCE)",
+            "pages": "340-340",
+            "score": 2.2674
+          },
+          {
+            "chunk_id": "DOC05_P0219_C001",
+            "document_id": "DOC05",
+            "section": "page Page-level fallback",
+            "pages": "219-219",
+            "score": 2.2648
+          },
+          {
+            "chunk_id": "DOC05_P0123_C006",
+            "document_id": "DOC05",
+            "section": "CM-1 POLICY AND PROCEDURES",
+            "pages": "123-123",
+            "score": 2.2577
+          },
+          {
+            "chunk_id": "DOC05_P0151_C001",
+            "document_id": "DOC05",
+            "section": "page Page-level fallback",
+            "pages": "151-151",
+            "score": 2.2577
+          },
+          {
+            "chunk_id": "DOC05_P0192_C001",
+            "document_id": "DOC05",
+            "section": "page Page-level fallback",
+            "pages": "192-192",
+            "score": 2.2576
+          },
+          {
+            "chunk_id": "DOC05_P0330_C001",
+            "document_id": "DOC05",
+            "section": "page Page-level fallback",
+            "pages": "330-330",
+            "score": 2.2576
+          },
+          {
+            "chunk_id": "DOC05_P0383_C001",
+            "document_id": "DOC05",
+            "section": "page Page-level fallback",
+            "pages": "383-383",
+            "score": 2.2565
+          },
+          {
+            "chunk_id": "DOC05_P0252_C001",
+            "document_id": "DOC05",
+            "section": "page Page-level fallback",
+            "pages": "252-252",
+            "score": 2.2532
+          },
+          {
+            "chunk_id": "DOC05_P0201_C003",
+            "document_id": "DOC05",
+            "section": "page Page-level fallback",
+            "pages": "201-201",
+            "score": 2.252
+          },
+          {
+            "chunk_id": "DOC05_P0316_C004",
+            "document_id": "DOC05",
+            "section": "SA-20 CUSTOMIZED DEVELOPMENT OF CRITICAL COMPONENTSavailable",
+            "pages": "316-316",
+            "score": 2.252
+          },
+          {
+            "chunk_id": "DOC05_P0045_C006",
+            "document_id": "DOC05",
+            "section": "AC-1 POLICY AND PROCEDURES",
+            "pages": "45-45",
+            "score": 2.2449
+          },
+          {
+            "chunk_id": "DOC05_P0189_C006",
+            "document_id": "DOC05",
+            "section": "MA-1 POLICY AND PROCEDURES",
+            "pages": "189-189",
+            "score": 2.2449
+          },
+          {
+            "chunk_id": "DOC05_P0198_C006",
+            "document_id": "DOC05",
+            "section": "MP-1 POLICY AND PROCEDURES",
+            "pages": "198-198",
+            "score": 2.2449
+          },
+          {
+            "chunk_id": "DOC05_P0265_C006",
+            "document_id": "DOC05",
+            "section": "RA-1 POLICY AND PROCEDURES",
+            "pages": "265-265",
+            "score": 2.2449
+          },
+          {
+            "chunk_id": "DOC05_P0333_C002",
+            "document_id": "DOC05",
+            "section": "page Page-level fallback",
+            "pages": "333-333",
+            "score": 2.2337
+          }
+        ],
+        "error": "",
+        "allowed": [
+          "DOC05_P0461_C003",
+          "DOC05_P0061_C004",
+          "DOC05_P0048_C001",
+          "DOC05_P0076_C001",
+          "DOC05_P0374_C001",
+          "DOC05_P0357_C003",
+          "DOC05_P0365_C001",
+          "DOC05_P0065_C004",
+          "DOC05_P0054_C001",
+          "DOC05_P0131_C002",
+          "DOC05_P0192_C004",
+          "DOC05_P0200_C003",
+          "DOC05_P0339_C002",
+          "DOC05_P0098_C001",
+          "DOC05_P0208_C006",
+          "DOC05_P0105_C002",
+          "DOC05_P0047_C003",
+          "DOC05_P0073_C001",
+          "DOC05_P0107_C003",
+          "DOC05_P0129_C003",
+          "DOC05_P0377_C002",
+          "DOC05_P0094_C001",
+          "DOC05_P0327_C001",
+          "DOC05_P0192_C003",
+          "DOC05_P0048_C002",
+          "DOC05_P0096_C001",
+          "DOC05_P0065_C003",
+          "DOC05_P0378_C003",
+          "DOC05_P0104_C003",
+          "DOC05_P0328_C003",
+          "DOC05_P0105_C001",
+          "DOC05_P0098_C002",
+          "DOC05_P0363_C003",
+          "DOC05_P0193_C001",
+          "DOC05_P0163_C001",
+          "DOC05_P0100_C001",
+          "DOC05_P0036_C002",
+          "DOC05_P0066_C004",
+          "DOC05_P0094_C003",
+          "DOC05_P0095_C002",
+          "DOC05_P0242_C002",
+          "DOC05_P0211_C003",
+          "DOC05_P0339_C001",
+          "DOC05_P0363_C002",
+          "DOC05_P0293_C002",
+          "DOC05_P0093_C002",
+          "DOC05_P0211_C002",
+          "DOC05_P0022_C004",
+          "DOC05_P0024_C005",
+          "DOC05_P0144_C001",
+          "DOC05_P0037_C002",
+          "DOC05_P0024_C006",
+          "DOC05_P0021_C004",
+          "DOC05_P0267_C001",
+          "DOC05_P0178_C003",
+          "DOC05_P0108_C001",
+          "DOC05_P0037_C001",
+          "DOC05_P0380_C001",
+          "DOC05_P0399_C004",
+          "DOC05_P0147_C002",
+          "DOC05_P0257_C001",
+          "DOC05_P0255_C001",
+          "DOC05_P0083_C001",
+          "DOC05_P0196_C001",
+          "DOC05_P0228_C001",
+          "DOC05_P0147_C001",
+          "DOC05_P0205_C002",
+          "DOC05_P0269_C001",
+          "DOC05_P0213_C003",
+          "DOC05_P0205_C001",
+          "DOC05_P0347_C002",
+          "DOC05_P0121_C002",
+          "DOC05_P0339_C003",
+          "DOC05_P0319_C006",
+          "DOC05_P0359_C006",
+          "DOC05_P0184_C003",
+          "DOC05_P0211_C001",
+          "DOC05_P0164_C003",
+          "DOC05_P0102_C003",
+          "DOC05_P0188_C001",
+          "DOC05_P0206_C007",
+          "DOC05_P0351_C003",
+          "DOC05_P0092_C006",
+          "DOC05_P0109_C001",
+          "DOC05_P0023_C003",
+          "DOC05_P0340_C005",
+          "DOC05_P0219_C001",
+          "DOC05_P0123_C006",
+          "DOC05_P0151_C001",
+          "DOC05_P0192_C001",
+          "DOC05_P0330_C001",
+          "DOC05_P0383_C001",
+          "DOC05_P0252_C001",
+          "DOC05_P0201_C003",
+          "DOC05_P0316_C004",
+          "DOC05_P0045_C006",
+          "DOC05_P0189_C006",
+          "DOC05_P0198_C006",
+          "DOC05_P0265_C006",
+          "DOC05_P0333_C002"
+        ]
+      },
+      "evidence_ids": [
+        "DOC05_P0461_C003",
+        "DOC05_P0061_C004",
+        "DOC05_P0048_C001",
+        "DOC05_P0076_C001",
+        "DOC05_P0374_C001",
+        "DOC05_P0357_C003",
+        "DOC05_P0365_C001",
+        "DOC05_P0065_C004",
+        "DOC05_P0054_C001",
+        "DOC05_P0131_C002",
+        "DOC05_P0192_C004",
+        "DOC05_P0200_C003",
+        "DOC05_P0339_C002",
+        "DOC05_P0098_C001",
+        "DOC05_P0208_C006",
+        "DOC05_P0105_C002",
+        "DOC05_P0047_C003",
+        "DOC05_P0073_C001",
+        "DOC05_P0107_C003",
+        "DOC05_P0129_C003",
+        "DOC05_P0377_C002",
+        "DOC05_P0094_C001",
+        "DOC05_P0327_C001",
+        "DOC05_P0192_C003",
+        "DOC05_P0048_C002",
+        "DOC05_P0096_C001",
+        "DOC05_P0065_C003",
+        "DOC05_P0378_C003",
+        "DOC05_P0104_C003",
+        "DOC05_P0328_C003",
+        "DOC05_P0105_C001",
+        "DOC05_P0098_C002",
+        "DOC05_P0363_C003",
+        "DOC05_P0193_C001",
+        "DOC05_P0163_C001",
+        "DOC05_P0100_C001",
+        "DOC05_P0036_C002",
+        "DOC05_P0066_C004",
+        "DOC05_P0094_C003",
+        "DOC05_P0095_C002",
+        "DOC05_P0242_C002",
+        "DOC05_P0211_C003",
+        "DOC05_P0339_C001",
+        "DOC05_P0363_C002",
+        "DOC05_P0293_C002",
+        "DOC05_P0093_C002",
+        "DOC05_P0211_C002",
+        "DOC05_P0022_C004",
+        "DOC05_P0024_C005",
+        "DOC05_P0144_C001",
+        "DOC05_P0037_C002",
+        "DOC05_P0024_C006",
+        "DOC05_P0021_C004",
+        "DOC05_P0267_C001",
+        "DOC05_P0178_C003",
+        "DOC05_P0108_C001",
+        "DOC05_P0037_C001",
+        "DOC05_P0380_C001",
+        "DOC05_P0399_C004",
+        "DOC05_P0147_C002",
+        "DOC05_P0257_C001",
+        "DOC05_P0255_C001",
+        "DOC05_P0083_C001",
+        "DOC05_P0196_C001",
+        "DOC05_P0228_C001",
+        "DOC05_P0147_C001",
+        "DOC05_P0205_C002",
+        "DOC05_P0269_C001",
+        "DOC05_P0213_C003",
+        "DOC05_P0205_C001",
+        "DOC05_P0347_C002",
+        "DOC05_P0121_C002",
+        "DOC05_P0339_C003",
+        "DOC05_P0319_C006",
+        "DOC05_P0359_C006",
+        "DOC05_P0184_C003",
+        "DOC05_P0211_C001",
+        "DOC05_P0164_C003",
+        "DOC05_P0102_C003",
+        "DOC05_P0188_C001",
+        "DOC05_P0206_C007",
+        "DOC05_P0351_C003",
+        "DOC05_P0092_C006",
+        "DOC05_P0109_C001",
+        "DOC05_P0023_C003",
+        "DOC05_P0340_C005",
+        "DOC05_P0219_C001",
+        "DOC05_P0123_C006",
+        "DOC05_P0151_C001",
+        "DOC05_P0192_C001",
+        "DOC05_P0330_C001",
+        "DOC05_P0383_C001",
+        "DOC05_P0252_C001",
+        "DOC05_P0201_C003",
+        "DOC05_P0316_C004",
+        "DOC05_P0045_C006",
+        "DOC05_P0189_C006",
+        "DOC05_P0198_C006",
+        "DOC05_P0265_C006",
+        "DOC05_P0333_C002"
+      ],
+      "elapsed_ms": 3.8889220004421077
+    }
+  ],
+  "answer": "No verified connection.",
+  "citations": [],
+  "stop": "missing relation",
+  "cycles": 2,
+  "backend_calls": 2,
+  "latency_ms": 17.18603399967833,
+  "source": "c3c629b0f4011ca1dc9bf8019d27cadbc76cb515d0240f89a340cc249781d906"
+}
